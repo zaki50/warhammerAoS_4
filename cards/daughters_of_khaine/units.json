@@ -8,7 +8,7 @@
   "alliance": "Order",
   "title_en": "Daughters of Khaine",
   "title_ja": null,
-  "data_version": 499
+  "data_version": 514
  },
  "units": [
   {
@@ -337,7 +337,7 @@
    ],
    "ward": "6+",
    "additional": [],
-   "points": 150,
+   "points": 140,
    "models": 10,
    "base": "28.5mm",
    "reinforce": true,
@@ -2189,7 +2189,7 @@
      "fields": {
       "timing": {
        "ja": "各ターンにつき1回（アーミー）、自軍側ヒーローフェイズ",
-       "en": "Once Per Turn (Army), Your Hero Phase",
+       "en": "Once Per Turn (Army), Your Combat Phase",
        "fix": []
       },
       "used_by": {
@@ -2432,7 +2432,7 @@
    ],
    "ward": "6+",
    "additional": [],
-   "points": 100,
+   "points": 110,
    "models": 5,
    "base": "40mm",
    "reinforce": true,
@@ -2579,7 +2579,7 @@
    ],
    "ward": "6+",
    "additional": [],
-   "points": 110,
+   "points": 120,
    "models": 5,
    "base": "40mm",
    "reinforce": true,
@@ -3981,7 +3981,7 @@
    ],
    "ward": "6+",
    "additional": [],
-   "points": 150,
+   "points": 170,
    "models": 1,
    "base": "40mm",
    "reinforce": false,
@@ -4726,7 +4726,7 @@
    ],
    "ward": "6+",
    "additional": [],
-   "points": 110,
+   "points": 100,
    "models": 10,
    "base": "25mm",
    "reinforce": true,
@@ -5665,7 +5665,7 @@
    ],
    "ward": "6+",
    "additional": [],
-   "points": 120,
+   "points": 110,
    "models": 10,
    "base": "25mm",
    "reinforce": true,

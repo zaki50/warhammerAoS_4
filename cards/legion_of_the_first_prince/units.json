@@ -8,7 +8,7 @@
   "alliance": "Chaos",
   "title_en": "Legion of the First Prince",
   "title_ja": null,
-  "data_version": 499
+  "data_version": 514
  },
  "units": [
   {
@@ -342,7 +342,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 120,
+   "points": 100,
    "models": 1,
    "base": "80mm",
    "reinforce": false,
@@ -754,7 +754,7 @@
       },
       "declare": {
        "ja": "",
-       "en": "Pick a friendly **WARRIORS OF CHAOS** unit wholly within 12\" of this unit to be the target and roll a dice."
+       "en": "Pick a friendly **WARRIORS OF CHAOS** unit wholly within 12\" of this unit to be the target."
       },
       "effect": {
        "ja": "",
@@ -1377,7 +1377,7 @@
    ],
    "ward": "6+",
    "additional": [],
-   "points": 150,
+   "points": 160,
    "models": 3,
    "base": "90 x 52mm",
    "reinforce": true,
@@ -1535,7 +1535,7 @@
    ],
    "ward": "6+",
    "additional": [],
-   "points": 170,
+   "points": 180,
    "models": 10,
    "base": "32mm",
    "reinforce": true,

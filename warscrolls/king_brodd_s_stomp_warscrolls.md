@@ -1,6 +1,6 @@
 # King Brodd's Stomp ウォースクロール一覧
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 全11 ウォースクロール（Spearhead 版 0 件は除外。--include-spearhead で含められる）
 
@@ -9,7 +9,7 @@
 
 ## Beast-smasher Mega-Gargant
 
-**ポイント:** 380pt / **モデル数:** 1 / **ベースサイズ:** 130mm
+**ポイント:** 340pt / **モデル数:** 1 / **ベースサイズ:** 130mm
 
 **増援不可**
 
@@ -51,7 +51,7 @@
 
 ## Boss-Stompers
 
-**ポイント:** 370pt / **モデル数:** 3 / **ベースサイズ:** 90mm
+**ポイント:** 350pt / **モデル数:** 3 / **ベースサイズ:** 90mm
 
 **増援不可**
 
@@ -70,7 +70,7 @@
 
 **アビリティ:**
 
-- **Quit Hogging Da Fun!**（Once Per Turn (Army), Reaction: You declared a FIGHT ability for this unit in the enemy combat phase） ［Rampage］
+- **Quit Hogging Da Fun!**（Once Per Turn (Army), Reaction: You declared a FIGHT ability for this unit&#x20;） ［Rampage］
   - 効果: Pick a visible friendly **BIG** unit that has not used a **FIGHT** ability this turn and is wholly within 12" of this unit to be the target. The target can be picked to use a **FIGHT** ability immediately after the **FIGHT** ability used by this unit has been resolved.
 
 **キーワード:** Monster, Champion, Destruction, Sons of Behemat, Little
@@ -81,7 +81,7 @@
 
 ## Gatebreaker Mega-Gargant
 
-**ポイント:** 400pt / **モデル数:** 1 / **ベースサイズ:** 130mm
+**ポイント:** 360pt / **モデル数:** 1 / **ベースサイズ:** 130mm
 
 **増援不可**
 
@@ -130,7 +130,7 @@
 
 ## King Brodd
 
-**ポイント:** 430pt / **モデル数:** 1 / **ベースサイズ:** 130mm
+**ポイント:** 390pt / **モデル数:** 1 / **ベースサイズ:** 130mm
 
 **増援不可**
 
@@ -175,7 +175,7 @@
 
 ## Kraken-eater Mega-Gargant
 
-**ポイント:** 370pt / **モデル数:** 1 / **ベースサイズ:** 130mm
+**ポイント:** 340pt / **モデル数:** 1 / **ベースサイズ:** 130mm
 
 **増援不可**
 
@@ -219,7 +219,7 @@
 
 ## Mancrusher Gargant
 
-**ポイント:** 140pt / **モデル数:** 1 / **ベースサイズ:** 90 x 52mm
+**ポイント:** 120pt / **モデル数:** 1 / **ベースサイズ:** 90 x 52mm
 
 **増援不可**
 
@@ -256,7 +256,7 @@
 
 ## Rock-hurlers
 
-**ポイント:** 380pt / **モデル数:** 3 / **ベースサイズ:** 90mm
+**ポイント:** 360pt / **モデル数:** 3 / **ベースサイズ:** 90mm
 
 **増援不可**
 
@@ -292,7 +292,7 @@
 
 ## Scourge of Aqshy: Gatebreaker Mega-Gargant
 
-**ポイント:** 400pt / **モデル数:** 1 / **ベースサイズ:** 130mm
+**ポイント:** 360pt / **モデル数:** 1 / **ベースサイズ:** 130mm
 
 **増援不可**
 
@@ -340,7 +340,7 @@
 
 ## Scourge of Aqshy: Mancrusher Gargant
 
-**ポイント:** 150pt / **モデル数:** 1 / **ベースサイズ:** 90 x 52mm
+**ポイント:** 130pt / **モデル数:** 1 / **ベースサイズ:** 90 x 52mm
 
 **増援不可**
 
@@ -429,7 +429,7 @@
 
 ## Warstomper Mega-Gargant
 
-**ポイント:** 390pt / **モデル数:** 1 / **ベースサイズ:** 130mm
+**ポイント:** 350pt / **モデル数:** 1 / **ベースサイズ:** 130mm
 
 **増援不可**
 

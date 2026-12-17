@@ -8,7 +8,7 @@
   "alliance": "Chaos",
   "title_en": "The Swords of Chaos",
   "title_ja": null,
-  "data_version": 499
+  "data_version": 514
  },
  "units": [
   {
@@ -46,7 +46,7 @@
    ],
    "ward": "5+",
    "additional": [],
-   "points": 230,
+   "points": 220,
    "models": 1,
    "base": "100mm",
    "reinforce": false,
@@ -331,7 +331,7 @@
    ],
    "ward": "5+",
    "additional": [],
-   "points": 780,
+   "points": 760,
    "models": 1,
    "base": "160mm",
    "reinforce": false,

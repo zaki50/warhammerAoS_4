@@ -8,7 +8,7 @@
   "alliance": "Order",
   "title_en": "Fyrd of Fyrepeak",
   "title_ja": null,
-  "data_version": 499
+  "data_version": 514
  },
  "units": [
   {
@@ -3232,7 +3232,7 @@
    ],
    "ward": "6+",
    "additional": [],
-   "points": 330,
+   "points": 300,
    "models": 1,
    "base": "120 x 92mm",
    "reinforce": false,

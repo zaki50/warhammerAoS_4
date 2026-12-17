@@ -8,7 +8,7 @@
   "alliance": "Order",
   "title_en": "Throngankor Alliance",
   "title_ja": null,
-  "data_version": 499
+  "data_version": 514
  },
  "units": [
   {
@@ -619,7 +619,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 80,
+   "points": 90,
    "models": 10,
    "base": "25mm",
    "reinforce": true,
@@ -811,7 +811,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 280,
+   "points": 290,
    "models": 1,
    "base": "120 x 92mm",
    "reinforce": false,
@@ -1106,7 +1106,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 430,
+   "points": 440,
    "models": 1,
    "base": "170 x 105mm",
    "reinforce": false,
@@ -3805,7 +3805,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 260,
+   "points": 270,
    "models": 1,
    "base": "50mm",
    "reinforce": false,
@@ -7913,7 +7913,7 @@
    ],
    "ward": "6+",
    "additional": [],
-   "points": null,
+   "points": 20,
    "models": 1,
    "base": "Use model",
    "reinforce": false,
@@ -8965,7 +8965,7 @@
    ],
    "ward": "6+",
    "additional": [],
-   "points": 330,
+   "points": 300,
    "models": 1,
    "base": "120 x 92mm",
    "reinforce": false,
@@ -13053,271 +13053,6 @@
     "en": "***Each model in this unit is armed with Vulkyn Weapons.***\n\n• ***1/9 models is a Kyndledroth and must replace their weapons with Kyndledroth’s Fangs.***\n• ***The champion is a Vulkyn Runefather and cannot replace their weapons.***",
     "fix": []
    }
-  },
-  {
-   "id": "8cbe4460-a3ae-4285-9ca6-a748f35c4d08",
-   "name": {
-    "ja": "ゾンターリ・エンドリン船渠",
-    "en": "Zontari Endrin Dock",
-    "own": false,
-    "fix": [],
-    "note": []
-   },
-   "legends": false,
-   "spearhead": false,
-   "stats": [
-    [
-     "移動力",
-     "Move",
-     "-"
-    ],
-    [
-     "体力",
-     "Health",
-     "10"
-    ],
-    [
-     "防御力",
-     "Save",
-     "3+"
-    ],
-    [
-     "確保力",
-     "Control",
-     "-"
-    ]
-   ],
-   "ward": null,
-   "additional": [],
-   "points": 20,
-   "models": 1,
-   "base": "80mm",
-   "reinforce": false,
-   "ranged": [],
-   "melee": [],
-   "abilities": [
-    {
-     "name": {
-      "ja": "エンドリン前哨部隊",
-      "en": "Endrinworks Outpost",
-      "own": false,
-      "fix": [],
-      "note": []
-     },
-     "fields": {
-      "timing": {
-       "ja": "自軍側ヒーローフェイズ",
-       "en": "Your Hero Phase",
-       "fix": []
-      },
-      "used_by": {
-       "ja": "",
-       "en": "",
-       "fix": []
-      },
-      "declare": {
-       "ja": "味方オートエンドリンを1個または戦場から取り除かれた代替のオートエンドリンを1個選択する。",
-       "en": "Pick a friendly **AUTO-ENDRIN** or replacement **AUTO‑ENDRIN** that has been removed from the battlefield to be the target.",
-       "fix": [
-        [
-         "味方オートエンドリンを1個または戦場から取り除かれた代替のオートエンドリンを1個選択する。",
-         "戦場から取り除かれた味方オートエンドリンまたは代替のオートエンドリンを1個選択する。"
-        ]
-       ]
-      },
-      "effect": {
-       "ja": "D6の製造ロールを1個する。味方エンドリンマスター（可導気球スーツ装備）またはエンドリン・マスター（エンドリンハーネス装備）がこの特殊地形の3mv以内に一部でも入っている場合、その製造ロールは+1の修正を受ける。ロール結果が4+であれば、この特殊地形の6mv以内に全体が入るように、かつあらゆる敵ユニットから3mvより遠く離れた戦場の位置に、代替のオートエンドリンを1個配置する。",
-       "en": "Make a manufacturing roll of D6. Add 1 to the roll if there is a friendly **Endrinmaster with Dirigible Suit** or **Endrinmaster with Endrinharness** within 3\" of this terrain feature. On a 4+, set up a replacement **AUTO-ENDRIN** on the battlefield, wholly within 6\" of this terrain feature and more than 3\" from all enemy units.",
-       "fix": [
-        [
-         "エンドリン・マスター（エンドリンハーネス装備）",
-         "エンドリンマスター（エンドリンハーネス装備）"
-        ]
-       ]
-      }
-     },
-     "own": false,
-     "kw_ja": "",
-     "kw_en": "",
-     "cast": null,
-     "cp": null,
-     "note": [
-      "英語版は「戦場から取り除かれた（味方オートエンドリンまたは代替のオートエンドリン）」を選ぶ。改訂前の書籍 p.66 も「戦場から取り除かれた味方オートエンドリンを1個選択する」で、エラッタは代替のオートエンドリンも対象に加えただけ。日本語版（ルール・アップデート 2026年9月）の「味方オートエンドリンを1個または戦場から取り除かれた代替のオートエンドリン」は「戦場から取り除かれた」が代替のほうにしか掛からず、戦場にいるオートエンドリンも選べるように読める。選べるのは戦場から取り除かれたもの（元のオートエンドリンでも代替でも）だけ。",
-      "英語版は Endrinmaster with Endrinharness。日本語版（ルール・アップデート 2026年9月）の「エンドリン・マスター（エンドリンハーネス装備）」は、ユニット名「エンドリンマスター（エンドリンハーネス装備）」（書籍・バトルプロフィール）と表記が違い、同じ文の「エンドリンマスター（可導気球スーツ装備）」とも揃っていない。同じユニットを指す。"
-     ]
-    },
-    {
-     "name": {
-      "ja": "修理ルーチン",
-      "en": "Repair Routines",
-      "own": false,
-      "fix": [],
-      "note": []
-     },
-     "fields": {
-      "timing": {
-       "ja": "自軍側ヒーローフェイズ",
-       "en": "Your Hero Phase",
-       "fix": []
-      },
-      "used_by": {
-       "ja": "",
-       "en": "",
-       "fix": []
-      },
-      "declare": {
-       "ja": "この特殊地形の3mv以内に一部でも入っている味方**飛行艦**を1個選択する。",
-       "en": "Pick a friendly **SKYVESSEL** within 3\" of this terrain feature to be the target.",
-       "fix": []
-      },
-      "effect": {
-       "ja": "D6の修理ロールを1個する。味方**エンドリンマスター（可導気球スーツ装備）**または**エンドリン・マスター（エンドリンハーネス装備）**がこの特殊地形の3mv以内に一部でも入っている場合、その修理ロールは+1の修正を受ける。ロール結果が4+であれば、選択された味方飛行艦を**回復（3）**する。",
-       "en": "Make a repair roll of D6. Add 1 to the roll if there is a friendly **Endrinmaster with Dirigible Suit** or **Endrinmaster with Endrinharness** within 3\" of this terrain feature. On a 4+, **Heal (3)** the target.",
-       "fix": [
-        [
-         "**エンドリン・マスター（エンドリンハーネス装備）**",
-         "**エンドリンマスター（エンドリンハーネス装備）**"
-        ]
-       ]
-      }
-     },
-     "own": false,
-     "kw_ja": "",
-     "kw_en": "",
-     "cast": null,
-     "cp": null,
-     "note": [
-      "英語版は Endrinmaster with Endrinharness。日本語版（書籍 p.66）の「エンドリン・マスター（エンドリンハーネス装備）」は、ユニット名「エンドリンマスター（エンドリンハーネス装備）」と表記が違い、同じ文の「エンドリンマスター（可導気球スーツ装備）」とも揃っていない。同じユニットを指す。"
-     ]
-    },
-    {
-     "name": {
-      "ja": "オートエンドリン出撃",
-      "en": "Release The Auto-Endrins",
-      "own": false,
-      "fix": [],
-      "note": []
-     },
-     "fields": {
-      "timing": {
-       "ja": "初期配置フェイズ",
-       "en": "Deployment Phase",
-       "fix": []
-      },
-      "used_by": {
-       "ja": "",
-       "en": "",
-       "fix": []
-      },
-      "declare": {
-       "ja": "",
-       "en": "",
-       "fix": []
-      },
-      "effect": {
-       "ja": "味方**ナルファイアー・オートエンドリン**1個、**スタンクラウド・オートエンドリン**1個、**グラッジブラスト・オートエンドリン**1個（オートエンドリンのウォースクロール参照）を自軍側陣地内に一部でも入るように、かつこの特殊地形の6mv以内に全体が入るように、なおかつあらゆる敵ユニットから9mvより遠く離れている戦場の位置に配置する。",
-       "en": "Set up a friendly **Nullifier Auto‑Endrin**, **Stuncloud Auto‑Endrin** and **Grudgeblast Auto‑Endrin** (see the Auto-Endrin warscroll) on the battlefield within friendly territory, wholly within 6\" of this terrain feature and more than 9\" from all enemy units.",
-       "fix": []
-      }
-     },
-     "own": false,
-     "kw_ja": "",
-     "kw_en": "",
-     "cast": null,
-     "cp": null,
-     "note": []
-    }
-   ],
-   "terrain": [
-    {
-     "name": {
-      "ja": "遮蔽物",
-      "en": "Cover",
-      "own": false,
-      "fix": [],
-      "note": []
-     },
-     "fields": {
-      "timing": {
-       "ja": "",
-       "en": ""
-      },
-      "used_by": {
-       "ja": "",
-       "en": ""
-      },
-      "declare": {
-       "ja": "",
-       "en": ""
-      },
-      "effect": {
-       "ja": "",
-       "en": "This rule varies depending on the battlepack selected for your army:\n\n**General's Handbook 2024-25**\nSubtract 1 from **hit rolls** for attacks that target a unit that is behind or wholly on this terrain feature, unless that unit **charged** this turn or has the **FLY** keyword.\n\n**General's Handbook 2025-26**\nSubtract 1 from **hit rolls** for attacks that target a unit that is behind or wholly on this terrain feature, unless that unit **charged** this turn or has the **FLY** keyword.\n\n**General's Handbook 2026-27**\nSubtract 1 from hit rolls for attacks that target a unit that is behind or wholly on this terrain feature, unless that unit charged this turn or has the **FLY** keyword."
-      }
-     },
-     "own": false,
-     "kw_ja": "",
-     "kw_en": "",
-     "cast": null,
-     "cp": null,
-     "note": []
-    },
-    {
-     "name": {
-      "ja": "通行不可",
-      "en": "Impassable",
-      "own": false,
-      "fix": [],
-      "note": []
-     },
-     "fields": {
-      "timing": {
-       "ja": "",
-       "en": ""
-      },
-      "used_by": {
-       "ja": "",
-       "en": ""
-      },
-      "declare": {
-       "ja": "",
-       "en": ""
-      },
-      "effect": {
-       "ja": "",
-       "en": "This rule varies depending on the battlepack selected for your army:\n\n**General's Handbook 2024-25**\nModels cannot move across, be set up on or end moves on any part of this terrain feature.\n\n**General's Handbook 2025-26**\nModels cannot move across, be set up on or end moves on any part of this terrain feature.\n\n**General's Handbook 2026-27**\nModels cannot move across, be set up on or end moves on any part of this terrain feature."
-      }
-     },
-     "own": false,
-     "kw_ja": "",
-     "kw_en": "",
-     "cast": null,
-     "cp": null,
-     "note": []
-    }
-   ],
-   "keywords": [
-    [
-     "陣営地形",
-     "Faction Terrain"
-    ],
-    [
-     "飛行",
-     "Fly"
-    ],
-    [
-     "秩序の大同盟",
-     "Order"
-    ],
-    [
-     "カラドロン・オーヴァーロード",
-     "Kharadron Overlords"
-    ]
-   ],
-   "keyword_fix": {},
-   "regiment": [],
-   "notes_en": "",
-   "wargear": null
   }
  ]
 }

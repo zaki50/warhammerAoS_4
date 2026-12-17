@@ -1,6 +1,6 @@
 # バトルタクティックカード一覧
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 
 ## General's Handbook 2025-26
@@ -76,6 +76,14 @@
 - **Command From the Front**（Strike、5VP）: You complete this battle tactic at the end of your turn if there are 2 or more friendly **HEROES** on the battlefield, all friendly **HEROES** are within 9" of a visible enemy unit and no friendly **HEROES** were slain this turn.
 - **Daring Rescue**（Affray、5VP）: You complete this battle tactic at the end of your turn if an enemy unit that was in combat at the start of the turn was destroyed by a combat attack made by a friendly unit that charged this turn.
 - **Hero of Legend**（Domination、5VP）: You complete this battle tactic at the end of your turn if you control an objective wholly outside your territory that you did not control at the start of the turn and a friendly **HERO** is contesting that objective.
+
+### 焦土戦術(Scorched Earth)
+
+**カード効果:** 自軍は以下のアビリティを使用できる： 各ターンにつき1回（アーミー）、自軍側ターン終了時 **火を放て** **宣言**：このターン中に『**アタック**』アビリティを使用していない味方ユニットを最大3個まで選択する。選択するユニットのうち1個までは、このターン中に配置されたばかりのものでもよい。選択されたユニットごとに、そのユニットが争奪中である**陣営地形**でない特殊地形または作戦目標を1個選択する。 **効果**：以降バトル終了時まで、選択された特殊地形または作戦目標は、自軍によって**炎上**させられたものとして扱われる。
+
+- **着火(Ignite)**（襲撃(Strike)、5VP）: 自軍側ターン終了時に、自軍側が戦場にあるすべての力を秘めし地形を確保しており、自軍がこのターン中に『力を秘めし地形の解放』アビリティを使用していた場合、この戦術目標は達成される。
+- **燻る地(Smoulder)**（乱闘(Affray)、5VP）: 自軍側ターン終了時に、3個以上の異なる特殊地形または作戦目標が自軍によって**炎上**させられており、そのうち少なくとも2個が自軍側陣地に入っていない場合、この戦術目標は達成される。
+- **焼却(Incinerate)**（支配(Domination)、5VP）: 自軍側ターン終了時に、自軍側陣地内に入っていない**陣営地形**でない特殊地形および作戦目標が、すべて自軍によって**炎上**させられていた場合、この戦術目標は達成される。
 
 ### Siege of Ashes
 

@@ -8,7 +8,7 @@
   "alliance": "Order",
   "title_en": "Kharadron Overlords",
   "title_ja": null,
-  "data_version": 499
+  "data_version": 514
  },
  "units": [
   {
@@ -619,7 +619,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 80,
+   "points": 90,
    "models": 10,
    "base": "25mm",
    "reinforce": true,
@@ -811,7 +811,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 280,
+   "points": 290,
    "models": 1,
    "base": "120 x 92mm",
    "reinforce": false,
@@ -1106,7 +1106,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 430,
+   "points": 440,
    "models": 1,
    "base": "170 x 105mm",
    "reinforce": false,
@@ -1604,7 +1604,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 260,
+   "points": 270,
    "models": 1,
    "base": "50mm",
    "reinforce": false,

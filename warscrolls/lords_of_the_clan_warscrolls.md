@@ -1,6 +1,6 @@
 # Lords of the Clan ウォースクロール一覧
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 全12 ウォースクロール（Spearhead 版 0 件は除外。--include-spearhead で含められる）
 
@@ -44,7 +44,7 @@
 
 ## Grove Guardian
 
-**ポイント:** 200pt / **モデル数:** 1 / **ベースサイズ:** 105 × 70mm
+**ポイント:** 190pt / **モデル数:** 1 / **ベースサイズ:** 105 × 70mm
 
 **増援不可**
 
@@ -80,7 +80,7 @@
 
 ## Kurnoth Hunters with Greatbows
 
-**ポイント:** 190pt / **モデル数:** 3 / **ベースサイズ:** 50mm
+**ポイント:** 170pt / **モデル数:** 3 / **ベースサイズ:** 50mm
 
 **ステータス:**
 
@@ -169,7 +169,7 @@
 
 ## Scourge of Aqshy: Kurnoth Hunters with Greatswords
 
-**ポイント:** 220pt / **モデル数:** 3 / **ベースサイズ:** 50mm
+**ポイント:** 210pt / **モデル数:** 3 / **ベースサイズ:** 50mm
 
 **ステータス:**
 
@@ -198,7 +198,7 @@
 
 ## Scourge of Aqshy: Treelord Ancient
 
-**ポイント:** 290pt / **モデル数:** 1 / **ベースサイズ:** 105 x 70mm
+**ポイント:** 260pt / **モデル数:** 1 / **ベースサイズ:** 105 x 70mm
 
 **増援不可**
 
@@ -327,7 +327,7 @@
 
 ## The Lady of Vines
 
-**ポイント:** 280pt / **モデル数:** 1 / **ベースサイズ:** 80mm
+**ポイント:** 260pt / **モデル数:** 1 / **ベースサイズ:** 80mm
 
 **増援不可**
 

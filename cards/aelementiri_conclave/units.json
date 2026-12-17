@@ -8,7 +8,7 @@
   "alliance": "Order",
   "title_en": "Aelementiri Conclave",
   "title_ja": null,
-  "data_version": 499
+  "data_version": 514
  },
  "units": [
   {
@@ -544,7 +544,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 390,
+   "points": 370,
    "models": 1,
    "base": "100mm",
    "reinforce": false,
@@ -1556,7 +1556,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 140,
+   "points": 130,
    "models": 1,
    "base": "40mm",
    "reinforce": false,

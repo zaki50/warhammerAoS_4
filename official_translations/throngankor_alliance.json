@@ -81,7 +81,6 @@
   "Vulkite Berzerkers with Bladed Slingshields": "ヴァルカイト・バーザーカー（刃ありし投げ盾装備）",
   "Vulkite Berzerkers with Fyresteel Weapons": "ヴァルカイト・バーザーカー（焔鋼の武器装備）",
   "Vulkyn Flameseekers": "ヴルキン・フレイムシーカー",
-  "Zontari Endrin Dock": "ゾンターリ・エンドリン船渠",
   "The Chosen Axes": "選び抜かれし戦斧"
  },
  "weapon_names": {
@@ -226,14 +225,12 @@
   "Combat Engineers": "戦闘工兵員",
   "Command the Fleet": "艦隊司令",
   "Commanding Presence": "傑出した存在感",
-  "Cover": "遮蔽物",
   "Dauntless Assault": "揺るぎなき強襲",
   "Doomseeker|Oathbound": "誓いを帯びし者",
   "Doomseeker|Runic Power": "ルーンの力",
   "Drothmasters": "ドロス遣い",
   "Duty Unto Death": "殉死の義務",
   "Emergency Field Repairs": "緊急野戦修理",
-  "Endrinworks Outpost": "エンドリン前哨部隊",
   "Expendable Munitions": "使い捨て兵器",
   "Fearless Charge": "恐れ無き突進",
   "First Rule of Grungsson": "グランソンの第一原則",
@@ -242,7 +239,6 @@
   "Grizzled Buccaneers": "白髭混じりの海賊",
   "Grudgeblast Auto-Endrin": "グラッジブラスト・オートエンドリン",
   "Heavy Bomb Racks": "大型爆弾ラック",
-  "Impassable": "通行不可",
   "Incoming!": "敵接近！",
   "Lashing Tail": "叩きつける尾",
   "Light Bomb Racks": "小型爆弾ラック",
@@ -263,8 +259,6 @@
   "Protection of the Void": "虚無の防護",
   "Raging Inferno": "荒れ狂う業火",
   "Read the Winds": "風読み",
-  "Release The Auto-Endrins": "オートエンドリン出撃",
-  "Repair Routines": "修理ルーチン",
   "Royal Retinue": "王家の近衛",
   "Runic Empowerment": "ルーン強化",
   "Scourge of Aqshy: Auric Runeson on Magmadroth|Battle Damaged": "バトルダメージ",
@@ -713,20 +707,6 @@
   "Vulkite Berzerkers with Fyresteel Weapons|Whirlwind of Destruction": {
    "timing": "パッシブ",
    "effect": "このユニットが1個以上の**宿怨マーク**を持つ間、このユニットは近接武器の【攻撃回数】に+1の修正を受ける。"
-  },
-  "Zontari Endrin Dock|Endrinworks Outpost": {
-   "timing": "自軍側ヒーローフェイズ",
-   "declare": "味方オートエンドリンを1個または戦場から取り除かれた代替のオートエンドリンを1個選択する。",
-   "effect": "D6の製造ロールを1個する。味方エンドリンマスター（可導気球スーツ装備）またはエンドリン・マスター（エンドリンハーネス装備）がこの特殊地形の3mv以内に一部でも入っている場合、その製造ロールは+1の修正を受ける。ロール結果が4+であれば、この特殊地形の6mv以内に全体が入るように、かつあらゆる敵ユニットから3mvより遠く離れた戦場の位置に、代替のオートエンドリンを1個配置する。"
-  },
-  "Zontari Endrin Dock|Release The Auto-Endrins": {
-   "timing": "初期配置フェイズ",
-   "effect": "味方**ナルファイアー・オートエンドリン**1個、**スタンクラウド・オートエンドリン**1個、**グラッジブラスト・オートエンドリン**1個（オートエンドリンのウォースクロール参照）を自軍側陣地内に一部でも入るように、かつこの特殊地形の6mv以内に全体が入るように、なおかつあらゆる敵ユニットから9mvより遠く離れている戦場の位置に配置する。"
-  },
-  "Zontari Endrin Dock|Repair Routines": {
-   "timing": "自軍側ヒーローフェイズ",
-   "declare": "この特殊地形の3mv以内に一部でも入っている味方**飛行艦**を1個選択する。",
-   "effect": "D6の修理ロールを1個する。味方**エンドリンマスター（可導気球スーツ装備）**または**エンドリン・マスター（エンドリンハーネス装備）**がこの特殊地形の3mv以内に一部でも入っている場合、その修理ロールは+1の修正を受ける。ロール結果が4+であれば、選択された味方飛行艦を**回復（3）**する。"
   },
   "Stone and Sky": {
    "timing": "各ターンにつき1回（アーミー）、バトルラウンドの開始時",

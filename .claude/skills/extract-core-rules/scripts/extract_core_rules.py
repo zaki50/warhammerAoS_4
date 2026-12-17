@@ -14,7 +14,7 @@
   python3 extract_core_rules.py --dump dump.json --check        # 訳の抜け・古い訳・未使用の訳
   python3 extract_core_rules.py --dump dump.json --lookups x.json   # 訳の当て先 (英語つき) を書き出す
 """
-import argparse, hashlib, json, os, re, sys
+import argparse, json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "..", "_lib"))
@@ -28,8 +28,7 @@ ABILITY_FIELDS = (("timing", "phaseDetails", "タイミング"), ("used_by", "us
                   ("declare", "declare", "宣言"), ("effect", "effect", "効果"))
 
 
-def en_hash(s):
-    return hashlib.sha1(re.sub(r"\s+", " ", s or "").strip().encode()).hexdigest()[:8]
+en_hash = T.en_hash
 
 
 def provenance(dump_path, data_version):

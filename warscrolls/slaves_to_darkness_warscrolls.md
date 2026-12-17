@@ -1,6 +1,6 @@
 # Slaves to Darkness ウォースクロール一覧
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 全63 ウォースクロール（Spearhead 版 4 件は除外。--include-spearhead で含められる）
 
@@ -9,7 +9,7 @@
 
 ## Abraxia, Spear of the Everchosen
 
-**ポイント:** 230pt / **モデル数:** 1 / **ベースサイズ:** 100mm
+**ポイント:** 220pt / **モデル数:** 1 / **ベースサイズ:** 100mm
 
 **増援不可**
 
@@ -51,7 +51,7 @@
 
 ## Archaon, the Everchosen
 
-**ポイント:** 780pt / **モデル数:** 1 / **ベースサイズ:** 160mm
+**ポイント:** 760pt / **モデル数:** 1 / **ベースサイズ:** 160mm
 
 **増援不可**
 
@@ -135,7 +135,7 @@
 
 ## Centaurion Marshal
 
-**ポイント:** 120pt / **モデル数:** 1 / **ベースサイズ:** 80mm
+**ポイント:** 100pt / **モデル数:** 1 / **ベースサイズ:** 80mm
 
 **増援不可**
 
@@ -469,7 +469,7 @@
 **アビリティ:**
 
 - **Oracular Visions**（Once Per Turn (Army), Your Hero Phase）
-  - 宣言: Pick a friendly **WARRIORS OF CHAOS** unit wholly within 12" of this unit to be the target and roll a dice.
+  - 宣言: Pick a friendly **WARRIORS OF CHAOS** unit wholly within 12" of this unit to be the target.
   - 効果: If this unit successfully cast a spell this phase, the target has **WARD (5+)** until the start of your next turn. Otherwise, the target has **WARD (6+)** until the start of your next turn.
 
 **連隊オプション:**
@@ -894,7 +894,7 @@
 
 ## Darkoath Savagers
 
-**ポイント:** 90pt / **モデル数:** 10 / **ベースサイズ:** 32mm [3], 28.5mm [7]
+**ポイント:** 110pt / **モデル数:** 10 / **ベースサイズ:** 32mm [3], 28.5mm [7]
 
 **ステータス:**
 
@@ -957,7 +957,7 @@
 
 ## Darkoath Wilderfiend
 
-**ポイント:** 120pt / **モデル数:** 1 / **ベースサイズ:** 60mm
+**ポイント:** 130pt / **モデル数:** 1 / **ベースサイズ:** 60mm
 
 **増援不可**
 
@@ -1276,7 +1276,7 @@
 
 ## Gunnar Brand
 
-**ポイント:** 180pt / **モデル数:** 1 / **ベースサイズ:** 32mm
+**ポイント:** 190pt / **モデル数:** 1 / **ベースサイズ:** 32mm
 
 **増援不可**
 
@@ -1664,7 +1664,7 @@
 
 ## Scourge of Aqshy: Chaos Lord on Karkadrak
 
-**ポイント:** 200pt / **モデル数:** 1 / **ベースサイズ:** 90 x 52mm
+**ポイント:** 190pt / **モデル数:** 1 / **ベースサイズ:** 90 x 52mm
 
 **増援不可**
 

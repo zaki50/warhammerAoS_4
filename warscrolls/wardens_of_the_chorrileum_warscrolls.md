@@ -1,6 +1,6 @@
 # Wardens of the Chorrileum ウォースクロール一覧
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 全19 ウォースクロール（Spearhead 版 0 件は除外。--include-spearhead で含められる）
 
@@ -79,7 +79,7 @@
 
 ## Eidolon of Mathlann, Aspect of the Sea
 
-**ポイント:** 310pt / **モデル数:** 1 / **ベースサイズ:** 100mm
+**ポイント:** 290pt / **モデル数:** 1 / **ベースサイズ:** 100mm
 
 **増援不可**
 
@@ -125,7 +125,7 @@
 
 ## Eidolon of Mathlann, Aspect of the Storm
 
-**ポイント:** 280pt / **モデル数:** 1 / **ベースサイズ:** 100mm
+**ポイント:** 260pt / **モデル数:** 1 / **ベースサイズ:** 100mm
 
 **増援不可**
 
@@ -271,7 +271,7 @@
 
 ## Ikon of the Storm
 
-**ポイント:** 130pt / **モデル数:** 1 / **ベースサイズ:** 40mm
+**ポイント:** 140pt / **モデル数:** 1 / **ベースサイズ:** 40mm
 
 **増援不可**
 
@@ -379,7 +379,7 @@
 
 ## Isharann Tidecaster
 
-**ポイント:** 100pt / **モデル数:** 1 / **ベースサイズ:** 32mm
+**ポイント:** 110pt / **モデル数:** 1 / **ベースサイズ:** 32mm
 
 **増援不可**
 
@@ -450,7 +450,7 @@
 
 ## Mathaela, Oracle of the Abyss
 
-**ポイント:** 150pt / **モデル数:** 1 / **ベースサイズ:** 40mm
+**ポイント:** 180pt / **モデル数:** 1 / **ベースサイズ:** 40mm
 
 **増援不可**
 
@@ -493,7 +493,7 @@
 
 ## Namarti Reavers
 
-**ポイント:** 110pt / **モデル数:** 10 / **ベースサイズ:** 32mm
+**ポイント:** 130pt / **モデル数:** 10 / **ベースサイズ:** 32mm
 
 **ステータス:**
 
@@ -549,7 +549,7 @@
 
 ## Scourge of Aqshy: Isharann Tidecaster
 
-**ポイント:** 120pt / **モデル数:** 1 / **ベースサイズ:** 32mm
+**ポイント:** 110pt / **モデル数:** 1 / **ベースサイズ:** 32mm
 
 **増援不可**
 
@@ -584,7 +584,7 @@
 
 ## Scourge of Aqshy: Namarti Reavers
 
-**ポイント:** 100pt / **モデル数:** 10 / **ベースサイズ:** 32mm
+**ポイント:** 130pt / **モデル数:** 10 / **ベースサイズ:** 32mm
 
 **ステータス:**
 

@@ -8,7 +8,7 @@
   "alliance": "Chaos",
   "title_en": "The Oracles of Fate",
   "title_ja": null,
-  "data_version": 499
+  "data_version": 514
  },
  "units": [
   {
@@ -46,7 +46,7 @@
    ],
    "ward": "6+",
    "additional": [],
-   "points": 120,
+   "points": 130,
    "models": 10,
    "base": "25mm",
    "reinforce": true,
@@ -224,7 +224,7 @@
    ],
    "ward": "6+",
    "additional": [],
-   "points": 130,
+   "points": 140,
    "models": 1,
    "base": "120 x 92mm",
    "reinforce": false,
@@ -1568,7 +1568,7 @@
       },
       "effect": {
        "ja": "",
-       "en": "&#x20;Enemy units cannot end a charge move within 1/2\" of a friendly **Argent Shard** that is wholly within 12\" of this unit and was set up on the battlefield in the same turn."
+       "en": "Any number of friendly **Argent Shards** can use the ‘Sorcerous Duplication’ ability in the same phase."
       }
      },
      "own": false,
@@ -1783,6 +1783,39 @@
     },
     {
      "name": {
+      "ja": "Masters of the Silver Towers",
+      "en": "",
+      "own": false,
+      "fix": [],
+      "note": []
+     },
+     "fields": {
+      "timing": {
+       "ja": "",
+       "en": "Passive"
+      },
+      "used_by": {
+       "ja": "",
+       "en": ""
+      },
+      "declare": {
+       "ja": "",
+       "en": ""
+      },
+      "effect": {
+       "ja": "",
+       "en": "Any number of friendly **Argent Shards** can use the ‘Sorcerous Duplication’ ability in the same phase."
+      }
+     },
+     "own": false,
+     "kw_ja": "",
+     "kw_en": "",
+     "cast": null,
+     "cp": null,
+     "note": []
+    },
+    {
+     "name": {
       "ja": "All Belongs to Tzeentch",
       "en": "",
       "own": false,
@@ -1805,39 +1838,6 @@
       "effect": {
        "ja": "",
        "en": "You control the target objective."
-      }
-     },
-     "own": false,
-     "kw_ja": "",
-     "kw_en": "",
-     "cast": null,
-     "cp": null,
-     "note": []
-    },
-    {
-     "name": {
-      "ja": "Masters of the Silver Towers",
-      "en": "",
-      "own": false,
-      "fix": [],
-      "note": []
-     },
-     "fields": {
-      "timing": {
-       "ja": "",
-       "en": "Passive"
-      },
-      "used_by": {
-       "ja": "",
-       "en": ""
-      },
-      "declare": {
-       "ja": "",
-       "en": ""
-      },
-      "effect": {
-       "ja": "",
-       "en": "Enemy units cannot end a charge move within 1/2\" of a friendly **Argent Shard** that is wholly within 12\" of this unit and was set up on the battlefield in the same turn."
       }
      },
      "own": false,
@@ -1926,7 +1926,7 @@
    ],
    "ward": "5+",
    "additional": [],
-   "points": 400,
+   "points": 380,
    "models": 1,
    "base": "100mm",
    "reinforce": false,
@@ -2219,7 +2219,7 @@
    ],
    "ward": "5+",
    "additional": [],
-   "points": 380,
+   "points": 390,
    "models": 1,
    "base": "100mm",
    "reinforce": false,
@@ -2475,7 +2475,7 @@
    ],
    "ward": "6+",
    "additional": [],
-   "points": 170,
+   "points": 160,
    "models": 10,
    "base": "32mm",
    "reinforce": true,

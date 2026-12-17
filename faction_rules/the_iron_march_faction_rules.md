@@ -1,6 +1,6 @@
 # The Iron March ファクションルール
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 
 ## 戦闘特性
@@ -29,7 +29,7 @@
 
 - **Engineer Kirsta Loudren**（Passive）
   - 効果: If this unit is destroyed, before removing it from play, roll a dice for each visible unit (friendly and enemy) within its combat range. On a 3+, inflict an amount of mortal damage on that unit equal to the roll.
-- **Engineer Gurrn Ashbrow**（Passive）
+- **Engineer Gurren Ashbrow**（Passive）
   - 効果: Each time this unit uses the ‘Rally’ command, you can make 3 additional rally rolls of D6.
 - **Engineer Bartel Holst**（Passive）
   - 効果: This unit has **WARD (6+)** and **STRIKE-LAST**.
@@ -40,7 +40,7 @@
   - 効果: This unit has **PRIEST (1)**.
 - **Broadmoore and Louse**（Passive）
   - 効果: Add 2 to the Attacks characteristic of this unit’s **Crew’s Leadshotters**. In addition, if this unit is destroyed, before removing it from play, roll a dice. On a 3+, you can set up a **Freeguild Marshal and Relic Envoy** wholly within 6" of this unit and not in combat. That unit has the **IRON MARCH** keyword.
-- **Master Sapper Gravelock Fiske**（Passive）
+- **Master Sapper Gavelock Fiske**（Passive）
   - 効果: This unit’s ranged weapons have **Anti‑FACTION TERRAIN (+1 Rend)** and **Anti-WAR MACHINE (+1 Rend)**.
 
 ## 伝承（呪文・奇蹟・顕現）

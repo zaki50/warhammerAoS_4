@@ -14,10 +14,44 @@ AoS 4版に策略(ストラタジェム)は無く、マッチプレイ(General's
   python3 extract_battle_tactics.py --dump dump.json --stdout
 
 dump.json は英語のみ。入手方法は fetch-dump スキルを参照。
+日本語は official_translations/battle_tactics.json (公式 PDF からの書き写し) から引く。訳は英語のハッシュ (en_hash) と
+組で持ち、英語が改訂された訳は使わず英語で出す (check-translations が「英語が改訂された」と報告する)。
 """
 import json, re, argparse, sys, os
 
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, "..", "..", "_lib"))
+import aos_translations as T  # noqa: E402
+
+TR_NAME = "battle_tactics"
+
 TYPE_LABEL = {"strike": "Strike", "affray": "Affray", "domination": "Domination"}
+TYPE_JA = {"strike": "襲撃", "affray": "乱闘", "domination": "支配"}
+
+
+class Translations:
+    """battle_tactics.json の照合。cards / tactics とも {"<id>": {"at","en_hash","name","rules"}}。"""
+
+    def __init__(self, dump_path):
+        p = os.path.join(os.path.dirname(os.path.abspath(dump_path)),
+                         "official_translations", TR_NAME + ".json")
+        self.tr = json.load(open(p, encoding="utf-8")) if os.path.exists(p) else {}
+        self.used, self.stale = set(), []
+
+    def get(self, sec, x):
+        """訳 (無い・英語が改訂されたなら {})。"""
+        v = (self.tr.get(sec) or {}).get(x["id"])
+        if not v:
+            return {}
+        self.used.add((sec, x["id"]))
+        if v.get("en_hash") != T.en_hash("%s\n%s" % (x["name"], x.get("rulesText") or "")):
+            self.stale.append((sec, x["id"], v.get("at") or x["name"]))
+            return {}
+        return v
+
+    def unused(self):
+        return [(sec, k) for sec in ("cards", "tactics") for k in (self.tr.get(sec) or {})
+                if (sec, k) not in self.used]
 
 
 def provenance(dump_path, data_version=None):
@@ -46,8 +80,9 @@ def clean(t):
     return re.sub(r"\s*\n\s*", " ", t or "").strip()
 
 
-def build(dump_path, raw):
+def build(dump_path, raw, tr=None):
     d = raw["data"]
+    tr = tr or Translations(dump_path)
     data_version = raw.get("metadata", {}).get("data_version")
     packs = {b["id"]: b for b in d.get("battlepack", [])}
     tactics_by_card = {}
@@ -69,16 +104,21 @@ def build(dump_path, raw):
         if pname:
             out.append("\n## %s\n" % pname)
         for c in sorted(cards_by_pack[pid], key=lambda x: x["name"]):
-            out.append("\n### %s\n" % c["name"])
+            ja = tr.get("cards", c)
+            out.append("\n### %s\n" % T.pair(ja.get("name"), c["name"]))
             if c.get("rulesText"):
-                out.append("**カード効果:** %s\n" % clean(c["rulesText"]))
+                out.append("**カード効果:** %s\n" % clean(ja.get("rules") or c["rulesText"]))
             for t in sorted(tactics_by_card.get(c["id"], []),
                             key=lambda x: order.get(x.get("battleTacticType"), 9)):
                 label = TYPE_LABEL.get(t.get("battleTacticType"),
                                        t.get("battleTacticType") or "")
+                ja = tr.get("tactics", t)
+                if ja:
+                    label = T.pair(TYPE_JA.get(t.get("battleTacticType")), label)
                 vp = "、%sVP" % t["victoryPoints"] if t.get("victoryPoints") else ""
                 out.append("- **%s**（%s%s）: %s" % (
-                    t["name"], label, vp, clean(t.get("rulesText"))))
+                    T.pair(ja.get("name"), t["name"]), label, vp,
+                    clean(ja.get("rules") or t.get("rulesText"))))
             n += 1
     # カードに紐づかないバトルタクティックがあれば漏らさず出力する
     orphans = tactics_by_card.get(None, [])

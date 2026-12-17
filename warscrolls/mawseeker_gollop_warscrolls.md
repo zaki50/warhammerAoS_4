@@ -1,6 +1,6 @@
 # Mawseeker Gollop ウォースクロール一覧
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 全8 ウォースクロール（Spearhead 版 0 件は除外。--include-spearhead で含められる）
 
@@ -46,7 +46,7 @@
 
 ## Cleavers
 
-**ポイント:** 220pt / **モデル数:** 3 / **ベースサイズ:** 40mm
+**ポイント:** 210pt / **モデル数:** 3 / **ベースサイズ:** 40mm
 
 **ステータス:**
 
@@ -71,7 +71,7 @@
 
 ## Gorger Mawpack
 
-**ポイント:** 240pt / **モデル数:** 5 / **ベースサイズ:** 50mm
+**ポイント:** 250pt / **モデル数:** 5 / **ベースサイズ:** 50mm
 
 **増援不可**
 
@@ -139,7 +139,7 @@
 
 ## Gutseers
 
-**ポイント:** 200pt / **モデル数:** 3 / **ベースサイズ:** 40mm
+**ポイント:** 190pt / **モデル数:** 3 / **ベースサイズ:** 40mm
 
 **ステータス:**
 

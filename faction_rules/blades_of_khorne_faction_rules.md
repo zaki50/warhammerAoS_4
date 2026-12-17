@@ -1,6 +1,6 @@
 # Blades of Khorne ファクションルール
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 
 ## 戦闘特性
@@ -96,7 +96,7 @@ Blades of Khorne armies can use the following abilities:
 
 - **Collar of Contempt**（Passive）
   - 効果: This unit can use **UNBIND** abilities as if it had **WIZARD (1).** Each time this unit successfully unbinds a spell, inflict D3 mortal damage on the caster.
-- **Ar'gath, The King of Blades**（Passive）
+- **Ar'gath, The King of Blades**（Passive / 10pt）
   - 効果: Ward rolls cannot be made for enemy **HEROES** while they are in combat with this unit.
 - **Butcher's Blade**（End of Your Turn）
   - 宣言: Pick each enemy unit that had any damage points allocated to it this turn by this unit's combat attacks to be the targets.
@@ -111,7 +111,7 @@ Brazen Mutations are unique enhancements that can be given to non-**HERO BLADES 
 
 - **Brass Flesh**（Passive / 20pt）
   - 効果: Unmodified save rolls of 5+ for this unit cannot fail.
-- **Blade-Limbs**（Passive / 20pt）
+- **Blade-Limbs**（Passive / 10pt）
   - 効果: Each time this unit is picked to use the ‘Eruption of Fury’ ability, for each unmodified hit roll of 6 for the attacks made as part of that ability, inflict an additional 3 mortal damage on each enemy unit in combat with this unit instead of D3.
 - **Scorpion Tails**（Any Combat Phase / 10pt）
   - 宣言: Pick an enemy unit in combat with this unit to be the target.

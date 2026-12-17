@@ -8,7 +8,7 @@
   "alliance": "Order",
   "title_en": "Pioneer Outpost",
   "title_ja": null,
-  "data_version": 499
+  "data_version": 514
  },
  "units": [
   {
@@ -428,7 +428,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 80,
+   "points": 90,
    "models": 10,
    "base": "25mm",
    "reinforce": true,

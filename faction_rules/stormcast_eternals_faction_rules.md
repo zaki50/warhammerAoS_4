@@ -1,6 +1,6 @@
 # Stormcast Eternals ファクションルール
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 
 ## 戦闘特性
@@ -66,7 +66,7 @@ Stormcast Eternals armies can use the following abilities:
   - 効果: While this unit is contesting an objective in friendly territory, add 3 to the control scores of friendly **STORMCAST ETERNALS** units contesting that objective.
 - **Shock and Awe**（Passive）
   - 効果: Each time this unit is set up using the 'Scions of the Storm' ability, subtract 1 from hit rolls for attacks that target this unit for the rest of the battle round. In addition, each time a friendly **STORMCAST ETERNALS** unit is set up wholly within 12"of this unit using the 'Scions of the Storm' ability, subtract 1 from hit rolls for attacks that target that unit for the rest of the battle round.
-- **Envoy of the Heavens**（Your Hero Phase / 20pt）
+- **Envoy of the Heavens**（Your Hero Phase）
   - 宣言: If a friendly **STORMCAST ETERNALS** unit was destroyed in the previous turn, pick a visible friendly **STORMCAST ETERNALS** unit wholly within 12"of this unit to be the target.
   - 効果: The target has **WARD (5+)** until the start of your next turn.
 
@@ -130,10 +130,10 @@ Stormcast Eternals armies can use the following abilities:
 
 Scars of War are unique enhancements that can be given to non-**HERO** non-**BEAST STORMCAST ETERNALS** units.  A unit can only have 1 Scar of War.
 
-- **Uncaged Lightning**（Passive / 20pt）
+- **Uncaged Lightning**（Passive / 10pt）
   - 効果: Each time an enemy unit in combat with this unit moves or is removed from the battlefield, after that ability has been resolved, if that enemy unit is on the battlefield and not in combat with this unit, inflict D3 mortal damage on that enemy unit.
 - **Veterans of Amberstone Watch**（Passive / 10pt）
-  - 効果: Enemy units do not have the **STRIKE-FIRST** keyword while they are in combat with this unit. **Designer’s Note:** *Enemy units that have* **STRIKE-LAST** *would still have* **STRIKE-LAST***; they would not be treated as having neither* **STRIKE-FIRST** *nor* **STRIKE-LAST.**
+  - 効果: Enemy units do not have the **STRIKE-FIRST** keyword while they are in combat with this unit. **Designer’s Note:** *Enemy units that have* **STRIKE-LAST** *would still have* **STRIKE-LAST**; *they would not be treated as having neither* **STRIKE-FIRST** *nor* **STRIKE-LAST.**
 - **Pyrotechnic Souls**（Passive / 10pt）
   - 効果: When this unit is destroyed, gain 3 **rage dice**.
 

@@ -8,7 +8,7 @@
   "alliance": "Chaos",
   "title_en": "Court of the Godlings",
   "title_ja": null,
-  "data_version": 499
+  "data_version": 514
  },
  "units": [
   {
@@ -812,7 +812,7 @@
    ],
    "ward": "6+",
    "additional": [],
-   "points": 100,
+   "points": 90,
    "models": 10,
    "base": "25mm",
    "reinforce": true,
@@ -947,7 +947,7 @@
    ],
    "ward": "5+",
    "additional": [],
-   "points": 260,
+   "points": 240,
    "models": 1,
    "base": "105 x 70mm",
    "reinforce": false,
@@ -1355,7 +1355,7 @@
    ],
    "ward": "6+",
    "additional": [],
-   "points": 150,
+   "points": 140,
    "models": 3,
    "base": "75 x 42mm",
    "reinforce": true,
@@ -2179,7 +2179,7 @@
    ],
    "ward": "6+",
    "additional": [],
-   "points": 80,
+   "points": 60,
    "models": 1,
    "base": "60 x 35mm",
    "reinforce": false,
@@ -2492,7 +2492,7 @@
    ],
    "ward": "5+",
    "additional": [],
-   "points": 220,
+   "points": 200,
    "models": 1,
    "base": "105 x 70mm",
    "reinforce": false,

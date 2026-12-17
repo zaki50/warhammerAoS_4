@@ -1,6 +1,6 @@
 # Kruleboyz ファクションルール
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 
 ## 戦闘特性
@@ -121,11 +121,11 @@ Monstrous Traits are enhancements that can only be given to **MONSTERS**.
 
 **KRULEBOYZ MONSTER** only
 
-- **Spittin' 'Un**（Passive / 20pt）
+- **Spittin' 'Un**（Passive / 10pt）
   - 効果: This unit is armed with the ranged weapon below, where **X** is equal to your **fury level**. Ranged Weapon **Caustic Saliva** Rng: 12" Atk: X Hit: 4+ Wnd: 3+ Rnd: 2 Dmg: D3
-- **Sly 'Un**（Once Per Battle, End of Any Turn / 10pt）
+- **Sly 'Un**（Once Per Battle, End of Any Turn / 20pt）
   - 効果: Remove this unit from the battlefield and set it up again on the battlefield more than 9" from all enemy units.
-- **Quick 'Un**（Passive / 20pt）
+- **Quick 'Un**（Passive / 10pt）
   - 効果: Add half your **fury level** (rounding up) to run rolls and charge rolls for this unit.
 
 ## 伝承（呪文・奇蹟・顕現）

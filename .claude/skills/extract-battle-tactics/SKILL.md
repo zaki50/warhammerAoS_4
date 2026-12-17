@@ -25,6 +25,20 @@ AoS 4版には 40k の策略（ストラタジェム）に当たるものが無�
 プロジェクトルートの `dump.json` を使う。無い・古い場合は `fetch-dump` スキルで端末から取得する。
 **dump.json は英語のみ**（`--lang` オプションは無い）。
 
+## 日本語訳
+
+公式の日本語版カード（PDF）の文を `official_translations/battle_tactics.json` に書くと、
+`焦土戦術(Scorched Earth)` の形で日本語が出る。訳の無いカードは英語のまま。
+
+```json
+{"_source": ["…"],
+ "cards":   {"<battle_tactic_card の id>": {"at": "Scorched Earth", "en_hash": "1a2b3c4d", "name": "…", "rules": "…"}},
+ "tactics": {"<battle_tactic の id>": {"at": "Scorched Earth > Ignite", "en_hash": "…", "name": "…", "rules": "…"}}}
+```
+
+`en_hash` は訳したときの英語（`name` と `rulesText` を改行でつないだもの）のハッシュ（`aos_translations.en_hash`）。
+英語が改訂された訳は使わず英語で出し、`check-translations` が知らせる。
+
 ## 使い方
 
 スクリプト: `scripts/extract_battle_tactics.py`（Python 3 標準ライブラリのみ）

@@ -8,7 +8,7 @@
   "alliance": "Death",
   "title_en": "Scions of Nulahmia",
   "title_ja": null,
-  "data_version": 499
+  "data_version": 514
  },
  "units": [
   {
@@ -246,7 +246,7 @@
    ],
    "ward": "6+",
    "additional": [],
-   "points": 210,
+   "points": 190,
    "models": 1,
    "base": "120 x 92mm",
    "reinforce": false,
@@ -676,7 +676,7 @@
    ],
    "ward": "6+",
    "additional": [],
-   "points": 90,
+   "points": 100,
    "models": 3,
    "base": "40mm",
    "reinforce": true,
@@ -1083,7 +1083,7 @@
    ],
    "ward": "6+",
    "additional": [],
-   "points": 160,
+   "points": 140,
    "models": 1,
    "base": "60 x 35mm",
    "reinforce": false,
@@ -1341,7 +1341,7 @@
    ],
    "ward": "6+",
    "additional": [],
-   "points": 140,
+   "points": 120,
    "models": 1,
    "base": "40mm",
    "reinforce": false,
@@ -1482,7 +1482,7 @@
    ],
    "ward": "6+",
    "additional": [],
-   "points": 170,
+   "points": 150,
    "models": 1,
    "base": "80mm",
    "reinforce": false,

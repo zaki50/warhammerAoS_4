@@ -1,6 +1,6 @@
 # Flesh-eater Courts ファクションルール
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 
 ## 戦闘特性
@@ -72,12 +72,12 @@ Flesh-eater Courts armies can use the following abilities:
 
 **HERO** only
 
-- **Stronger in Madness**（Passive / 10pt）
+- **Stronger in Madness**（Passive）
   - 効果: Ignore the first damage point that would be allocated to this unit each phase. In addition, other than the **Companion** weapon ability, weapon abilities for combat attacks that target this unit have no effect.
 - **Cruel Taskmaster**（Your Charge Phase）
   - 宣言: Pick a friendly non-**HERO FLESH‑EATER COURTS** unit wholly within 12" of this unit to be the target.
   - 効果: For the rest of the turn, you can re-roll charge rolls for the target.
-- **Savage Beyond Reason**（Passive / 40pt）
+- **Savage Beyond Reason**（Passive / 20pt）
   - 効果: Add 1 to the Attacks characteristic of this unit’s melee weapons, including **Companion** weapons, if it did not use a **FIGHT** ability in the previous turn. Add 2 to the Attacks characteristic of those weapons instead while this unit has not used a **FIGHT** ability this battle.
 
 ## 神器
@@ -87,12 +87,12 @@ Flesh-eater Courts armies can use the following abilities:
 
 **HERO** only
 
-- **Charnel Vestments**（Passive / 20pt）
+- **Charnel Vestments**（Passive / 10pt）
   - 効果: If this unit is not a **PRIEST**, it has **PRIEST (1)**. If this unit is already a **PRIEST**, add 1 to chanting rolls for this unit. If this unit is a **WIZARD**, it cannot use **SPELL** abilities and **PRAYER** abilities in the same phase.
 - **The Splintered Femur**（End of Your Turn）
   - 宣言: Pick an enemy unit in combat with this unit to be the target.
   - 効果: Roll a D3. On a 2+, pick 1 of the following: •  Inflict an amount of mortal damage on the target equal to the roll. •  Subtract 1 from the target’s power level, to a minimum of 0, until the start of your next turn. •  If the target is a **MANIFESTATION**, it is banished and removed from play.
-- **The Grisly Pennant**（Any Combat Phase / 10pt）
+- **The Grisly Pennant**（Any Combat Phase）
   - 宣言: If this unit charged this turn, pick an enemy unit in combat with it to be the target.
   - 効果: Roll a dice. If the roll is greater than the target’s Control characteristic or is a 6, the following effects apply for the rest of the turn: •  Subtract 1 from hit rolls for the target’s combat attacks. •  Add 1 to hit rolls for combat attacks made by friendly units that target that enemy unit.
 

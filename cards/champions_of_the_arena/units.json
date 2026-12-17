@@ -8,7 +8,7 @@
   "alliance": "Order",
   "title_en": "Champions of the Arena",
   "title_ja": null,
-  "data_version": 499
+  "data_version": 514
  },
  "units": [
   {
@@ -46,7 +46,7 @@
    ],
    "ward": "6+",
    "additional": [],
-   "points": 150,
+   "points": 140,
    "models": 10,
    "base": "28.5mm",
    "reinforce": true,
@@ -393,7 +393,7 @@
      "fields": {
       "timing": {
        "ja": "",
-       "en": "Once Per Turn (Army), Your Hero Phase"
+       "en": "Once Per Turn (Army), Your Combat Phase"
       },
       "used_by": {
        "ja": "",
@@ -689,7 +689,7 @@
    ],
    "ward": "6+",
    "additional": [],
-   "points": 110,
+   "points": 100,
    "models": 10,
    "base": "25mm",
    "reinforce": true,
@@ -954,7 +954,7 @@
    ],
    "ward": "6+",
    "additional": [],
-   "points": 120,
+   "points": 110,
    "models": 10,
    "base": "25mm",
    "reinforce": true,

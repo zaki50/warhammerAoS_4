@@ -16,7 +16,7 @@ check-translations は LOOKUPS に記録されたキーから未使用の訳を�
   "faction_name" はファクション名の日本語 (文字列)。
 公式訳が独自訳より優先。他ファクションのファイルは参照しない。
 """
-import json, os, re
+import hashlib, json, os, re
 
 LAYERS = ("official_translations", "own_translations")
 SECTIONS = ("unit_names", "weapon_names", "ability_names", "ability_texts",
@@ -26,6 +26,11 @@ SECTIONS = ("unit_names", "weapon_names", "ability_names", "ability_texts",
 TEXT_FIELDS = ("timing", "used_by", "declare", "effect", "keywords")
 
 _notes_cache = {}
+
+
+def en_hash(s):
+    """訳したときの英語を確かめるハッシュ (空白の違いは無視)。core_rules / battle_tactics の訳で使う。"""
+    return hashlib.sha1(re.sub(r"\s+", " ", s or "").strip().encode()).hexdigest()[:8]
 
 
 def _load_notes(base):

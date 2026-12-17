@@ -8,7 +8,7 @@
   "alliance": "Chaos",
   "title_en": "Slaves to Darkness",
   "title_ja": null,
-  "data_version": 499
+  "data_version": 514
  },
  "units": [
   {
@@ -46,7 +46,7 @@
    ],
    "ward": "5+",
    "additional": [],
-   "points": 230,
+   "points": 220,
    "models": 1,
    "base": "100mm",
    "reinforce": false,
@@ -331,7 +331,7 @@
    ],
    "ward": "5+",
    "additional": [],
-   "points": 780,
+   "points": 760,
    "models": 1,
    "base": "160mm",
    "reinforce": false,
@@ -912,7 +912,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 120,
+   "points": 100,
    "models": 1,
    "base": "80mm",
    "reinforce": false,
@@ -2406,7 +2406,7 @@
       },
       "declare": {
        "ja": "",
-       "en": "Pick a friendly **WARRIORS OF CHAOS** unit wholly within 12\" of this unit to be the target and roll a dice."
+       "en": "Pick a friendly **WARRIORS OF CHAOS** unit wholly within 12\" of this unit to be the target."
       },
       "effect": {
        "ja": "",
@@ -4584,7 +4584,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 90,
+   "points": 110,
    "models": 10,
    "base": "32mm [3], 28.5mm [7]",
    "reinforce": true,
@@ -4871,7 +4871,7 @@
    ],
    "ward": "5+",
    "additional": [],
-   "points": 120,
+   "points": 130,
    "models": 1,
    "base": "60mm",
    "reinforce": false,
@@ -6442,7 +6442,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 180,
+   "points": 190,
    "models": 1,
    "base": "32mm",
    "reinforce": false,
@@ -8375,7 +8375,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 200,
+   "points": 190,
    "models": 1,
    "base": "90 x 52mm",
    "reinforce": false,

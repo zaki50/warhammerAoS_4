@@ -1,6 +1,6 @@
 # 真紅の城塞勲爵士団(Knights of the Crimson Keep) ウォースクロール一覧
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 全6 ウォースクロール（Spearhead 版 0 件は除外。--include-spearhead で含められる）
 
@@ -9,7 +9,7 @@
 
 ## ブラッドナイト(Blood Knights)
 
-**ポイント:** 210pt / **モデル数:** 5 / **ベースサイズ:** 75 × 42mm
+**ポイント:** 190pt / **モデル数:** 5 / **ベースサイズ:** 75 × 42mm
 
 **ステータス:**
 
@@ -38,7 +38,7 @@
 
 ## フェルバット(Fell Bats)
 
-**ポイント:** 90pt / **モデル数:** 3 / **ベースサイズ:** 40mm
+**ポイント:** 100pt / **モデル数:** 3 / **ベースサイズ:** 40mm
 
 **ステータス:**
 
@@ -157,7 +157,7 @@
 
 ## アキュシーの禍事 レヴェナント・ドラコニス(Scourge of Aqshy: Revenant Draconith)
 
-**ポイント:** 290pt / **モデル数:** 1 / **ベースサイズ:** 160mm
+**ポイント:** 270pt / **モデル数:** 1 / **ベースサイズ:** 160mm
 
 **増援不可**
 
@@ -198,7 +198,7 @@
 
 ## ヴァンパイア・ロード（ナイトメア騎乗）(Vampire Lord on Nightmare Steed)
 
-**ポイント:** 170pt / **モデル数:** 1 / **ベースサイズ:** 80mm
+**ポイント:** 150pt / **モデル数:** 1 / **ベースサイズ:** 80mm
 
 **増援不可**
 

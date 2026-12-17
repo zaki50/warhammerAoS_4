@@ -1,6 +1,6 @@
 # Gloomspite Gitz ウォースクロール一覧
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 全56 ウォースクロール（Spearhead 版 4 件は除外。--include-spearhead で含められる）
 
@@ -47,7 +47,7 @@
 
 ## Arachnarok Spider with Flinger
 
-**ポイント:** 210pt / **モデル数:** 1 / **ベースサイズ:** 160mm
+**ポイント:** 190pt / **モデル数:** 1 / **ベースサイズ:** 160mm
 
 **増援不可**
 
@@ -90,7 +90,7 @@
 
 ## Arachnarok Spider with Spiderfang Warparty
 
-**ポイント:** 200pt / **モデル数:** 1 / **ベースサイズ:** 160mm
+**ポイント:** 180pt / **モデル数:** 1 / **ベースサイズ:** 160mm
 
 **増援不可**
 
@@ -324,7 +324,7 @@
 
 ## Droggz Da Sunchompa
 
-**ポイント:** 150pt / **モデル数:** 1 / **ベースサイズ:** 60mm
+**ポイント:** 130pt / **モデル数:** 1 / **ベースサイズ:** 60mm
 
 **増援不可**
 
@@ -361,7 +361,7 @@
 
 ## Fellwater Troggoths
 
-**ポイント:** 160pt / **モデル数:** 3 / **ベースサイズ:** 50mm
+**ポイント:** 150pt / **モデル数:** 3 / **ベースサイズ:** 50mm
 
 **ステータス:**
 
@@ -394,7 +394,7 @@
 
 ## Frazzlegit Shaman on War-Wheela
 
-**ポイント:** 120pt / **モデル数:** 1 / **ベースサイズ:** 120 × 92mm
+**ポイント:** 110pt / **モデル数:** 1 / **ベースサイズ:** 120 × 92mm
 
 **増援不可**
 
@@ -462,7 +462,7 @@
 
 ## Gobbapalooza
 
-**ポイント:** 150pt / **モデル数:** 5 / **ベースサイズ:** 32mm
+**ポイント:** 140pt / **モデル数:** 5 / **ベースサイズ:** 32mm
 
 **増援不可**
 
@@ -634,7 +634,7 @@
 **アビリティ:**
 
 - **Let's Get Bouncin'!**（Reaction: You declared a FIGHT ability for this unit）
-  - 効果: Pick a friendly non-**HERO MOONCLAN CAVALRY** unit that has not used a **FIGHT** ability this turn and is within this unit’s combat range to be the target. The target can be picked to use a **FIGHT** ability immediately after the **FIGHT** ability used by this unit has been resolved.
+  - 効果: Pick a friendly non-**HERO MOONCLAN CAVALRY** unit that has not used a **FIGHT** ability this turn and is within this unit’s combat range to be the target. The target can be picked to use a **FIGHT** ability immediately after the **FIGHT** ability used by this unit has been resolved. If it is picked to do so, add 1 to wound rolls for the target’s combat attacks for the rest of the turn.
 
 **連隊オプション:**
 
@@ -1312,7 +1312,7 @@
 
 ## Skitterstrand Arachnarok
 
-**ポイント:** 180pt / **モデル数:** 1 / **ベースサイズ:** 160mm
+**ポイント:** 160pt / **モデル数:** 1 / **ベースサイズ:** 160mm
 
 **増援不可**
 
@@ -1348,7 +1348,7 @@
 
 ## Skragrott, the Loonking
 
-**ポイント:** 200pt / **モデル数:** 1 / **ベースサイズ:** 60 x 35mm
+**ポイント:** 190pt / **モデル数:** 1 / **ベースサイズ:** 60 x 35mm
 
 **増援不可**
 
@@ -1386,7 +1386,7 @@
 
 ## Snarlboss
 
-**ポイント:** 100pt / **モデル数:** 1 / **ベースサイズ:** Use model
+**ポイント:** 90pt / **モデル数:** 1 / **ベースサイズ:** Use model
 
 **増援不可**
 
@@ -1423,7 +1423,7 @@
 
 ## Snarlboss on War-Wheela
 
-**ポイント:** 120pt / **モデル数:** 1 / **ベースサイズ:** 120 × 92mm
+**ポイント:** 110pt / **モデル数:** 1 / **ベースサイズ:** 120 × 92mm
 
 **増援不可**
 
@@ -1494,7 +1494,7 @@
 
 ## Snarlpack Cavalry
 
-**ポイント:** 100pt / **モデル数:** 3 / **ベースサイズ:** 75 × 42mm
+**ポイント:** 90pt / **モデル数:** 3 / **ベースサイズ:** 75 × 42mm
 
 **ステータス:**
 
@@ -1735,7 +1735,7 @@
 
 ## Trugg, the Troggoth King
 
-**ポイント:** 340pt / **モデル数:** 1 / **ベースサイズ:** 100mm
+**ポイント:** 320pt / **モデル数:** 1 / **ベースサイズ:** 100mm
 
 **増援不可**
 

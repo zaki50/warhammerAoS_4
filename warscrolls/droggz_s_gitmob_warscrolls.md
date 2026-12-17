@@ -1,6 +1,6 @@
 # Droggz's Gitmob ウォースクロール一覧
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 全11 ウォースクロール（Spearhead 版 0 件は除外。--include-spearhead で含められる）
 
@@ -43,7 +43,7 @@
 
 ## Droggz Da Sunchompa
 
-**ポイント:** 150pt / **モデル数:** 1 / **ベースサイズ:** 60mm
+**ポイント:** 130pt / **モデル数:** 1 / **ベースサイズ:** 60mm
 
 **増援不可**
 
@@ -80,7 +80,7 @@
 
 ## Frazzlegit Shaman on War-Wheela
 
-**ポイント:** 120pt / **モデル数:** 1 / **ベースサイズ:** 120 × 92mm
+**ポイント:** 110pt / **モデル数:** 1 / **ベースサイズ:** 120 × 92mm
 
 **増援不可**
 
@@ -185,7 +185,7 @@
 
 ## Snarlboss
 
-**ポイント:** 100pt / **モデル数:** 1 / **ベースサイズ:** Use model
+**ポイント:** 90pt / **モデル数:** 1 / **ベースサイズ:** Use model
 
 **増援不可**
 
@@ -222,7 +222,7 @@
 
 ## Snarlboss on War-Wheela
 
-**ポイント:** 120pt / **モデル数:** 1 / **ベースサイズ:** 120 × 92mm
+**ポイント:** 110pt / **モデル数:** 1 / **ベースサイズ:** 120 × 92mm
 
 **増援不可**
 
@@ -293,7 +293,7 @@
 
 ## Snarlpack Cavalry
 
-**ポイント:** 100pt / **モデル数:** 3 / **ベースサイズ:** 75 × 42mm
+**ポイント:** 90pt / **モデル数:** 3 / **ベースサイズ:** 75 × 42mm
 
 **ステータス:**
 

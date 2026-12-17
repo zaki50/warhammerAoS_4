@@ -8,7 +8,7 @@
   "alliance": "Destruction",
   "title_en": "Krazogg’s Grunta Stampede",
   "title_ja": null,
-  "data_version": 499
+  "data_version": 514
  },
  "units": [
   {
@@ -636,7 +636,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 250,
+   "points": 230,
    "models": 1,
    "base": "120 x 92mm",
    "reinforce": false,
@@ -976,7 +976,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 270,
+   "points": 250,
    "models": 1,
    "base": "120 x 92mm",
    "reinforce": false,

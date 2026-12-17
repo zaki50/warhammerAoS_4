@@ -8,7 +8,7 @@
   "alliance": "Chaos",
   "title_en": "Helsmiths of Hashut",
   "title_ja": null,
-  "data_version": 499
+  "data_version": 514
  },
  "units": [
   {
@@ -1551,7 +1551,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 70,
+   "points": 80,
    "models": 10,
    "base": "25mm",
    "reinforce": true,

@@ -1,6 +1,6 @@
 # Da King's Gitz ウォースクロール一覧
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 全28 ウォースクロール（Spearhead 版 0 件は除外。--include-spearhead で含められる）
 
@@ -96,7 +96,7 @@
 
 ## Fellwater Troggoths
 
-**ポイント:** 160pt / **モデル数:** 3 / **ベースサイズ:** 50mm
+**ポイント:** 150pt / **モデル数:** 3 / **ベースサイズ:** 50mm
 
 **ステータス:**
 
@@ -162,7 +162,7 @@
 
 ## Gobbapalooza
 
-**ポイント:** 150pt / **モデル数:** 5 / **ベースサイズ:** 32mm
+**ポイント:** 140pt / **モデル数:** 5 / **ベースサイズ:** 32mm
 
 **増援不可**
 
@@ -291,7 +291,7 @@
 **アビリティ:**
 
 - **Let's Get Bouncin'!**（Reaction: You declared a FIGHT ability for this unit）
-  - 効果: Pick a friendly non-**HERO MOONCLAN CAVALRY** unit that has not used a **FIGHT** ability this turn and is within this unit’s combat range to be the target. The target can be picked to use a **FIGHT** ability immediately after the **FIGHT** ability used by this unit has been resolved.
+  - 効果: Pick a friendly non-**HERO MOONCLAN CAVALRY** unit that has not used a **FIGHT** ability this turn and is within this unit’s combat range to be the target. The target can be picked to use a **FIGHT** ability immediately after the **FIGHT** ability used by this unit has been resolved. If it is picked to do so, add 1 to wound rolls for the target’s combat attacks for the rest of the turn.
 
 **連隊オプション:**
 
@@ -713,7 +713,7 @@
 
 ## Skragrott, the Loonking
 
-**ポイント:** 200pt / **モデル数:** 1 / **ベースサイズ:** 60 x 35mm
+**ポイント:** 190pt / **モデル数:** 1 / **ベースサイズ:** 60 x 35mm
 
 **増援不可**
 

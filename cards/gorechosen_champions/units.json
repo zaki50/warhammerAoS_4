@@ -8,7 +8,7 @@
   "alliance": "Chaos",
   "title_en": "Gorechosen Champions",
   "title_ja": null,
-  "data_version": 499
+  "data_version": 514
  },
  "units": [
   {
@@ -329,7 +329,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 110,
+   "points": 120,
    "models": 1,
    "base": "40mm",
    "reinforce": false,

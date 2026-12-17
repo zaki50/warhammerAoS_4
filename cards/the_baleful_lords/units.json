@@ -8,7 +8,7 @@
   "alliance": "Chaos",
   "title_en": "The Baleful Lords",
   "title_ja": null,
-  "data_version": 499
+  "data_version": 514
  },
  "units": [
   {
@@ -468,7 +468,7 @@
    ],
    "ward": "5+",
    "additional": [],
-   "points": 430,
+   "points": 420,
    "models": 1,
    "base": "100mm",
    "reinforce": false,

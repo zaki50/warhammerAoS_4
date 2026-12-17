@@ -1,6 +1,6 @@
 # The Magnate's Crew ウォースクロール一覧
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 全14 ウォースクロール（Spearhead 版 0 件は除外。--include-spearhead で含められる）
 
@@ -9,7 +9,7 @@
 
 ## Arkanaut Frigate
 
-**ポイント:** 280pt / **モデル数:** 1 / **ベースサイズ:** 120 x 92mm
+**ポイント:** 290pt / **モデル数:** 1 / **ベースサイズ:** 120 x 92mm
 
 **増援不可**
 
@@ -53,7 +53,7 @@
 
 ## Arkanaut Ironclad
 
-**ポイント:** 430pt / **モデル数:** 1 / **ベースサイズ:** 170 x 105mm
+**ポイント:** 440pt / **モデル数:** 1 / **ベースサイズ:** 170 x 105mm
 
 **増援不可**
 
@@ -141,7 +141,7 @@
 
 ## Brokk Grungsson, Lord-Magnate of Barak-Nar
 
-**ポイント:** 260pt / **モデル数:** 1 / **ベースサイズ:** 50mm
+**ポイント:** 270pt / **モデル数:** 1 / **ベースサイズ:** 50mm
 
 **増援不可**
 

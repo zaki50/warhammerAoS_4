@@ -1,6 +1,6 @@
 # Draconith Skywing ウォースクロール一覧
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 全7 ウォースクロール（Spearhead 版 0 件は除外。--include-spearhead で含められる）
 
@@ -104,7 +104,7 @@
 
 ## Knight-Draconis
 
-**ポイント:** 200pt / **モデル数:** 1 / **ベースサイズ:** 105 x 70mm
+**ポイント:** 180pt / **モデル数:** 1 / **ベースサイズ:** 105 x 70mm
 
 **増援不可**
 
@@ -194,7 +194,7 @@
 
 ## Stormdrake Guard
 
-**ポイント:** 290pt / **モデル数:** 2 / **ベースサイズ:** 105 x 70mm
+**ポイント:** 280pt / **モデル数:** 2 / **ベースサイズ:** 105 x 70mm
 
 **ステータス:**
 
@@ -233,7 +233,7 @@
 
 ## Stormdrake Guard (1 model)
 
-**ポイント:** 150pt / **モデル数:** 1 / **ベースサイズ:** 105 x 70mm
+**ポイント:** 140pt / **モデル数:** 1 / **ベースサイズ:** 105 x 70mm
 
 **増援不可**
 
@@ -276,7 +276,7 @@
 
 ## Stormreach Portal
 
-**ポイント:** 20pt / **モデル数:** 1 / **ベースサイズ:** Use model
+**モデル数:** 1 / **ベースサイズ:** Use model
 
 **増援不可**
 

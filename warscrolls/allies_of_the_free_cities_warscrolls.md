@@ -1,8 +1,8 @@
 # Allies of the Free Cities ウォースクロール一覧
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
-全61 ウォースクロール（Spearhead 版 0 件は除外。--include-spearhead で含められる）
+全62 ウォースクロール（Spearhead 版 0 件は除外。--include-spearhead で含められる）
 
 
 ---
@@ -139,8 +139,6 @@
 
 **ポイント:** 160pt / **モデル数:** 9 / **ベースサイズ:** 32mm [4], 28.5mm [5]
 
-**増援不可**
-
 **ステータス:**
 
 | 移動力 | 体力 | 防御力 | 確保力 | 加護 |
@@ -164,13 +162,13 @@
 
 **キーワード:** Infantry, Champion (1/9), Ward (6+), Order, Cities of Sigmar, Duardin, Allies of the Free Cities
 
-**ノート:** This unit cannot be reinforced. This unit can only be taken in an Allies of the Free Cities Army of Renown.
+**ノート:** This unit can only be taken in an Allies of the Free Cities Army of Renown.
 
 ---
 
 ## Amethyst Knellmage
 
-**ポイント:** 110pt / **モデル数:** 1 / **ベースサイズ:** 32mm
+**ポイント:** 100pt / **モデル数:** 1 / **ベースサイズ:** 32mm
 
 **増援不可**
 
@@ -679,7 +677,7 @@
 
 ## Conqueror Cogfort
 
-**ポイント:** 420pt / **モデル数:** 1 / **ベースサイズ:** 160mm
+**ポイント:** 400pt / **モデル数:** 1 / **ベースサイズ:** 160mm
 
 **増援不可**
 
@@ -793,6 +791,37 @@
 **キーワード:** Infantry, Champion, Musician (1/10), Standard Bearer (1/10), Order, Cities of Sigmar, Aelf
 
 **ノート:** This unit will move to Warhammer Legends on 1 June 2027.
+
+---
+
+## Dawners Triumph
+
+**モデル数:** 1 / **ベースサイズ:** 100mm
+
+**増援不可**
+
+**ステータス:**
+
+| 移動力 | 体力 | 防御力 | 確保力 | 加護 |
+|---|---|---|---|---|
+| - | 8 | 4+ | - | 6+ |
+
+**アビリティ:**
+
+- **Fury of the Faithful**（Any Combat Phase）
+  - 宣言: Pick a visible enemy unit within 6" of this terrain feature to be the target.
+  - 効果: If this terrain feature is in combat, apply the effect below. Otherwise, roll a dice. On a 3+, apply the effect below. For the rest of the turn, melee weapons used by friendly **CITIES OF SIGMAR INFANTRY** and **CAVALRY** units have **Crit (Auto-wound)** for attacks that target that enemy unit.
+- **Hauled to War**（Once Per Turn (Army), Reaction: You declared the ‘Normal Move’ ability for a **CITIES OF SIGMAR INFANTRY** unit within 3" of this terrain feature）
+  - 効果: After that ‘Normal Move’ ability has been resolved, pick a point on the battlefield within 1" of the unit that used that ability and within 6" of this terrain feature. Remove this terrain feature from the battlefield and set it up again within 1" of that point and more than 3" from all enemy units.
+
+**地形ルール:**
+
+- **Cover:** This rule varies depending on the battlepack selected for your army: **General's Handbook 2024-25** Subtract 1 from **hit rolls** for attacks that target a unit that is behind or wholly on this terrain feature, unless that unit **charged** this turn or has the **FLY** keyword. **General's Handbook 2025-26** Subtract 1 from **hit rolls** for attacks that target a unit that is behind or wholly on this terrain feature, unless that unit **charged** this turn or has the **FLY** keyword. **General's Handbook 2026-27** Subtract 1 from hit rolls for attacks that target a unit that is behind or wholly on this terrain feature, unless that unit charged this turn or has the **FLY** keyword.
+- **Impassable:** This rule varies depending on the battlepack selected for your army: **General's Handbook 2024-25** Models cannot move across, be set up on or end moves on any part of this terrain feature. **General's Handbook 2025-26** Models cannot move across, be set up on or end moves on any part of this terrain feature. **General's Handbook 2026-27** Models cannot move across, be set up on or end moves on any part of this terrain feature.
+
+**装備オプション:** The following universal terrain abilities apply to this terrain feature (Terrain, 1.2): Cover, Impassable’
+
+**キーワード:** Faction Terrain, Ward (6+), Order, Cities of Sigmar
 
 ---
 
@@ -1604,7 +1633,7 @@
 
 ## Ironweld Great Cannon
 
-**ポイント:** 140pt / **モデル数:** 1 / **ベースサイズ:** 90mm
+**ポイント:** 130pt / **モデル数:** 1 / **ベースサイズ:** 90mm
 
 **増援不可**
 
@@ -1736,7 +1765,7 @@
 
 ## Mallus Forgepriest
 
-**ポイント:** 130pt / **モデル数:** 1 / **ベースサイズ:** 28.5mm
+**ポイント:** 120pt / **モデル数:** 1 / **ベースサイズ:** 28.5mm
 
 **増援不可**
 
@@ -2121,7 +2150,7 @@
 
 ## Wildercorps Hunters
 
-**ポイント:** 120pt / **モデル数:** 11 / **ベースサイズ:** 40mm [2], 28.5mm [3], 25mm [6]
+**ポイント:** 110pt / **モデル数:** 11 / **ベースサイズ:** 40mm [2], 28.5mm [3], 25mm [6]
 
 **ステータス:**
 

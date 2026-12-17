@@ -1,6 +1,6 @@
 # Slaves to Darkness ファクションルール
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 
 ## 戦闘特性
@@ -114,7 +114,7 @@
 - **Aelfskin Scroll**（Once Per Battle, Reaction: Opponent declared a SPELL ability for a WIZARD within 18" of this unit）
   - 効果: Pick a visible friendly **SLAVES TO DARKNESS WIZARD** within 18" of this unit. After that **SPELL** ability has been resolved, that friendly **WIZARD** can use a **SPELL** ability as if it were your hero phase, and the casting roll for that spell is equal to the casting roll for that enemy spell. Do not count that spell towards the number of **SPELL** abilities that friendly **WIZARD** can use this phase.
 - **Darkflame Pendant**（Passive）
-  - 効果: Weapons used for attacks that target this unit have a maximum Damage characteristic of 1.
+  - 効果: Subtract 1 from the Damage characteristic of weapons used for attacks that target this unit.
 - **Rune of Murder**（Once Per Battle, Any Combat Phase）
   - 宣言: Pick 1 of this unit’s melee weapons to be the target.
   - 効果: Pick 1 of the following effects: • Inflict 3 mortal damage on this unit. Then, double the target weapon’s Attacks characteristic for the rest of the turn. • Add D6 to the target weapon’s Attacks characteristic for the rest of the turn.

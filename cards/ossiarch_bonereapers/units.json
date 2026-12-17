@@ -8,7 +8,7 @@
   "alliance": "Death",
   "title_en": "Ossiarch Bonereapers",
   "title_ja": null,
-  "data_version": 499
+  "data_version": 514
  },
  "units": [
   {
@@ -1438,7 +1438,7 @@
      "10"
     ]
    ],
-   "points": 450,
+   "points": 420,
    "models": 1,
    "base": "120 x 92mm",
    "reinforce": false,
@@ -1919,7 +1919,7 @@
    ],
    "ward": "6+",
    "additional": [],
-   "points": 140,
+   "points": 120,
    "models": 1,
    "base": "120 × 92mm",
    "reinforce": false,
@@ -2321,7 +2321,7 @@
      "6"
     ]
    ],
-   "points": 180,
+   "points": 150,
    "models": 1,
    "base": "120 x 92mm",
    "reinforce": false,
@@ -4884,7 +4884,7 @@
    ],
    "ward": "6+",
    "additional": [],
-   "points": 90,
+   "points": 80,
    "models": 5,
    "base": "32mm",
    "reinforce": true,

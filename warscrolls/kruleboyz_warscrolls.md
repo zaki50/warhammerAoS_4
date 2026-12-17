@@ -1,6 +1,6 @@
 # Kruleboyz ウォースクロール一覧
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 全27 ウォースクロール（Spearhead 版 0 件は除外。--include-spearhead で含められる）
 
@@ -9,7 +9,7 @@
 
 ## Beast-skewer Killbow
 
-**ポイント:** 130pt / **モデル数:** 1 / **ベースサイズ:** 90 x 52mm
+**ポイント:** 120pt / **モデル数:** 1 / **ベースサイズ:** 90 x 52mm
 
 **増援不可**
 
@@ -845,7 +845,7 @@
 
 ## Snatchaboss on Sludgeraker Beast
 
-**ポイント:** 180pt / **モデル数:** 1 / **ベースサイズ:** 120 x 92mm
+**ポイント:** 170pt / **モデル数:** 1 / **ベースサイズ:** 120 x 92mm
 
 **増援不可**
 

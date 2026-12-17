@@ -1,7 +1,21 @@
 # Spearhead: General's Handbook 2026-27: Matched Play Battlepack（共通ルール）
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
+
+## Sparks of Aqshy
+
+(**HERO** only) These enhancements cannot be given to units in Regiments of Renown.
+
+- **Tinderbox Charge**（Your Shooting Phase）
+  - 宣言: Pick a visible **Place of Power** within 12" of this unit to be the target.
+  - 効果: Inflict D3 mortal damage on every unit (friendly and enemy) within 3" of the target. Until the start of your next turn, that **Place of Power** cannot be picked to be the target of the ‘Activate Place of Power’ ability.
+- **Magma-Tunnel Map**（Once Per Battle, Your Movement Phase）
+  - 宣言: If this unit is within 3" of a **Place of Power** and is not in combat, pick a visible friendly non-**HERO** unit that is not in combat and is within 3" of the same **Place of Power** to be the target. If this **HERO** is **INFANTRY** or **CAVALRY**, it can also be picked to be a second target.
+  - 効果: Remove the target unit(s) from the battlefield and set them up on the battlefield with every model in the target unit(s) within 3" of a **Place of Power** and more than 9" from all enemy units.
+- **Rage Runes**（End of Any Turn）
+  - 宣言: Pick an enemy unit in combat with this unit to be the target. Then, pick another friendly unit that is not in combat and has not used the ‘Eruption of Fury’ ability this phase to be the **fire support**.
+  - 効果: Pick 1 of the ranged weapons the **fire support** is armed with. Spend up to 3 **rage dice**. Using the ranged weapon you picked, resolve a number of **shooting attacks** against the target equal to the number of **rage dice** you spent. Those attacks cannot score critical hits. Instead, for each unmodified hit roll of 6 for those attacks: •  Inflict an additional D3 mortal damage on each enemy unit within 3" of the target. •  Your opponent must increase their **fury level** by 1, to a maximum of 7. For each unmodified hit roll of 1 for those attacks, allocate D3 mortal damage to each friendly unit in combat with the target after the damage sequence has been resolved (ward rolls cannot be made for those damage points). The **fire support** cannot use the ‘Eruption of Fury’ ability for the rest of the phase. **Designer’s Note: Rage dice** *do not add to the Attacks characteristic of the weapon you pick; if you spend 3* **rage dice** *to use this ability, you only make 3 shooting attacks.*
 
 ## Season Rules 2026-27
 

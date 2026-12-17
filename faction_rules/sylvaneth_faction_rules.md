@@ -1,6 +1,6 @@
 # Sylvaneth ファクションルール
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 
 ## 戦闘特性
@@ -101,8 +101,8 @@ Sylvaneth armies can use the following abilities:
 
 - **Dancing Mystflies**（Reaction: Opponent declared a **SPELL** ability for an unit within 30" of this unit）
   - 効果: • If this unit is not a **WIZARD**, it can use the 'Unbind' ability as if it had **WIZARD (1)**. Otherwise, it can use the 'Unbind' ability an additional time each phase. • If this unit successfully unbinds the spell being reacted to and the caster is within the **creeping overgrowth**, inflict an amount of mortal damage on the caster equal to the difference between the casting roll and the unbinding roll, to a maximum of 6.
-- **Glamourweave**（Passive / 20pt）
-  - 効果: Each phase, you can re-roll 1 hit roll, 1 wound roll and 1 save roll for this unit.
+- **Glamourweave**（Passive / 10pt）
+  - 効果: Each turn, you can re-roll 1 hit roll, 1 wound roll and 1 save roll for this unit.
 - **Amulet of Resonance**（End of Any Turn）
   - 効果: If this unit used the ‘Eruption of Fury’ ability this turn or you spent **rage dice** as part of the ‘Fight Through the Pain’ ability when resolving the damage sequence for this unit this turn, give 1 ritual point to each visible friendly **SYLVANETH PRIEST** wholly within 12" of this unit.
 
@@ -124,7 +124,7 @@ Sylvaneth armies can use the following abilities:
 
 Aspects of the Deepwoods are unique enhancements that can only be given to non-**HERO** non-**MONSTER** **SYLVANETH** units. A unit can only have 1 Aspect of the Deepwoods.
 
-- **Aspect of Harvestboon**（Passive / 10pt）
+- **Aspect of Harvestboon**（Passive / 20pt）
   - 効果: Add 2" to this unit’s Move characteristic while it is wholly within the **creeping overgrowth.**
 - **Aspect of Ironbark**（Passive / 10pt）
   - 効果: When resolving the damage sequence for this unit, if you spend **rage dice** as part of the ‘Fight Through the Pain’ ability, you can re-roll any of the dice that determine whether damage points are removed from this unit’s damage pool. After the damage sequence has been resolved, if you rolled a total of 10+ on those re-rolls, this ability has no effect for the rest of the battle

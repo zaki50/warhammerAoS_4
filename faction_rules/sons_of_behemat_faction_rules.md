@@ -1,6 +1,6 @@
 # Sons of Behemat ファクションルール
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 
 ## 戦闘特性
@@ -12,19 +12,19 @@ Sons of Behemat armies can use the following abilities:
 
 - **Take A Run At It**（Once Per Turn (Army), Your Movement Phase）
   - 宣言: Pick any number of friendly **BIG** or **LITTLE** units to be the targets.
-  - 効果: Roll a dice. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise. • Pick an enemy unit in combat with the target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. You can pick this effect for multiple targets. • The target is **building momentum** for the rest of the turn. • If the target is within 3" of a battlefield edge, remove it from the battlefield and set it up in reserve **beyond the horizon**. • For the rest of the phase, the target can pass through enemy models and terrain features when using **MOVE** abilities as if it had **FLY**.
+  - 効果: Roll a dice and add the current battle round number to it. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise. • Pick an enemy unit in combat with the target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. You can pick this effect for multiple targets. • The target is **building momentum** for the rest of the turn. • If the target is within 3" of a battlefield edge, remove it from the battlefield and set it up in reserve **beyond the horizon**. • For the rest of the phase, the target can pass through enemy models and terrain features when using **MOVE** abilities as if it had **FLY**.
 - **Argy Bargy**（Once Per Turn (Army), Your Charge Phase）
   - 宣言: Pick any number of friendly **BIG** or **LITTLE** units to be the targets.
-  - 効果: Roll a dice. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise. • Pick an enemy unit in combat with the target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. You can pick this effect for multiple targets. • If the target is **building momentum**, it is no longer **building momentum** and is **getting ready** for the rest of the turn instead. • For the rest of the turn, each time the target makes a pile-in move, add 3" to the distance it can move.
+  - 効果: Roll a dice and add the current battle round number to it. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise. • Pick an enemy unit in combat with the target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. You can pick this effect for multiple targets. • If the target is **building momentum**, it is no longer **building momentum** and is **getting ready** for the rest of the turn instead. • For the rest of the turn, each time the target makes a pile-in move, add 3" to the distance it can move.
 - **Wrathful Rampage**（Once Per Turn (Army), Any Combat Phase）
   - 宣言: Pick any number of friendly **SONS OF BEHEMAT** units to be the targets.
-  - 効果: Roll a dice. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise. • Pick an enemy unit in combat with the target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. You can pick this effect for multiple targets. • If the target is **LITTLE** and is **getting ready**, it is no longer **getting ready** and has **STRIKE-FIRST** for the rest of the turn instead. • If the target is **BIG** and is **getting ready**, it is no longer **getting ready**. Instead, either it has **STRIKE-FIRST** for the rest of the turn or it is **prepping the big one** for the rest of the turn.
+  - 効果: Roll a dice and add the current battle round number to it. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise. • Pick an enemy unit in combat with the target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. You can pick this effect for multiple targets. • If the target is **LITTLE** and is **getting ready**, it is no longer **getting ready** and has **STRIKE-FIRST** for the rest of the turn instead. • If the target is **BIG** and is **getting ready**, it is no longer **getting ready**. Instead, either it has **STRIKE-FIRST** for the rest of the turn or it is **prepping the big one** for the rest of the turn.
 - **Haring Back**（Once Per Turn (Army), End of Your Turn）
   - 宣言: If a friendly unit is in reserve **beyond the horizon**, you must pick that unit to use this ability.
   - 効果: Set up that unit within 1" of a battlefield edge and more than 9" from all enemy units. If it is not possible to set it up, it wanders off and is automatically destroyed.
 - **The Big One**（Once Per Turn (Army), End of Your Turn）
   - 宣言: Pick any number of friendly **BIG** or **LITTLE** units to be the targets.
-  - 効果: Roll a dice. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise. • Pick an enemy unit in combat with the target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. You can pick this effect for multiple targets. • If the target is **prepping the big one**, pick an enemy unit in combat with it and roll any number of dice. If any of the rolls are a 1, the target is no longer **prepping the big one**. Otherwise, add the results together, then inflict an amount of mortal damage on that enemy unit equal to the total.
+  - 効果: Roll a dice and add the current battle round number to it. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise. • Pick an enemy unit in combat with the target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. You can pick this effect for multiple targets. • If the target is **prepping the big one**, pick an enemy unit in combat with it and roll any number of dice. If any of the rolls are a 1, the target is no longer **prepping the big one**. Otherwise, add the results together, then inflict an amount of mortal damage on that enemy unit equal to the total.
 
 ## 戦闘陣形
 
@@ -133,24 +133,24 @@ Cracked Heels are unique enhancements that can be given to **Mancrusher Gargants
 
 ### Realm-Shaking Rampages（出典: Destruction Battletome: Sons of Behemat）
 
-A Realm-shaking Rampage is a unique enhancement that can be given to non-**UNIQUE** **BIG** units. A unit can only have 1 Realm-shaking Rampage, but, unless specified otherwise, a unit can use multiple **RAMPAGE** abilities in the same turn.
+A Realm-shaking Rampage is a unique enhancement that can be given to non-**UNIQUE** **BIG** units. A unit can only have 1 Realm-shaking Rampage, but, unless specified otherwise, a unit can use multiple **RAMPAGE** abilities in the same turn. Any number of units can be given a Realm-shaking Rampage.
 
-- **Hammer Throw**（Once Per Turn (Army), Your Shooting Phase / 20pt）
+- **Hammer Throw**（Once Per Turn (Army), Your Shooting Phase / 10pt）
   - 宣言: If this unit is not in combat, pick a friendly **Mancrusher Gargant** within its combat range to be the target.
   - 効果: Roll 3D6. On a 4+, remove the target from the battlefield and set it up again wholly within a number of inches of this unit equal to the roll and visible to this unit. It can be set up in combat. The target cannot use **CHARGE** abilities for the rest of the turn. If the target is set up in combat: • Inflict D3 mortal damage on the target. • Inflict 1 mortal damage on each enemy unit in combat with the target. • The target has charged this turn.
-- **Earthshaking Roar**（Once Per Turn (Army), Any Combat Phase / 20pt）
+- **Earthshaking Roar**（Once Per Turn (Army), Any Combat Phase / 10pt）
   - 宣言: Pick an enemy unit in combat with this unit to be the target.
   - 効果: Make a rampage roll of D6. On a 3+, the target cannot use commands for the rest of the turn.
-- **Battered Shrimp**（Once Per Turn (Army), Any Combat Phase / 20pt）
+- **Battered Shrimp**（Once Per Turn (Army), Any Combat Phase / 10pt）
   - 宣言: Pick an enemy non-**MONSTER HERO** in combat with this unit to be the target
   - 効果: Both players roll off. If you win the roll-off, roll off again. Keep rolling off in this way until you lose the roll-off. Then, inflict an amount of mortal damage on the target equal to the number of roll-offs made as part of this ability that you won this turn.
-- **Windmill Walloping**（Once Per Turn (Army), Any Combat Phase / 20pt）
+- **Windmill Walloping**（Once Per Turn (Army), Any Combat Phase / 10pt）
   - 宣言: Pick an enemy **MONSTER** or **WAR MACHINE** in combat with this unit to be the target.
   - 効果: Roll a number of dice equal to the target's Health characteristic. Add 1 to each roll for each consecutive turn in which the target was picked to be the target of this ability. For each 6+, allocate 1 mortal damage to the target (ward rolls cannot be made for those damage points).
-- **Colossal Slam**（Once Per Turn (Army), Any Combat Phase / 20pt）
+- **Colossal Slam**（Once Per Turn (Army), Any Combat Phase / 10pt）
   - 宣言: Pick an enemy **MONSTER** or **WAR MACHINE** that has no more than 1 model and is in combat with this unit to be the target.
   - 効果: If 2 or more friendly **BIG** or **LITTLE** units are in combat with the target, apply the effect below. Otherwise, make a rampage roll of D6. Subtract 1 from the roll if the target has a higher Health characteristic than this unit. On a 3+, apply the effect below. Remove the target from the battlefield and set it up again in combat with this unit. Then, inflict D3 mortal damage on the target.
-- **Rancid Flatulence**（Once Per Battle (Army), End of Any Turn / 20pt）
+- **Rancid Flatulence**（Once Per Battle (Army), End of Any Turn / 10pt）
   - 効果: For the rest of the turn, enemy units have a maximum control score of 1 while they are in combat with this unit.
 
 ## 伝承（呪文・奇蹟・顕現）
@@ -160,11 +160,11 @@ A Realm-shaking Rampage is a unique enhancement that can be given to non-**UNIQU
 
 - **Rock Bottom**（Your Hero Phase / 詠唱/詠誦値 3）
   - 宣言: Pick a friendly **SONS OF BEHEMAT PRIEST** to chant this prayer, pick a visible friendly **SONS OF BEHEMAT** unit wholly within 12" of them to be the target, then make a chanting roll of D6.
-  - 効果: If the chanting roll was 6+, you can pick another eligible unit to be a second target. Until the start of your next turn: •  Ignore the effects of the ‘Battle Damaged’ ability on each target. •  Each target has **WARD (6+)**.
+  - 効果: If the chanting roll was 6+, you can pick another eligible unit to be a second target. Until the start of your next turn: •  Ignore the effects of the ‘Battle Damaged’ ability on each target. •  Each target has **WARD (5+)**.
 - **The Terrible Toes**（Your Hero Phase / 詠唱/詠誦値 4）
   - 宣言: Pick a friendly **SONS OF BEHEMAT PRIEST** to chant this prayer, pick a visible enemy unit within 18" of them to be the target, then make a chanting roll of D6.
   - 効果: Roll a dice for each model in the target unit. If the chanting roll was 8+, add 1 to the roll. For each 6+, inflict 1 mortal damage on the target. Then, if any enemy models are slain by this ability, halve the target’s Move characteristic until the start of your next turn.
-- **Vocal Tectonics**（Your Hero Phase / 詠唱/詠誦値 5）
+- **Vocal Tectonics**（Your Hero Phase / 詠唱/詠誦値 4）
   - 宣言: Pick a friendly **SONS OF BEHEMAT PRIEST** to chant this prayer, pick a visible enemy unit within 12" of them to be the target, then make a chanting roll of D6.
   - 効果: If the chanting roll was 10+, you can pick another eligible unit to be a second target. Until the start of your next turn, each target has **STRIKE-LAST**.
 

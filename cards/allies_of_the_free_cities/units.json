@@ -8,7 +8,7 @@
   "alliance": "Order",
   "title_en": "Allies of the Free Cities",
   "title_ja": null,
-  "data_version": 499
+  "data_version": 514
  },
  "units": [
   {
@@ -598,7 +598,7 @@
    "points": 160,
    "models": 9,
    "base": "32mm [4], 28.5mm [5]",
-   "reinforce": false,
+   "reinforce": true,
    "ranged": [],
    "melee": [
     {
@@ -707,7 +707,7 @@
    ],
    "keyword_fix": {},
    "regiment": [],
-   "notes_en": "This unit cannot be reinforced. This unit can only be taken in an Allies of the Free Cities Army of Renown.",
+   "notes_en": "This unit can only be taken in an Allies of the Free Cities Army of Renown.",
    "wargear": {
     "ja": "",
     "en": "***Each model in this unit is armed with Vulkyn Weapons.***\n\n• ***1/9 models is a Kyndledroth and must replace their weapons with Kyndledroth’s Fangs.***\n• ***The champion is a Vulkyn Runefather and cannot replace their weapons.***",
@@ -749,7 +749,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 110,
+   "points": 100,
    "models": 1,
    "base": "32mm",
    "reinforce": false,
@@ -3046,7 +3046,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 420,
+   "points": 400,
    "models": 1,
    "base": "160mm",
    "reinforce": false,
@@ -3627,6 +3627,210 @@
    "regiment": [],
    "notes_en": "This unit will move to Warhammer Legends on 1 June 2027.",
    "wargear": null
+  },
+  {
+   "id": "19112625-8ec0-4db1-adc5-4ebafaacc332",
+   "name": {
+    "ja": "Dawners Triumph",
+    "en": "",
+    "own": false,
+    "fix": [],
+    "note": []
+   },
+   "legends": false,
+   "spearhead": false,
+   "stats": [
+    [
+     "移動力",
+     "Move",
+     "-"
+    ],
+    [
+     "体力",
+     "Health",
+     "8"
+    ],
+    [
+     "防御力",
+     "Save",
+     "4+"
+    ],
+    [
+     "確保力",
+     "Control",
+     "-"
+    ]
+   ],
+   "ward": "6+",
+   "additional": [],
+   "points": null,
+   "models": 1,
+   "base": "100mm",
+   "reinforce": false,
+   "ranged": [],
+   "melee": [],
+   "abilities": [
+    {
+     "name": {
+      "ja": "Fury of the Faithful",
+      "en": "",
+      "own": false,
+      "fix": [],
+      "note": []
+     },
+     "fields": {
+      "timing": {
+       "ja": "",
+       "en": "Any Combat Phase"
+      },
+      "used_by": {
+       "ja": "",
+       "en": ""
+      },
+      "declare": {
+       "ja": "",
+       "en": "Pick a visible enemy unit within 6\" of this terrain feature to be the target."
+      },
+      "effect": {
+       "ja": "",
+       "en": "If this terrain feature is in combat, apply the effect below. Otherwise, roll a dice. On a 3+, apply the effect below.\n\nFor the rest of the turn, melee weapons used by friendly **CITIES OF SIGMAR INFANTRY** and **CAVALRY** units have **Crit (Auto-wound)** for attacks that target that enemy unit."
+      }
+     },
+     "own": false,
+     "kw_ja": "",
+     "kw_en": "",
+     "cast": null,
+     "cp": null,
+     "note": []
+    },
+    {
+     "name": {
+      "ja": "Hauled to War",
+      "en": "",
+      "own": false,
+      "fix": [],
+      "note": []
+     },
+     "fields": {
+      "timing": {
+       "ja": "",
+       "en": "Once Per Turn (Army), Reaction: You declared the ‘Normal Move’ ability for a **CITIES OF SIGMAR INFANTRY** unit within 3\" of this terrain feature"
+      },
+      "used_by": {
+       "ja": "",
+       "en": ""
+      },
+      "declare": {
+       "ja": "",
+       "en": ""
+      },
+      "effect": {
+       "ja": "",
+       "en": "After that ‘Normal Move’ ability has been resolved, pick a point on the battlefield within 1\" of the unit that used that ability and within 6\" of this terrain feature. Remove this terrain feature from the battlefield and set it up again within 1\" of that point and more than 3\" from all enemy units."
+      }
+     },
+     "own": false,
+     "kw_ja": "",
+     "kw_en": "",
+     "cast": null,
+     "cp": null,
+     "note": []
+    }
+   ],
+   "terrain": [
+    {
+     "name": {
+      "ja": "Cover",
+      "en": "",
+      "own": false,
+      "fix": [],
+      "note": []
+     },
+     "fields": {
+      "timing": {
+       "ja": "",
+       "en": ""
+      },
+      "used_by": {
+       "ja": "",
+       "en": ""
+      },
+      "declare": {
+       "ja": "",
+       "en": ""
+      },
+      "effect": {
+       "ja": "",
+       "en": "This rule varies depending on the battlepack selected for your army:\n\n**General's Handbook 2024-25**\nSubtract 1 from **hit rolls** for attacks that target a unit that is behind or wholly on this terrain feature, unless that unit **charged** this turn or has the **FLY** keyword.\n\n**General's Handbook 2025-26**\nSubtract 1 from **hit rolls** for attacks that target a unit that is behind or wholly on this terrain feature, unless that unit **charged** this turn or has the **FLY** keyword.\n\n**General's Handbook 2026-27**\nSubtract 1 from hit rolls for attacks that target a unit that is behind or wholly on this terrain feature, unless that unit charged this turn or has the **FLY** keyword."
+      }
+     },
+     "own": false,
+     "kw_ja": "",
+     "kw_en": "",
+     "cast": null,
+     "cp": null,
+     "note": []
+    },
+    {
+     "name": {
+      "ja": "Impassable",
+      "en": "",
+      "own": false,
+      "fix": [],
+      "note": []
+     },
+     "fields": {
+      "timing": {
+       "ja": "",
+       "en": ""
+      },
+      "used_by": {
+       "ja": "",
+       "en": ""
+      },
+      "declare": {
+       "ja": "",
+       "en": ""
+      },
+      "effect": {
+       "ja": "",
+       "en": "This rule varies depending on the battlepack selected for your army:\n\n**General's Handbook 2024-25**\nModels cannot move across, be set up on or end moves on any part of this terrain feature.\n\n**General's Handbook 2025-26**\nModels cannot move across, be set up on or end moves on any part of this terrain feature.\n\n**General's Handbook 2026-27**\nModels cannot move across, be set up on or end moves on any part of this terrain feature."
+      }
+     },
+     "own": false,
+     "kw_ja": "",
+     "kw_en": "",
+     "cast": null,
+     "cp": null,
+     "note": []
+    }
+   ],
+   "keywords": [
+    [
+     "Faction Terrain",
+     ""
+    ],
+    [
+     "Ward (6+)",
+     ""
+    ],
+    [
+     "Order",
+     ""
+    ],
+    [
+     "Cities of Sigmar",
+     ""
+    ]
+   ],
+   "keyword_fix": {},
+   "regiment": [],
+   "notes_en": "",
+   "wargear": {
+    "ja": "",
+    "en": "The following universal terrain abilities apply to this terrain feature (Terrain, 1.2): Cover, Impassable’",
+    "fix": []
+   }
   },
   {
    "id": "97409fbc-dfb4-4872-8b3f-d3f0ccb9fb24",
@@ -7335,7 +7539,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 140,
+   "points": 130,
    "models": 1,
    "base": "90mm",
    "reinforce": false,
@@ -7921,7 +8125,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 130,
+   "points": 120,
    "models": 1,
    "base": "28.5mm",
    "reinforce": false,
@@ -9656,7 +9860,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 120,
+   "points": 110,
    "models": 11,
    "base": "40mm [2], 28.5mm [3], 25mm [6]",
    "reinforce": true,

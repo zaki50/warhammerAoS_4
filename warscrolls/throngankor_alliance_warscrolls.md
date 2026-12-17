@@ -1,8 +1,8 @@
 # スロンガンコール連合軍(Throngankor Alliance) ウォースクロール一覧
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
-全63 ウォースクロール（Spearhead 版 0 件は除外。--include-spearhead で含められる）
+全62 ウォースクロール（Spearhead 版 0 件は除外。--include-spearhead で含められる）
 
 
 ---
@@ -137,7 +137,7 @@
 
 ## アルカノート・カンパニー(Arkanaut Company)
 
-**ポイント:** 80pt / **モデル数:** 10 / **ベースサイズ:** 25mm
+**ポイント:** 90pt / **モデル数:** 10 / **ベースサイズ:** 25mm
 
 **ステータス:**
 
@@ -173,7 +173,7 @@
 
 ## アルカノート・フリゲート(Arkanaut Frigate)
 
-**ポイント:** 280pt / **モデル数:** 1 / **ベースサイズ:** 120 x 92mm
+**ポイント:** 290pt / **モデル数:** 1 / **ベースサイズ:** 120 x 92mm
 
 **増援不可**
 
@@ -217,7 +217,7 @@
 
 ## アルカノート・アイアンクラッド(Arkanaut Ironclad)
 
-**ポイント:** 430pt / **モデル数:** 1 / **ベースサイズ:** 170 x 105mm
+**ポイント:** 440pt / **モデル数:** 1 / **ベースサイズ:** 170 x 105mm
 
 **増援不可**
 
@@ -684,7 +684,7 @@
 
 ## バラク＝ナール富貴卿ブロック・グランソン(Brokk Grungsson, Lord-Magnate of Barak-Nar)
 
-**ポイント:** 260pt / **モデル数:** 1 / **ベースサイズ:** 50mm
+**ポイント:** 270pt / **モデル数:** 1 / **ベースサイズ:** 50mm
 
 **増援不可**
 
@@ -1424,7 +1424,7 @@
 
 ## 溶岩の戦炉(Magmic Battleforge)
 
-**モデル数:** 1 / **ベースサイズ:** Use model
+**ポイント:** 20pt / **モデル数:** 1 / **ベースサイズ:** Use model
 
 **増援不可**
 
@@ -1614,7 +1614,7 @@
 
 ## アキュシーの禍事 オーリック・ルーンサン（マグマドロス騎乗）(Scourge of Aqshy: Auric Runeson on Magmadroth)
 
-**ポイント:** 330pt / **モデル数:** 1 / **ベースサイズ:** 120 x 92mm
+**ポイント:** 300pt / **モデル数:** 1 / **ベースサイズ:** 120 x 92mm
 
 **増援不可**
 
@@ -2331,35 +2331,3 @@
 **装備オプション:** このユニット内の各兵は「ヴルキンの武器」を装備している。 • 1/9の兵はキンドルドロスであり、その武器を「キンドルドロスの牙」に置き換える。 • 豪傑はヴルキン・ルーンファーザーであり、その武器を置き換えることはできない。
 
 **キーワード:** 歩兵、豪傑（1/9）、加護（6+）、秩序の大同盟、カザライト・ホールド、ドゥアーディン、グリムドロン（Infantry, Champion (1/9), Ward (6+), Order, Khazalite Holds, Duardin, Grimmdron）
-
----
-
-## ゾンターリ・エンドリン船渠(Zontari Endrin Dock)
-
-**ポイント:** 20pt / **モデル数:** 1 / **ベースサイズ:** 80mm
-
-**増援不可**
-
-**ステータス:**
-
-| 移動力 | 体力 | 防御力 | 確保力 |
-|---|---|---|---|
-| - | 10 | 3+ | - |
-
-**アビリティ:**
-
-- **エンドリン前哨部隊(Endrinworks Outpost)**（自軍側ヒーローフェイズ）
-  - 宣言: ~~味方オートエンドリンを1個または戦場から取り除かれた~~==戦場から取り除かれた味方オートエンドリンまたは==代替のオートエンドリンを1個選択する。
-  - 効果: D6の製造ロールを1個する。味方エンドリンマスター（可導気球スーツ装備）またはエンドリン~~・~~マスター（エンドリンハーネス装備）がこの特殊地形の3mv以内に一部でも入っている場合、その製造ロールは+1の修正を受ける。ロール結果が4+であれば、この特殊地形の6mv以内に全体が入るように、かつあらゆる敵ユニットから3mvより遠く離れた戦場の位置に、代替のオートエンドリンを1個配置する。
-- **修理ルーチン(Repair Routines)**（自軍側ヒーローフェイズ）
-  - 宣言: この特殊地形の3mv以内に一部でも入っている味方**飛行艦**を1個選択する。
-  - 効果: D6の修理ロールを1個する。味方**エンドリンマスター（可導気球スーツ装備）**または**エンドリン~~・~~マスター（エンドリンハーネス装備）**がこの特殊地形の3mv以内に一部でも入っている場合、その修理ロールは+1の修正を受ける。ロール結果が4+であれば、選択された味方飛行艦を**回復（3）**する。
-- **オートエンドリン出撃(Release The Auto-Endrins)**（初期配置フェイズ）
-  - 効果: 味方**ナルファイアー・オートエンドリン**1個、**スタンクラウド・オートエンドリン**1個、**グラッジブラスト・オートエンドリン**1個（オートエンドリンのウォースクロール参照）を自軍側陣地内に一部でも入るように、かつこの特殊地形の6mv以内に全体が入るように、なおかつあらゆる敵ユニットから9mvより遠く離れている戦場の位置に配置する。
-
-**地形ルール:**
-
-- **遮蔽物(Cover):** This rule varies depending on the battlepack selected for your army: **General's Handbook 2024-25** Subtract 1 from **hit rolls** for attacks that target a unit that is behind or wholly on this terrain feature, unless that unit **charged** this turn or has the **FLY** keyword. **General's Handbook 2025-26** Subtract 1 from **hit rolls** for attacks that target a unit that is behind or wholly on this terrain feature, unless that unit **charged** this turn or has the **FLY** keyword. **General's Handbook 2026-27** Subtract 1 from hit rolls for attacks that target a unit that is behind or wholly on this terrain feature, unless that unit charged this turn or has the **FLY** keyword.
-- **通行不可(Impassable):** This rule varies depending on the battlepack selected for your army: **General's Handbook 2024-25** Models cannot move across, be set up on or end moves on any part of this terrain feature. **General's Handbook 2025-26** Models cannot move across, be set up on or end moves on any part of this terrain feature. **General's Handbook 2026-27** Models cannot move across, be set up on or end moves on any part of this terrain feature.
-
-**キーワード:** 陣営地形、飛行、秩序の大同盟、カラドロン・オーヴァーロード（Faction Terrain, Fly, Order, Kharadron Overlords）

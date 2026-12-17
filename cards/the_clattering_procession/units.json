@@ -8,7 +8,7 @@
   "alliance": "Death",
   "title_en": "The Clattering Procession",
   "title_ja": null,
-  "data_version": 499
+  "data_version": 514
  },
  "units": [
   {
@@ -508,7 +508,7 @@
    ],
    "ward": "5+",
    "additional": [],
-   "points": 120,
+   "points": 110,
    "models": 2,
    "base": "60 x 35mm",
    "reinforce": true,
@@ -830,7 +830,7 @@
    ],
    "ward": "5+",
    "additional": [],
-   "points": 160,
+   "points": 140,
    "models": 1,
    "base": "75 x 42mm",
    "reinforce": false,

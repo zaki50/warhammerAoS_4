@@ -8,7 +8,7 @@
   "alliance": "Death",
   "title_en": "Knights of the Crimson Keep",
   "title_ja": null,
-  "data_version": 499
+  "data_version": 514
  },
  "units": [
   {
@@ -46,7 +46,7 @@
    ],
    "ward": "6+",
    "additional": [],
-   "points": 210,
+   "points": 190,
    "models": 5,
    "base": "75 × 42mm",
    "reinforce": true,
@@ -242,7 +242,7 @@
    ],
    "ward": "6+",
    "additional": [],
-   "points": 90,
+   "points": 100,
    "models": 3,
    "base": "40mm",
    "reinforce": true,
@@ -1026,7 +1026,7 @@
    ],
    "ward": "6+",
    "additional": [],
-   "points": 290,
+   "points": 270,
    "models": 1,
    "base": "160mm",
    "reinforce": false,
@@ -1280,7 +1280,7 @@
    ],
    "ward": "6+",
    "additional": [],
-   "points": 170,
+   "points": 150,
    "models": 1,
    "base": "80mm",
    "reinforce": false,

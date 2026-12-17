@@ -1,6 +1,6 @@
 # ヘルスミス・オヴ・ハシュット(Helsmiths of Hashut) ファクションルール
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 
 ## 戦闘特性
@@ -117,7 +117,7 @@
 
 『破滅呪の装置』は**ヘルスミス・オヴ・ハシュット・戦闘兵器**・ユニットに付与できる固有強化である。 1個のユニットは、『破滅呪の装置』を1個だけ持つことができる。
 
-- **地獄の駆動装置(Infernal Motivators)**（パッシブ / 20pt）
+- **地獄の駆動装置(Infernal Motivators)**（パッシブ / 10pt）
   - 効果: このユニットの【移動力】は+2mvの修正を受ける。
 - **~~台地固定~~==大地固定==スタビライザー(Earthwrack Stabilisers)**（パッシブ / 10pt）
   - 効果: このユニットが現在のターン中に突撃を実行していない場合、このユニットの近接武器の【貫通値】は+1の修正を受ける。

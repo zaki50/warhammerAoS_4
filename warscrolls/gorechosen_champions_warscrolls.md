@@ -1,6 +1,6 @@
 # Gorechosen Champions ウォースクロール一覧
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 全9 ウォースクロール（Spearhead 版 0 件は除外。--include-spearhead で含められる）
 
@@ -78,7 +78,7 @@
 
 ## Deathbringer
 
-**ポイント:** 110pt / **モデル数:** 1 / **ベースサイズ:** 40mm
+**ポイント:** 120pt / **モデル数:** 1 / **ベースサイズ:** 40mm
 
 **増援不可**
 

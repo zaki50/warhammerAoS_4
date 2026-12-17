@@ -1,6 +1,6 @@
 # Decadent Host ウォースクロール一覧
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 全19 ウォースクロール（Spearhead 版 0 件は除外。--include-spearhead で含められる）
 
@@ -113,7 +113,7 @@
 
 ## Daemonettes
 
-**ポイント:** 100pt / **モデル数:** 10 / **ベースサイズ:** 25mm
+**ポイント:** 90pt / **モデル数:** 10 / **ベースサイズ:** 25mm
 
 **ステータス:**
 
@@ -476,7 +476,7 @@
 
 ## Sigvald, Prince of Slaanesh
 
-**ポイント:** 240pt / **モデル数:** 1 / **ベースサイズ:** 60mm
+**ポイント:** 230pt / **モデル数:** 1 / **ベースサイズ:** 60mm
 
 **増援不可**
 
@@ -515,7 +515,7 @@
 
 ## Slaangor Fiendbloods
 
-**ポイント:** 140pt / **モデル数:** 3 / **ベースサイズ:** 40mm
+**ポイント:** 130pt / **モデル数:** 3 / **ベースサイズ:** 40mm
 
 **ステータス:**
 
@@ -545,7 +545,7 @@
 
 ## Slickblade Seekers
 
-**ポイント:** 170pt / **モデル数:** 5 / **ベースサイズ:** 75 x 42mm
+**ポイント:** 160pt / **モデル数:** 5 / **ベースサイズ:** 75 x 42mm
 
 **ステータス:**
 
@@ -571,7 +571,7 @@
 
 ## Symbaresh Twinsouls
 
-**ポイント:** 120pt / **モデル数:** 5 / **ベースサイズ:** 32mm
+**ポイント:** 110pt / **モデル数:** 5 / **ベースサイズ:** 32mm
 
 **ステータス:**
 

@@ -1,6 +1,6 @@
 # Spearhead: City of Ash（共通ルール）
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 
 ## City of Ash Relics
@@ -18,3 +18,9 @@
 - **Inconspicuous Manhole**（Once Per Turn (Army), Your Movement Phase）
   - 宣言: Pick a friendly unit wholly within 3" of this relic to be the target.
   - 効果: Remove the target from the battlefield and set it up again wholly within friendly territory and more than 6" from all enemy units.
+
+## Grotmas 2026 Battle Tactics Card Ability
+
+- **Set Ablaze**（Once Per Turn (Army), End of Your Turn）
+  - 宣言: Pick up to 3 friendly units that have not used an **ATTACK** ability this turn. No more than 1 of those units can have been set up this turn. For each unit picked, pick 1 non‑**FACTION TERRAIN** terrain feature or objective which that unit is contesting to be a target.
+  - 効果: For the rest of the battle, you have set the target **ablaze**.

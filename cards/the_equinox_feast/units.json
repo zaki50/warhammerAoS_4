@@ -8,7 +8,7 @@
   "alliance": "Death",
   "title_en": "The Equinox Feast",
   "title_ja": null,
-  "data_version": 499
+  "data_version": 514
  },
  "units": [
   {
@@ -126,7 +126,7 @@
       },
       "effect": {
        "ja": "",
-       "en": "Roll a dice. On a 3+:\n\n• If the target is a **SERFS** unit, you can return up to 3 slain models to that unit.\n• If the target is a **KNIGHTS** unit, you can return 1 slain model to that unit."
+       "en": "• If the target is a **SERFS** unit, you can return up to 3 slain models to that unit.\n• If the target is a **KNIGHTS** unit, you can return 1 slain model to that unit."
       }
      },
      "own": false,
@@ -211,7 +211,7 @@
    ],
    "ward": "6+",
    "additional": [],
-   "points": 130,
+   "points": 120,
    "models": 1,
    "base": "32mm",
    "reinforce": false,
@@ -378,7 +378,7 @@
    ],
    "ward": "6+",
    "additional": [],
-   "points": 100,
+   "points": 90,
    "models": 1,
    "base": "32mm",
    "reinforce": false,
@@ -545,7 +545,7 @@
    ],
    "ward": "6+",
    "additional": [],
-   "points": 140,
+   "points": 120,
    "models": 1,
    "base": "40mm",
    "reinforce": false,
@@ -749,7 +749,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 10,
+   "points": null,
    "models": 1,
    "base": "Use model",
    "reinforce": false,
@@ -1311,7 +1311,7 @@
    ],
    "ward": "6+",
    "additional": [],
-   "points": 120,
+   "points": 110,
    "models": 1,
    "base": "32mm [1], 28.5mm [1]",
    "reinforce": false,
@@ -1611,7 +1611,7 @@
       },
       "effect": {
        "ja": "",
-       "en": "Roll a dice. On a 5+:\n\n•  If they declared a command, that command has no effect, it still counts as having been used and the command points spent to use the command are still lost.\n•  If they declared a **SPELL** or **PRAYER** ability, that spell or prayer fails.\n\nThis reaction can be used more than once per phase but only once per command, **SPELL** ability or **PRAYER** ability."
+       "en": "Roll a dice. On a 5+:\n\n•  If they declared a command, that command has no effect, it still counts as having been used and the command points spent to use the command are still lost.\n•  If they declared a **SPELL** or **PRAYER** ability, that spell or prayer fails.\n\nThis reaction can be used more than once per phase but only once per command, **SPELL** ability or **PRAYER** ability.\n\nThis unit can use this ability even if it has been destroyed."
       }
      },
      "own": false,
@@ -1692,7 +1692,7 @@
    ],
    "ward": "6+",
    "additional": [],
-   "points": 120,
+   "points": 110,
    "models": 10,
    "base": "40mm [2], 32mm [2], 28.5mm [3], 25mm [3]",
    "reinforce": true,
@@ -1820,7 +1820,7 @@
    ],
    "ward": "6+",
    "additional": [],
-   "points": 100,
+   "points": 80,
    "models": 1,
    "base": "32mm",
    "reinforce": false,
@@ -1981,7 +1981,7 @@
    ],
    "ward": "6+",
    "additional": [],
-   "points": 100,
+   "points": 90,
    "models": 1,
    "base": "32mm",
    "reinforce": false,

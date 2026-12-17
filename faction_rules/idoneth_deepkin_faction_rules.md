@@ -1,6 +1,6 @@
 # Idoneth Deepkin ファクションルール
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 
 ## 戦闘特性
@@ -8,9 +8,9 @@
 
 ### Idoneth Deepkin Battle Traits（出典: Order Battletome: Idoneth Deepkin）
 
-- **Twin Tides**（Once Per Turn (Army), Reaction: You declared an **ATTACK** ability for a friendly **AKHELIAN** unit）
+- **Twin Tides**（Once Per Turn (Army), Any Shooting Phase or Any Combat Phase, Reaction: You declared an **ATTACK** ability for a friendly **AKHELIAN** unit）
   - 使用者: The friendly **AKHELIAN** unit using that **ATTACK** ability.
-  - 効果: Pick a visible friendly **NAMARTI** unit that has not used an **ATTACK** ability this phase to be the target. •  If this unit used a **SHOOT** ability, immediately after the **SHOOT** ability used by this unit has been resolved, the target can be picked to use a **SHOOT** ability as if it were your shooting phase. •  If this unit used a **FIGHT** ability, immediately after the **FIGHT** ability used by this unit has been resolved, the target can be picked to use a **FIGHT** ability. If the target does so, for the rest of the phase, add 1 to the Attacks characteristic of its weapons but all of its attacks must target enemy units that had any damage points allocated to it this phase by this unit’s attacks.
+  - 効果: Immediately after that **ATTACK** ability has been resolved, pick a visible friendly **NAMARTI** unit wholly within 12" of that **AKHELIAN** unit that has not used an **ATTACK** ability this phase to be the target. • If this unit used a **SHOOT** ability, the target can be picked to use a **SHOOT** ability as if it were your shooting phase. • If this unit used a **FIGHT** ability, the target can be picked to use a **FIGHT** ability. If the target does so, for the rest of the phase, add 1 to the Attacks characteristic of its weapons but all of its attacks must target enemy units that were targeted by that **AKHELIAN** unit’s attacks this phase.
 
 ### Tides of the Sea（出典: Order Battletome: Idoneth Deepkin）
 
@@ -43,7 +43,7 @@ Idoneth Deepkin armies can use the following abilities:
 ## 戦闘陣形
 
 
-### Akhelian Beastmasters（20pt）
+### Akhelian Beastmasters（50pt）
 
 - **Ferocious Predators**（Passive）
   - 効果: Add 1 to hit rolls for combat attacks made with **Companion** weapons by friendly **AKHELIAN** units.
@@ -92,7 +92,7 @@ Idoneth Deepkin armies can use the following abilities:
 
 **HERO** only
 
-- **Abyssal Dweller**（Once Per Battle, Any Hero Phase）
+- **Abyssal Dweller**（Once Per Battle, Any Hero Phase / 10pt）
   - 宣言: Pick an objective within 18" of this unit to be the target.
   - 効果: For the rest of the battle, while enemy units are contesting the target objective: • Those units cannot use **RUN**, **RETREAT** or **CHARGE** abilities.
 - **Cursed Lineage**（End of Your Turn）
@@ -134,7 +134,7 @@ Idoneth Deepkin armies can use the following abilities:
 
 Ethersea Companions are unique enhancements that can be given to non-**HERO IDONETH DEEPKIN** units. A unit can only have 1 Ethersea Companion.
 
-- **Ironshell Barnacles**（Passive / 20pt）
+- **Ironshell Barnacles**（Passive / 30pt）
   - 効果: • If this unit is **INFANTRY**, subtract 1 from the Damage characteristic of weapons used for attacks that target it. • If this unit is **CAVALRY**, subtract 1 from the Rend characteristic of weapons used for attacks that target it. • If this unit is a **MONSTER**, ignore negative modifiers to run rolls and charge rolls for it.
 - **Stonefoot Anemone**（Your Movement Phase / 10pt）
   - 宣言: Pick a visible enemy unit within 12" of this unit to be the target.

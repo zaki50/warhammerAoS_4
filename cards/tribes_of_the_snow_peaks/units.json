@@ -8,7 +8,7 @@
   "alliance": "Chaos",
   "title_en": "Tribes of the Snow Peaks",
   "title_ja": null,
-  "data_version": 499
+  "data_version": 514
  },
  "units": [
   {
@@ -766,7 +766,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 90,
+   "points": 110,
    "models": 10,
    "base": "32mm [3], 28.5mm [7]",
    "reinforce": true,
@@ -1053,7 +1053,7 @@
    ],
    "ward": "5+",
    "additional": [],
-   "points": 120,
+   "points": 130,
    "models": 1,
    "base": "60mm",
    "reinforce": false,
@@ -1448,7 +1448,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 180,
+   "points": 190,
    "models": 1,
    "base": "32mm",
    "reinforce": false,

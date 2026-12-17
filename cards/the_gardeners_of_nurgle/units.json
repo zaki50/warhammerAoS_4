@@ -8,7 +8,7 @@
   "alliance": "Chaos",
   "title_en": "The Gardeners of Nurgle",
   "title_ja": null,
-  "data_version": 499
+  "data_version": 514
  },
  "units": [
   {
@@ -805,7 +805,7 @@
    ],
    "ward": "5+",
    "additional": [],
-   "points": 290,
+   "points": 270,
    "models": 1,
    "base": "150 × 95mm",
    "reinforce": false,
@@ -1470,7 +1470,7 @@
    ],
    "ward": "5+",
    "additional": [],
-   "points": 380,
+   "points": 360,
    "models": 1,
    "base": "130mm",
    "reinforce": false,
@@ -2092,7 +2092,7 @@
    ],
    "ward": "5+",
    "additional": [],
-   "points": 150,
+   "points": 140,
    "models": 3,
    "base": "60mm",
    "reinforce": true,

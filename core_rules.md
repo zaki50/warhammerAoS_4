@@ -1,6 +1,6 @@
 # ウォーハンマー エイジ・オヴ・シグマー コアルール（4版）
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 公式アプリ同梱の `dump.json` にあるコアルールと上級ルール（最新の General's Handbook のもの）を、アプリの並び順のまま書き出したもの。追加・エラッタは本文に反映済みで、章末の「Addenda, Errata and FAQs」はその一覧。日本語は公式 PDF（コアルール、ルール・アップデート）の文を `official_translations/core_rules.json` から引き、英語は折りたたみ（`[!quote]- EN`）で併記する。日本語が無い、または英語が改訂されて日本語が古くなった箇所は英語のまま出す。既知の誤訳は本文中に `~~誤~~==正==` の形で訂正する。
 
@@ -3192,12 +3192,12 @@ When you add a unit to your army roster, you can add it as a **reinforced unit**
 
 陣営ルールの各セットには、ユニットに付与できる多くの**強化**が存在する。たとえば、**英雄特性**、**神器**などである。自軍の**陣営ルール**に記されている**それぞれ**の強化表から、**強化を1個**取得できる。それぞれの強化表には、その強化を取得できるユニットが一覧で示されている。**固有**ユニットは強化を取得することはできない。
 
-アビリティの中には、追加の強化を取得可能にするものもあるが、同一のユニットは同じタイプの強化を最大1個までしか取得することができない。また、アーミーは同じ強化を最大1個までしか取得することができない。名高き連隊ユニットが陣営の名前と同じキーワードを持っていない限り、その名高き連隊ユニットに対して強化を与えることはできない。
+アビリティの中には、追加の強化を取得可能にするものもあるが、同一のユニットは同じタイプの強化を最大1個までしか取得することができない。また、アーミーは同じ強化を最大1個までしか取得することができない。名高き連隊に属するユニットは、その陣営の名前と一致するキーワードを持っていない限り、そうした陣営ルールの強化を与えることはできない。
 
 > [!quote]- EN
 > Each set of faction rules include a number of **enhancements** that can be given to units, e.g. **heroic traits** and **artefacts of power**. You can take **1 enhancement** from **each** enhancement table in your **faction rules**. Each enhancement table lists which units are eligible to be given that enhancement. **UNIQUE** units cannot be given enhancements.
 >
-> While some abilities allow you to take extra enhancements, the same unit can never have more than 1 enhancement of the same type, and you can never include the same enhancement in your army more than once. Enhancements cannot be given to Regiment of Renown units unless they have a keyword that matches that faction’s name.
+> While some abilities allow you to take extra enhancements, the same unit can never have more than 1 enhancement of the same type, and you can never include the same enhancement in your army more than once. Enhancements from faction rules cannot be given to Regiment of Renown units unless they have a keyword that matches that faction’s name.
 
 ##### 4.2 伝承(Lores)
 
@@ -3302,6 +3302,23 @@ You can pick up to 2 battle tactics cards from the Battle Tactics 2026‑27 modu
 > Add the following to the end of this section:
 >
 > ‘Each auxiliary unit after the first that is added to your roster will incur a cumulative surcharge of 20 points. For example, the second auxiliary unit will cost +20 points, the third will cost +40 points, the fourth will cost +60 points and so on.’
+
+##### 4.1 強化(Enhancements)
+
+以下のように変更する：
+
+「名高き連隊に属するユニットは、その陣営の名前と一致するキーワードを持っていない限り、強化を与えることはできない。」
+
+変更先：
+
+「名高き連隊に属するユニットは、その陣営の名前と一致するキーワードを持っていない限り、そうした陣営ルールの強化を与えることはできない。」
+
+> [!quote]- EN
+> Change: ‘Enhancements cannot be given to Regiment of Renown units unless they have a keyword that matches that faction’s name.’
+>
+> To:
+>
+> ‘Enhancements from faction rules cannot be given to Regiment of Renown units unless they have a keyword that matches that faction’s name.’
 
 #### 多く寄せられた質問(Frequently Asked Questions)
 

@@ -1,6 +1,6 @@
 # Ironjawz ファクションルール
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 
 ## 戦闘特性
@@ -87,7 +87,7 @@ Ironjawz armies can use the following abilities:
 - **Chimeric Mantle**（Any Combat Phase）
   - 宣言: Pick an enemy unit in combat with this unit to be the target.
   - 効果: For the rest of the turn, subtract D3 from the Attacks characteristic of the target’s **Companion** weapons while it is in combat with this unit.
-- **Horn of Shattatusk**（Reaction: You declared the 'Ironjawz Waaagh!' ability and picked this unit to be the target / 20pt）
+- **Horn of Shattatusk**（Reaction: You declared the 'Ironjawz Waaagh!' ability and picked this unit to be the target）
   - 効果: For the rest of the turn, add 1 to the Attacks characteristic of **Companion** weapons used by friendly **IRONJAWZ** units while they are wholly within 18" of this unit.
 - **Weird Skullz**（Your Shooting Phase）
   - 宣言: Pick a visible enemy unit within 18" of this unit to be the target.

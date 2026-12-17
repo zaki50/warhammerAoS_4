@@ -1,67 +1,70 @@
 # Seraphon ファクションルール
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 
 ## 戦闘特性
 
 
-### Seraphon Battle Traits（出典: Faction Pack: Seraphon）
+### Seraphon Battle Traits（出典: Order Battletome: Seraphon）
 
-Seraphon armies can use the following abilities:
+Seraphon armies can use the following abilities. Note that ‘Interpret the Great Plan’ is not an ability but something you must do during army composition when commanding a Seraphon army.
 
-- **Quetzl the Preserver**（Passive）
-  - 効果: Subtract 1 from the Rend characteristic of melee weapons for attacks that target friendly **SERAPHON** units that are wholly within friendly territory.
-- **Tepok the Seer**（Passive）
-  - 効果: Add 1 to casting rolls for friendly **SERAPHON** units.
-- **Sotek the Deliverer**（Passive）
-  - 効果: Add 2 to the Move characteristic of friendly **SERAPHON** units.
-- **Itzl the Tamer**（Passive）
-  - 効果: **Companion** weapons used by friendly **SERAPHON** units have **Crit (2 Hits)**.
-- **The Great Plan**（Once Per Battle, Deployment Phase）
-  - 宣言: You must use this ability. Pick an **ASTERISM** ability to be prophesied.
-  - 効果: That **ASTERISM** ability can be used for the rest of the battle, but the others cannot, unless prophesied by the ‘Further the Great Plan’ ability.
-- **Further the Great Plan**（Once Per Battle Round, Start of Battle Round）
-  - 宣言: &#x20;You cannot use this ability in the first battle round. Pick an **ASTERISM** that you have prophesied. You cannot pick an **ASTERISM** that you have previously picked this battle. If you do not meet the condition below that corresponds to that Asterism, this ability has no effect. ***Itzl the Tamer:*** 3 or more enemy units have been destroyed. ***Quetzl the Preserver:*** There are no enemy units wholly within friendly territory. ***Sotek the Deliverer:*** The enemy general is in combat or has been destroyed. ***Tepok the Seer:*** There are any friendly **SLANN** units on the battlefield and no friendly **SLANN** units are in combat or have been destroyed.
-  - 効果: Pick an **ASTERISM** ability to be prophesied. Its effects apply in addition to those of all other prophesied **ASTERISM** abilities.
+- **Will of the Old Ones**（Once Per Battle, Deployment Phase）
+  - 効果: Pick 1 of the following **asterisms** to witness: • Coils of Sotek • Rays of Chotec • Jaws of Itzl • Eye of Tepok
+- **Coils of Sotek**（Once Per Battle Round (Army), Any Hero Phase）
+  - 宣言: You can only use this ability if you have witnessed the ‘Coils of Sotek’ **asterism**. Pick a friendly **SERAPHON** unit to be a target. If you have witnessed 3 or more **asterisms**, you can pick an additional friendly **SERAPHON** unit to be a target.
+  - 効果: For each target, pick an enemy unit in combat with that target. For the rest of the turn, subtract 1 from the Attacks characteristic of melee weapons used by those enemy units while they are in combat with any of the targets.
+- **Heed the Stars**（Start of Any Turn）
+  - 宣言: You can use this ability if the condition of a stage of the Great Plan is being met and you have not already completed that stage.
+  - 効果: You have now completed that stage of the Great Plan. Pick 1 of the following **asterisms** to witness: • Coils of Sotek • Rays of Chotec • Jaws of Itzl • Eye of Tepok **Designer’s Note**: *You can use this ability more than once per turn.*
+- **Rays of Chotec**（Once Per Battle Round (Army), Any Movement Phase）
+  - 宣言: You can only use this ability if you have witnessed the ‘Rays of Chotec’ **asterism**. Pick a friendly **SERAPHON** unit to be a target. If you have witnessed 3 or more **asterisms**, you can pick an additional friendly **SERAPHON** unit to be a target.
+  - 効果: For the rest of the turn, the target can still use **SHOOT** and/or **CHARGE** abilities even if it used a **RUN** ability in the same turn.
+- **Jaws of Itzl**（Once Per Battle Round (Army), Any Combat Phase）
+  - 宣言: You can only use this ability if you have witnessed the ‘Jaws of Itzl’ **asterism**. Pick a friendly **SERAPHON** unit to be a target. If you have witnessed 3 or more **asterisms**, you can pick an additional friendly **SERAPHON** unit to be a target.
+  - 効果: For the rest of the turn, the following effects apply to each target while it is within 6" of any damaged enemy units: • Add 1 to the Attacks characteristic of its **Companion** weapons. • If it is a **MONSTER**, add 1 to the Damage characteristic of its **Companion** weapons.
+- **Eye of Tepok**（Once Per Battle Round (Army), Any Hero Phase）
+  - 宣言: You can only use this ability if you have witnessed the ‘Eye of Tepok’ **asterism**. Pick a friendly **SERAPHON** unit to be a target. If you have witnessed 3 or more **asterisms**, you can pick an additional friendly **SERAPHON** unit to be a target.
+  - 効果: The next time each target uses a **SPELL** or **PRAYER** ability this turn, when making the casting roll or chanting roll, add 1 to the number of dice rolled, to a maximum of 3, then remove 1 dice of your choice and use the remaining dice as the roll.
 
 ## 戦闘陣形
 
 
-### Eternal Starhost
+### Brightfang Warhost
 
-- **Celestial Translocation**（Once Per Turn (Army), Your Movement Phase）
-  - 宣言: Pick a friendly **SERAPHON** unit wholly within 12" of a friendly **SERAPHON WIZARD** to use this ability.
-  - 効果: Remove that unit from the battlefield and set it up again on the battlefield more than 9" from all enemy units.
+- **Expert Beasthandlers**（Passive）
+  - 効果: **Companion** weapons used by friendly **SERAPHON** units can be affected by **SPELL** and **PRAYER** abilities used by friendly **SERAPHON** units.
 
-### Shadowstrike Starhost
+### Shadowstrike Warhost
 
-- **Nimble and Quick**（Once Per Turn (Army), Your Shooting Phase）
-  - 宣言: Pick up to 3 friendly **SKINK INFANTRY** or **SKINK CAVALRY** units that are not in combat to be the targets.
-  - 効果: Each target can move D6". Each target cannot move into combat during any part of that move.
+- **Stealthy Stalkers**（Once Per Turn (Army), Your Hero Phase）
+  - 宣言: Pick a terrain feature to be the target.
+  - 効果: Until the start of your next turn, while every model in a friendly non-**MONSTER SERAPHON** unit is within 1" of the target, that unit is only visible to enemy units within its combat range.
 
-### Sunclaw Starhost
+### Swiftfeather Warhost
 
-- **Vengeance of Azyr**（Once Per Turn (Army), End of Any Turn）
-  - 宣言: Pick up to 3 friendly **SAURUS** or **KROXIGOR** units that are in combat to be the targets.
-  - 効果: For each target: • Make a pile-in move. • Then, pick an enemy unit in combat with the target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll.
+- **Agile Skirmishers**（Once Per Turn (Army), End of Your Turn）
+  - 宣言: Pick up to 3 friendly **SERAPHON** units that are not in combat to be the targets.
+  - 効果: Each target can move D6". It cannot move into combat during any part of that move and cannot end that move in combat.
 
-### Thunderquake Starhost
+### Thunderquake Warhost
 
-- **Scaly Monstrosities**（Passive）
-  - 効果: Add 2 to the Health characteristic of friendly **SERAPHON MONSTER** units.
+- **Living Bastions**（Passive）
+  - 効果: Friendly **SERAPHON** units have **WARD (6+)** while they are wholly within 12" of a friendly **SERAPHON MONSTER**.
 
 ## 英雄特性
 
 
-### Celestial Disciplines（出典: Faction Pack: Seraphon）
+### Celestial Disciplines（出典: Order Battletome: Seraphon）
 
 **HERO** only
 
-- **Beastmaster**（Passive）
-  - 効果: Add 2" to the Move characteristic of friendly **SERAPHON CAVALRY** and **SERAPHON MONSTER** units for the rest of the phase if they are wholly within 12" of this unit at the start of the move.
-- **Reptilian Cunning**（Passive）
-  - 効果: If this unit charged this turn, if a friendly unit wholly within 12" of this unit uses the ‘All-out Attack’ command in the combat phase, no command points are spent.
+- **Chosen Hunter**（Deployment Phase）
+  - 宣言: Pick an enemy unit with a Health characteristic that equals or exceeds this unit’s Health characteristic to be the target.
+  - 効果: For the rest of the battle: • While the target has not been destroyed, add 2" to the Move characteristic of friendly **SERAPHON INFANTRY** units while they are wholly within 12" of this unit. • If the target has been destroyed, this unit can be picked as an additional target of friendly **ASTERISM** abilities. **Designer’s Note**: *This is in addition to any other targets you can pick. For example, if you have witnessed 3 or more asterisms, this unit could be picked as a third target.*
+- **Arcane Receptivity**（Passive）
+  - 効果: Each time a friendly **SERAPHON** unit wholly within 18" of this unit uses a **SPELL**, **UNBIND** or **BANISH** ability, you can measure the range and visibility of that ability from this unit instead of from that friendly unit. If you do, this unit is treated as the caster for the purpose of other abilities or spell effects, such as ‘Unbind’.
 - **Being of the Stars**（Passive）
   - 効果: Ignore modifiers to save rolls for this unit (positive and negative).
 
@@ -85,23 +88,26 @@ Seraphon armies can use the following abilities:
   - 効果: Add 10 to this unit’s control score while it is wholly within 12" of a friendly **MANIFESTATION**.
 - **Calm and Collected**（Once Per Battle, End of Your Turn）
   - 効果: Reduce your and your opponent’s **fury levels** by up to 3, to a minimum of 0. You must reduce both players’ **fury levels** by the same amount.
-- **Lord of Space and Time**（End of Your Turn / 20pt）
+- **Lord of Space and Time**（End of Your Turn）
   - 宣言: Pick any number of friendly **SERAPHON** units wholly within 12" of this unit that have not used a **MOVE** ability this turn to be the targets.
   - 効果: This unit gains a number of **stored time points** equal to the number of targets picked.&#x20; Then, if this unit has 5 or more **stored time points**, you can pick up to 3 visible enemy units within 18" of it. In your opponent’s next turn, halve the Move characteristic of those enemy units. If you do so, this unit cannot use this ability again for the rest of the battle.
 
 ## 神器
 
 
-### Treasures of the Old Ones（出典: Faction Pack: Seraphon）
+### Treasures of The Old Ones（出典: Order Battletome: Seraphon）
 
 **HERO** only
 
-- **Bloodrage Pendant**（Passive）
-  - 効果: Add 1 to the Attacks characteristic of this unit’s melee weapons. Add 2 instead if the number of damage points allocated to this unit is equal to or greater than half of this unit’s Health characteristic (rounding up).
-- **Incandescent Rectrices**（Any Hero Phase）
-  - 効果: **Heal (D3)** this unit.
-- **Coatl Familiar**（Once Per Battle, Reaction: You declared a SPELL ability for a friendly SERAPHON WIZARD within this unit’s combat range / 20pt）
-  - 効果: Add D6 to the casting roll for that spell.
+- **Coatl Familiar**（Once Per Battle, Any Hero Phase）
+  - 宣言: Pick a visible friendly **SERAPHON WIZARD** or **PRIEST** wholly within 12" of this unit to be the target.
+  - 効果: The next time this turn that the target uses a **SPELL** or **PRAYER** ability, instead of making a casting roll or chanting roll for the target, you can use a value of 7 for the roll that cannot be modified. **Designer’s Note**: *If that value of 7 is used for a chanting roll, ritual points cannot be added to that roll and any ritual points the target has are lost after the prayer is resolved.*
+- **Crest of Chotec**（Your Shooting Phase）
+  - 宣言: Pick a point on the battlefield within 6" of this unit to be the target. Add 2" to the range for each **asterism** you have witnessed.
+  - 効果: Draw a straight line between the target and the closest part on this unit’s base. Roll a D3 for each unit (friendly and enemy) that the line passes across. On a 2+, inflict an amount of mortal damage on that unit equal to the roll.
+- **Golden Almanac**（Once Per Battle, Your Movement Phase）
+  - 宣言: If this unit is not in combat, you can pick a visible friendly **SERAPHON** unit wholly within 12" of this unit and not in combat to be the target.
+  - 効果: Remove this unit and the target from the battlefield and set up this unit again wholly within 9" of a battlefield edge and more than 9" from all enemy units. Then, if you picked a target, set up the target wholly within 6" of this unit and more than 9" from all enemy units.
 
 ## その他の強化
 
@@ -136,24 +142,24 @@ Monstrous Traits are enhancements that can only be given to **MONSTERS**.
 
 ### Lore of Celestial Manipulation
 
-- **Mystical Unforging**（Your Hero Phase / 詠唱/詠誦値 6）
-  - 宣言: Pick a friendly **SERAPHON WIZARD** to cast this spell, pick a visible enemy unit within 12" of them to be the target, then make a casting roll of 2D6.
-  - 効果: Subtract 1 from the Rend characteristic of the target’s weapons until the start of your next turn.
-- **Speed of Huanchi**（Your Hero Phase / 詠唱/詠誦値 6）
-  - 宣言: Pick a friendly **SERAPHON WIZARD** to cast this spell, pick a visible friendly **SERAPHON** unit wholly within 12" of them to be the target, then make a casting roll of 2D6.
-  - 効果: Until the start of your next turn, the target can use a **RUN** ability and still use **SHOOT** and/or **CHARGE** abilities later in the turn.
-- **Comet's Call**（Your Hero Phase / 詠唱/詠誦値 7）
-  - 宣言: Pick a friendly **SERAPHON WIZARD** to cast this spell, pick a visible enemy unit within 18" of them to be the target, then make a casting roll of 2D6.
-  - 効果: Roll a dice for each model in the target unit. For each 5+, inflict 1 mortal damage on the target.
-
-### Lore of Primal Jungles
-
-- **Light of Chotec**（Your Hero Phase / 詠唱/詠誦値 6）
-  - 宣言: Pick a friendly **SERAPHON WIZARD** to cast this spell, pick a visible friendly **SERAPHON** unit wholly within 12" of them to be the target, then make a casting roll of 2D6.
-  - 効果: Roll a number of dice equal to the number of damage points the target has. For each 4+, **Heal (1)** the target.
-- **Empowered Celestite**（Your Hero Phase / 詠唱/詠誦値 7）
-  - 宣言: Pick a friendly **SERAPHON WIZARD** to cast this spell, pick a visible friendly **SAURUS** unit wholly within 12" of them to be the target, then make a casting roll of 2D6.
+- **Comet's Call**（Your Hero Phase / 詠唱/詠誦値 6）
+  - 宣言: Pick a friendly **SERAPHON WIZARD** to use this spell, pick a point on the battlefield within 18" of them, then pick all enemy units within 3" of that point to be a target. Then, make a casting roll of 2D6.
+  - 効果: Inflict D3 mortal damage on each target.
+- **Celestial Reinforcements**（Your Hero Phase / 詠唱/詠誦値 7）
+  - 宣言: Pick a friendly **SERAPHON WIZARD** to cast this spell, pick a friendly non-**HERO** non-**MONSTER SERAPHON** unit that has been destroyed to be the target, then make a casting roll of 2D6. Subtract 1 from the casting roll if it is the enemy turn.
+  - 効果: Set up a replacement unit with half the number of models from the target unit (rounding up) wholly within 12" of the caster and more than 9" from all enemy units.
+- **Empower Celestite**（Your Hero Phase / 詠唱/詠誦値 7）
+  - 宣言: Pick a friendly **SERAPHON WIZARD** to cast this spell, pick a visible friendly **SAURUS** or **KROXIGOR** unit wholly within 12" of them to be the target, then make a casting roll of 2D6.
   - 効果: Add 1 to the Rend characteristic of the target’s melee weapons for the rest of the turn.
-- **The Earth Trembles**（Your Hero Phase / 詠唱/詠誦値 8）
-  - 宣言: Pick a friendly **SERAPHON WIZARD** to cast this spell, pick a point on the battlefield within 18" of them to be the target point, then make a casting roll of 2D6.
-  - 効果: Draw a straight line between the target point and the closest part on the caster’s base. Roll a D3 for each unit (friendly and enemy) that has models passed across by this line. On a 2+, inflict an amount of mortal damage on that unit equal to the roll.
+
+### Prayers to The Old Ones
+
+- **Teachings of Tepok**（Your Hero Phase / 詠唱/詠誦値 3）
+  - 宣言: Pick a friendly **SERAPHON PRIEST** to chant this prayer, pick a visible friendly **SERAPHON** unit wholly within 12" of them to be the target, then make a chanting roll of D6.
+  - 効果: Until the start of the next turn, while the target is contesting an objective you control, ignore the effect of **Charge (+1 Damage)** for attacks that target that friendly unit. If the chanting roll was 7+, other than **Companion**, ignore the effect of weapon abilities for attacks that target that friendly unit instead.
+- **Bite of Chotec**（Your Hero Phase / 詠唱/詠誦値 4）
+  - 宣言: Pick a friendly **SERAPHON PRIEST** to chant this prayer, pick a visible friendly **SERAPHON** unit wholly within 12" of them to be the target, then make a chanting roll of D6.
+  - 効果: If the chanting roll was 8+, you can pick another eligible unit to be a second target. Until the start of your next hero phase, the targets’ melee weapons have **Crit (2 Hits)**.
+- **Speed of Huanchi**（Your Hero Phase / 詠唱/詠誦値 4）
+  - 宣言: Pick a friendly **SERAPHON PRIEST** to chant this prayer, pick a visible friendly **SKINK** unit wholly within 12" of them that was not set up this turn and is not in combat to be the target, then make a chanting roll of D6.
+  - 効果: The target can move 5". If the chanting roll was 7+, the target can move 8" instead. It cannot move into combat during any part of that move. In addition, that unit counts as having used a **RUN** ability this turn.

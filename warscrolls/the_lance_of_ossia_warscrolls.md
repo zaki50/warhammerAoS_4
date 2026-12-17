@@ -1,6 +1,6 @@
 # オッシアの槍(The Lance of Ossia) ウォースクロール一覧
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 全5 ウォースクロール（Spearhead 版 0 件は除外。--include-spearhead で含められる）
 
@@ -77,7 +77,7 @@
 
 ## カヴァロス・ウォーチャリオット(Kavalos War Chariot)
 
-**ポイント:** 140pt / **モデル数:** 1 / **ベースサイズ:** 120 × 92mm
+**ポイント:** 120pt / **モデル数:** 1 / **ベースサイズ:** 120 × 92mm
 
 **増援不可**
 
@@ -148,7 +148,7 @@
 
 ## リージュ＝カヴァロス（ウォーチャリオット搭乗）(Liege-Kavalos on War Chariot)
 
-**ポイント:** 180pt / **モデル数:** 1 / **ベースサイズ:** 120 x 92mm
+**ポイント:** 150pt / **モデル数:** 1 / **ベースサイズ:** 120 x 92mm
 
 **増援不可**
 

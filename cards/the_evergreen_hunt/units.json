@@ -8,7 +8,7 @@
   "alliance": "Order",
   "title_en": "The Evergreen Hunt",
   "title_ja": null,
-  "data_version": 499
+  "data_version": 514
  },
  "units": [
   {
@@ -472,7 +472,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 290,
+   "points": 300,
    "models": 1,
    "base": "150 × 95mm",
    "reinforce": false,
@@ -722,7 +722,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 190,
+   "points": 170,
    "models": 3,
    "base": "50mm",
    "reinforce": true,
@@ -1208,7 +1208,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 180,
+   "points": 170,
    "models": 3,
    "base": "60mm",
    "reinforce": true,
@@ -1394,7 +1394,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 220,
+   "points": 210,
    "models": 3,
    "base": "50mm",
    "reinforce": true,
@@ -1733,7 +1733,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 230,
+   "points": 220,
    "models": 3,
    "base": "60mm",
    "reinforce": true,

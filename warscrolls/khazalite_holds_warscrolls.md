@@ -1,6 +1,6 @@
 # カザライト・ホールド(Khazalite Holds) ウォースクロール一覧
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 全41 ウォースクロール（Spearhead 版 5 件は除外。--include-spearhead で含められる）
 
@@ -813,7 +813,7 @@
 
 ## 溶岩の戦炉(Magmic Battleforge)
 
-**モデル数:** 1 / **ベースサイズ:** Use model
+**ポイント:** 20pt / **モデル数:** 1 / **ベースサイズ:** Use model
 
 **増援不可**
 
@@ -1016,7 +1016,7 @@
 
 ## アキュシーの禍事 オーリック・ルーンサン（マグマドロス騎乗）(Scourge of Aqshy: Auric Runeson on Magmadroth)
 
-**ポイント:** 330pt / **モデル数:** 1 / **ベースサイズ:** 120 x 92mm
+**ポイント:** 300pt / **モデル数:** 1 / **ベースサイズ:** 120 x 92mm
 
 **増援不可**
 

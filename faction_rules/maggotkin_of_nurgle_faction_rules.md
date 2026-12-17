@@ -1,6 +1,6 @@
 # Maggotkin of Nurgle ファクションルール
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 
 ## 戦闘特性
@@ -31,18 +31,20 @@ Maggotkin of Nurgle armies can use the following abilities:
 
 ### Affliction Cyst
 
-- **Filth-laden Daemonic Blooms**（Passive）
-  - 効果: Each time you make a run roll for a friendly non-**MONSTER MAGGOTKIN OF NURGLE DAEMON** unit, you can change that roll to a 4.
+- **Filth-laden Daemonic Blooms**（Reaction: You declared a **RUN** ability for a friendly **MAGGOTKIN OF NURGLE** unit）
+  - 使用者: The unit using that **RUN** ability.
+  - 効果: If you roll a 1-3 when determining the distance that unit can move, you can use a value of 4 instead.
 
 ### Nurgle's Menagerie
 
-- **Denizens of the Garden**（Passive）
-  - 効果: **Companion** weapons used by friendly **MAGGOTKIN OF NURGLE** units have **Crit (2 Hits)**.
+- **Denizens of the Garden**（Once Per Turn (Army), Reaction: You declared the 'Power Through' command for a friendly **MAGGOTKIN OF NURGLE** unit）
+  - 効果: Pick a friendly **MAGGOTKIN OF NURGLE CAVALRY** or **BEAST** unit to be **frolicking**. After that ‘Power Through’ command has been resolved, the **frolicking** unit can immediately use the ‘Power Through’ command without any command points being spent. When it does so, the target of that command does not have to have a lower Health characteristic.
 
 ### Plague Cyst
 
-- **Vectors of Contagion**（Passive）
-  - 効果: Add 5 to the control scores of friendly non-**HERO ROTBRINGERS** units while they are wholly within 12" of any friendly **MAGGOTKIN OF NURGLE DAEMON** units.
+- **Vectors of Contagion**（Once Per Turn (Army), End of Any Turn）
+  - 宣言: Pick a **DISEASED** enemy unit that is in combat with a both a friendly **ROTBRINGERS** unit and a friendly **MAGGOTKIN OF NURGLE DAEMON** unit to be the target.
+  - 効果: For the rest of the turn, the target has a maximum control score of 1.
 
 ### Tallyband of Nurgle
 
@@ -59,7 +61,7 @@ Maggotkin of Nurgle armies can use the following abilities:
 
 - **Grandfather's Blessing**（End of Any Turn）
   - 効果: If this unit is in combat with a **Diseased** enemy unit, **Heal (D3)** this unit.
-- **Gift of Febrile Frenzy**（Any Combat Phase）
+- **Gift of Febrile Frenzy**（Any Combat Phase / 20pt）
   - 宣言: Pick a visible friendly non-**HERO MAGGOTKIN OF NURGLE** unit that is wholly within 12" of this unit to be the target.
   - 効果: Roll a dice. On a 3+, add 1 to the Attacks characteristic of the target’s melee weapons for the rest of the turn.
 - **Overpowering Stench**（Any Combat Phase）

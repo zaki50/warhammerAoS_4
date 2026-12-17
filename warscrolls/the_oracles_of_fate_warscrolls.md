@@ -1,6 +1,6 @@
 # The Oracles of Fate ウォースクロール一覧
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 全17 ウォースクロール（Spearhead 版 0 件は除外。--include-spearhead で含められる）
 
@@ -9,7 +9,7 @@
 
 ## Blue Horrors and Brimstone Horrors
 
-**ポイント:** 120pt / **モデル数:** 10 / **ベースサイズ:** 25mm
+**ポイント:** 130pt / **モデル数:** 10 / **ベースサイズ:** 25mm
 
 **ステータス:**
 
@@ -44,7 +44,7 @@
 
 ## Burning Chariot of Tzeentch
 
-**ポイント:** 130pt / **モデル数:** 1 / **ベースサイズ:** 120 x 92mm
+**ポイント:** 140pt / **モデル数:** 1 / **ベースサイズ:** 120 x 92mm
 
 **増援不可**
 
@@ -328,7 +328,7 @@
   - 宣言: Pick a visible enemy unit within 18" of this unit to be the target, then make a casting roll of 2D6.
   - 効果: Effect: Until the start of your next turn: • Halve the target’s Move characteristic. • The effects of the ‘Fly’ ability do not apply to the target.
 - **Masters of the Silver Towers**（Passive）
-  - 効果: &#x20;Enemy units cannot end a charge move within 1/2" of a friendly **Argent Shard** that is wholly within 12" of this unit and was set up on the battlefield in the same turn.
+  - 効果: Any number of friendly **Argent Shards** can use the ‘Sorcerous Duplication’ ability in the same phase.
 - **All Belongs to Tzeentch**（Once Per Battle (Army), Start of Any Turn）
   - 宣言: Pick an objective you do not control and that you controlled earlier in the battle to be the target.
   - 効果: You control the target objective.
@@ -372,11 +372,11 @@
 - **Arcane Imprisonment**（Your Hero Phase / 詠唱/詠誦値 7） ［Spell］
   - 宣言: Pick an enemy **HERO** in combat with this unit to be the target, then make a casting roll of 2D6.
   - 効果: If the unmodified casting roll exceeds the target’s Health characteristic, it is automatically destroyed and cannot be replaced for the rest of the battle.
+- **Masters of the Silver Towers**（Passive）
+  - 効果: Any number of friendly **Argent Shards** can use the ‘Sorcerous Duplication’ ability in the same phase.
 - **All Belongs to Tzeentch**（Once Per Battle (Army), Start of Any Turn）
   - 宣言: Pick an objective you do not control and that you controlled earlier in the battle to be the target.
   - 効果: You control the target objective.
-- **Masters of the Silver Towers**（Passive）
-  - 効果: Enemy units cannot end a charge move within 1/2" of a friendly **Argent Shard** that is wholly within 12" of this unit and was set up on the battlefield in the same turn.
 
 **連隊オプション:**
 
@@ -389,7 +389,7 @@
 
 ## Kairos Fateweaver
 
-**ポイント:** 400pt / **モデル数:** 1 / **ベースサイズ:** 100mm
+**ポイント:** 380pt / **モデル数:** 1 / **ベースサイズ:** 100mm
 
 **増援不可**
 
@@ -432,7 +432,7 @@
 
 ## Lord of Change
 
-**ポイント:** 380pt / **モデル数:** 1 / **ベースサイズ:** 100mm
+**ポイント:** 390pt / **モデル数:** 1 / **ベースサイズ:** 100mm
 
 **増援不可**
 
@@ -479,7 +479,7 @@
 
 ## Pink Horrors
 
-**ポイント:** 170pt / **モデル数:** 10 / **ベースサイズ:** 32mm
+**ポイント:** 160pt / **モデル数:** 10 / **ベースサイズ:** 32mm
 
 **ステータス:**
 

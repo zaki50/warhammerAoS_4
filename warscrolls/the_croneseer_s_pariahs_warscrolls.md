@@ -1,6 +1,6 @@
 # The Croneseer’s Pariahs ウォースクロール一覧
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 全17 ウォースクロール（Spearhead 版 0 件は除外。--include-spearhead で含められる）
 
@@ -9,7 +9,7 @@
 
 ## Blood Hags
 
-**ポイント:** 150pt / **モデル数:** 10 / **ベースサイズ:** 28.5mm
+**ポイント:** 140pt / **モデル数:** 10 / **ベースサイズ:** 28.5mm
 
 **ステータス:**
 
@@ -197,7 +197,7 @@
 
 **アビリティ:**
 
-- **Paragon of Slaughter**（Once Per Turn (Army), Your Hero Phase） ［Exalted］
+- **Paragon of Slaughter**（Once Per Turn (Army), Your Combat Phase） ［Exalted］
   - 宣言: Pick a visible friendly **DAUGHTERS OF KHAINE INFANTRY** unit wholly within 12" of this unit to be the target.
   - 効果: If this unit is in combat, add 1 to the Rend characteristic of the target’s melee weapons for the rest of the turn. If this unit is not in combat, roll a dice. On a 3+, add 1 to the Rend characteristic of the target’s melee weapons for the rest of the turn.
 
@@ -430,7 +430,7 @@
 
 ## Sisters of Slaughter
 
-**ポイント:** 110pt / **モデル数:** 10 / **ベースサイズ:** 25mm
+**ポイント:** 100pt / **モデル数:** 10 / **ベースサイズ:** 25mm
 
 **ステータス:**
 
@@ -566,7 +566,7 @@
 
 ## Witch Aelves
 
-**ポイント:** 120pt / **モデル数:** 10 / **ベースサイズ:** 25mm
+**ポイント:** 110pt / **モデル数:** 10 / **ベースサイズ:** 25mm
 
 **ステータス:**
 

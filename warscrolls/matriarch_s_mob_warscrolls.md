@@ -1,6 +1,6 @@
 # Matriarch's Mob ウォースクロール一覧
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 全8 ウォースクロール（Spearhead 版 0 件は除外。--include-spearhead で含められる）
 
@@ -40,7 +40,7 @@
 
 ## Boss-Stompers
 
-**ポイント:** 370pt / **モデル数:** 3 / **ベースサイズ:** 90mm
+**ポイント:** 350pt / **モデル数:** 3 / **ベースサイズ:** 90mm
 
 **増援不可**
 
@@ -59,7 +59,7 @@
 
 **アビリティ:**
 
-- **Quit Hogging Da Fun!**（Once Per Turn (Army), Reaction: You declared a FIGHT ability for this unit in the enemy combat phase） ［Rampage］
+- **Quit Hogging Da Fun!**（Once Per Turn (Army), Reaction: You declared a FIGHT ability for this unit&#x20;） ［Rampage］
   - 効果: Pick a visible friendly **BIG** unit that has not used a **FIGHT** ability this turn and is wholly within 12" of this unit to be the target. The target can be picked to use a **FIGHT** ability immediately after the **FIGHT** ability used by this unit has been resolved.
 
 **キーワード:** Monster, Champion, Destruction, Sons of Behemat, Little
@@ -70,7 +70,7 @@
 
 ## Ma Maegran, Chooser Of The Mighty
 
-**ポイント:** 370pt / **モデル数:** 1 / **ベースサイズ:** 90mm
+**ポイント:** 350pt / **モデル数:** 1 / **ベースサイズ:** 90mm
 
 **増援不可**
 
@@ -114,7 +114,7 @@
 
 ## Mancrusher Gargant
 
-**ポイント:** 140pt / **モデル数:** 1 / **ベースサイズ:** 90 x 52mm
+**ポイント:** 120pt / **モデル数:** 1 / **ベースサイズ:** 90 x 52mm
 
 **増援不可**
 
@@ -151,7 +151,7 @@
 
 ## Mancrusher Gargant
 
-**ポイント:** 140pt / **モデル数:** 1 / **ベースサイズ:** 90 x 52mm
+**ポイント:** 120pt / **モデル数:** 1 / **ベースサイズ:** 90 x 52mm
 
 **増援不可**
 
@@ -192,7 +192,7 @@
 
 ## Rock-hurlers
 
-**ポイント:** 380pt / **モデル数:** 3 / **ベースサイズ:** 90mm
+**ポイント:** 360pt / **モデル数:** 3 / **ベースサイズ:** 90mm
 
 **増援不可**
 
@@ -228,7 +228,44 @@
 
 ## Scourge of Aqshy: Mancrusher Gargant
 
-**ポイント:** 150pt / **モデル数:** 1 / **ベースサイズ:** 90 x 52mm
+**ポイント:** 130pt / **モデル数:** 1 / **ベースサイズ:** 90 x 52mm
+
+**増援不可**
+
+**ステータス:**
+
+| 移動力 | 体力 | 防御力 | 確保力 |
+|---|---|---|---|
+| 8" | 12 | 5+ | 10 |
+
+**遠隔武器:**
+
+| 武器 | 射程 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
+|---|---|---|---|---|---|---|---|
+| Throwin’ Rocks | 12" | 1 | 5+ | 2+ | 2 | D3 | - |
+
+**近接武器:**
+
+| 武器 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
+|---|---|---|---|---|---|---|
+| ’Eadbutt | 1 | 4+ | 2+ | 2 | 4 | - |
+| Mighty Kick | 1 | 4+ | 2+ | 2 | D3 | - |
+| Massive Club | 4 | 4+ | 2+ | 1 | 2 | - |
+
+**アビリティ:**
+
+- **Statue Tossing**（Once Per Turn (Army), Your Shooting Phase）
+  - 効果: For the rest of the turn, the Damage characteristic of this unit’s **Throwin’ Rocks** is 3 instead of D3. Then, you can spend up to 3 **rage dice**. If you do: •  For each **rage dice** spent, add 2 to the Attacks characteristic of this unit’s **Throwin’ Rocks** for the rest of the turn. •  If your opponent’s **fury level** is lower than yours, they must increase their **fury level** by 1, to a maximum of 7.
+
+**キーワード:** Monster, Destruction, Sons of Behemat, Little
+
+**ノート:** This unit is legal for Matched Play for battles fought using the *General’s Handbook 2026-27* battlepack.
+
+---
+
+## Scourge of Aqshy: Mancrusher Gargant
+
+**ポイント:** 130pt / **モデル数:** 1 / **ベースサイズ:** 90 x 52mm
 
 **増援不可**
 
@@ -260,43 +297,6 @@
 **連隊オプション:**
 
 - Any **LITTLE**
-
-**キーワード:** Monster, Destruction, Sons of Behemat, Little
-
-**ノート:** This unit is legal for Matched Play for battles fought using the *General’s Handbook 2026-27* battlepack.
-
----
-
-## Scourge of Aqshy: Mancrusher Gargant
-
-**ポイント:** 150pt / **モデル数:** 1 / **ベースサイズ:** 90 x 52mm
-
-**増援不可**
-
-**ステータス:**
-
-| 移動力 | 体力 | 防御力 | 確保力 |
-|---|---|---|---|
-| 8" | 12 | 5+ | 10 |
-
-**遠隔武器:**
-
-| 武器 | 射程 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
-|---|---|---|---|---|---|---|---|
-| Throwin’ Rocks | 12" | 1 | 5+ | 2+ | 2 | D3 | - |
-
-**近接武器:**
-
-| 武器 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
-|---|---|---|---|---|---|---|
-| ’Eadbutt | 1 | 4+ | 2+ | 2 | 4 | - |
-| Mighty Kick | 1 | 4+ | 2+ | 2 | D3 | - |
-| Massive Club | 4 | 4+ | 2+ | 1 | 2 | - |
-
-**アビリティ:**
-
-- **Statue Tossing**（Once Per Turn (Army), Your Shooting Phase）
-  - 効果: For the rest of the turn, the Damage characteristic of this unit’s **Throwin’ Rocks** is 3 instead of D3. Then, you can spend up to 3 **rage dice**. If you do: •  For each **rage dice** spent, add 2 to the Attacks characteristic of this unit’s **Throwin’ Rocks** for the rest of the turn. •  If your opponent’s **fury level** is lower than yours, they must increase their **fury level** by 1, to a maximum of 7.
 
 **キーワード:** Monster, Destruction, Sons of Behemat, Little
 

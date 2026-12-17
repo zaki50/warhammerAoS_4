@@ -8,7 +8,7 @@
   "alliance": "Death",
   "title_en": "The Null Myriad",
   "title_ja": null,
-  "data_version": 499
+  "data_version": 514
  },
  "units": [
   {
@@ -2158,7 +2158,7 @@
    ],
    "ward": "6+",
    "additional": [],
-   "points": 90,
+   "points": 80,
    "models": 5,
    "base": "32mm",
    "reinforce": true,

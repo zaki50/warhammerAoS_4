@@ -8,7 +8,7 @@
   "alliance": "Destruction",
   "title_en": "King Brodd's Stomp",
   "title_ja": null,
-  "data_version": 499
+  "data_version": 514
  },
  "units": [
   {
@@ -46,7 +46,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 380,
+   "points": 340,
    "models": 1,
    "base": "130mm",
    "reinforce": false,
@@ -303,7 +303,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 370,
+   "points": 350,
    "models": 3,
    "base": "90mm",
    "reinforce": false,
@@ -354,7 +354,7 @@
      "fields": {
       "timing": {
        "ja": "",
-       "en": "Once Per Turn (Army), Reaction: You declared a FIGHT ability for this unit in the enemy combat phase"
+       "en": "Once Per Turn (Army), Reaction: You declared a FIGHT ability for this unit&#x20;"
       },
       "used_by": {
        "ja": "",
@@ -440,7 +440,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 400,
+   "points": 360,
    "models": 1,
    "base": "130mm",
    "reinforce": false,
@@ -715,7 +715,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 430,
+   "points": 390,
    "models": 1,
    "base": "130mm",
    "reinforce": false,
@@ -1017,7 +1017,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 370,
+   "points": 340,
    "models": 1,
    "base": "130mm",
    "reinforce": false,
@@ -1274,7 +1274,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 140,
+   "points": 120,
    "models": 1,
    "base": "90 x 52mm",
    "reinforce": false,
@@ -1458,7 +1458,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 380,
+   "points": 360,
    "models": 3,
    "base": "90mm",
    "reinforce": false,
@@ -1613,7 +1613,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 400,
+   "points": 360,
    "models": 1,
    "base": "130mm",
    "reinforce": false,
@@ -1888,7 +1888,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 150,
+   "points": 130,
    "models": 1,
    "base": "90 x 52mm",
    "reinforce": false,
@@ -2365,7 +2365,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 390,
+   "points": 350,
    "models": 1,
    "base": "130mm",
    "reinforce": false,

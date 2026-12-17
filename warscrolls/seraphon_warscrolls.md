@@ -1,15 +1,15 @@
 # Seraphon ウォースクロール一覧
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
-全40 ウォースクロール（Spearhead 版 8 件は除外。--include-spearhead で含められる）
+全40 ウォースクロール（Spearhead 版 12 件は除外。--include-spearhead で含められる）
 
 
 ---
 
 ## Aggradon Lancers
 
-**ポイント:** 200pt / **モデル数:** 3 / **ベースサイズ:** 75 x 42mm
+**ポイント:** 190pt / **モデル数:** 3 / **ベースサイズ:** 75 x 42mm
 
 **ステータス:**
 
@@ -21,13 +21,16 @@
 
 | 武器 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
 |---|---|---|---|---|---|---|
-| Celestite Spear and Club | 3 | 3+ | 3+ | 1 | 1 | Charge (+1 Damage), Anti-MONSTER (+1 Rend) |
-| Aggradon’s Rending Bites and Striking Talons | 3 | 4+ | 3+ | 2 | 2 | Companion |
+| Celestite Cavalry Weapon | 2 | 3+ | 3+ | 1 | 1 | Charge (+1 Damage), Anti-INFANTRY (+1 Rend) |
+| Aggradon’s Jaws and Talons | 2 | 4+ | 3+ | 2 | 2 | Companion |
 
 **アビリティ:**
 
-- **Primal Rage**（End of Any Turn）
-  - 効果: This unit must use this ability each turn. If this unit used any **FIGHT** abilities this turn, place a **rage token** next to it, to a maximum of 3. If this unit did not use any **FIGHT** abilities this turn, remove all **rage tokens** it has. Add 1 to the Attacks characteristic of this unit’s **Companion** weapons for each **rage token** it has until the end of the next turn.
+- **Invigorated by Slaughter**（Passive）
+  - 効果: Each time this unit uses a **FIGHT** ability, after that ability has been resolved, **Heal (D3)** this unit.
+- **Shredding Charge**（Once Per Turn (Army), Any Charge Phase）
+  - 宣言: If this unit charged this phase, pick an enemy unit within 1" of it to be the target.
+  - 効果: Roll a dice for each model in this unit that is within 3" of the target. Add 1 to each roll if the target is **INFANTRY**. For each 4+, inflict 1 mortal damage on the target.
 
 **キーワード:** Cavalry, Champion, Musician (1/3), Standard Bearer (1/3), Order, Seraphon, Saurus
 
@@ -35,7 +38,7 @@
 
 ## Bastiladon with Ark of Sotek
 
-**ポイント:** 230pt / **モデル数:** 1 / **ベースサイズ:** 120 x 92mm
+**ポイント:** 220pt / **モデル数:** 1 / **ベースサイズ:** 120 x 92mm
 
 **増援不可**
 
@@ -49,20 +52,19 @@
 
 | 武器 | 射程 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
 |---|---|---|---|---|---|---|---|
-| Handlers’ Meteoric Javelins | 12" | 6 | 4+ | 4+ | - | 1 | Shoot in Combat |
+| Handlers' Javelins | 12" | 6 | 4+ | 4+ | - | 1 | Shoot in Combat |
 
 **近接武器:**
 
 | 武器 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
 |---|---|---|---|---|---|---|
 | Ark of Sotek | 20 | 4+ | 5+ | - | 1 | Crit (Mortal), Companion |
-| Bludgeoning Tail | 3 | 3+ | 3+ | 1 | D3 | Companion |
+| Javelins and Bludgeoning Tail | 4 | 3+ | 3+ | 1 | D3 | Companion |
 
 **アビリティ:**
 
-- **Ark of Sotek**（Once Per Turn (Army), Any Combat Phase） ［Rampage］
-  - 宣言: Pick up to 3 different enemy units within 9" of this unit to be the targets.
-  - 効果: Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on the target equal to the roll.
+- **Gauntlet of Serpents**（Once Per Turn (Army), Reaction: Opponent declared a **CHARGE** ability for a visible enemy unit within 12" of this unit） ［Rampage］
+  - 効果: Your opponent must pick 1 of the following effects: ***Avoid the Swarm***: That **CHARGE** ability has no effect. ***Brave the Serpents***: Roll a number of dice equal to the unmodified charge roll. For each 4+, inflict 1 mortal damage on the target.
 
 **キーワード:** Monster, Order, Seraphon, Skink
 
@@ -84,28 +86,68 @@
 
 | 武器 | 射程 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
 |---|---|---|---|---|---|---|---|
-| Solar Engine | 18" | 3 | 3+ | 3+ | 2 | 3 | Crit (2 Hits) |
-| Handlers’ Meteoric Javelins | 12" | 6 | 4+ | 4+ | - | 1 | Shoot in Combat |
+| Solar Engine | 24" | 3 | 3+ | 3+ | 2 | 2 | Crit (2 Hits) |
+| Handlers’ Javelins | 12" | 6 | 4+ | 4+ | - | 1 | Shoot in Combat |
 
 **近接武器:**
 
 | 武器 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
 |---|---|---|---|---|---|---|
-| Bludgeoning Tail | 3 | 3+ | 3+ | 1 | D3 | Companion |
+| Javelins and Bludgeoning Tail | 4 | 3+ | 3+ | 1 | D3 | Companion |
 
 **アビリティ:**
 
-- **Tail Swipe**（Once Per Turn (Army), Any Combat Phase） ［Rampage］
-  - 宣言: Pick an enemy unit in combat with this unit to be the target.
-  - 効果: Roll a dice for each model in the target unit, to a maximum of 8. For each 5+, inflict 1 mortal damage on the target.
+- **Concentrated Beam**（Once Per Turn (Army), Reaction: You declared the 'Shoot' ability for this unit and all of the attacks made by this unit's Solar Engine target the same enemy unit）
+  - 効果: Remove all **solar focus** points from all enemy units that are not a target of that **SHOOT** ability. Then, give 1 **solar focus point** to the target of all the attacks made by this unit’s **Solar Engine**. Then, add **X** to the Damage characteristic of this unit’s **Solar Engine** for the rest of the phase, where **X** is equal to the number of **solar focus points** the target of those attacks has.
 
 **キーワード:** Monster, Order, Seraphon, Skink
 
 ---
 
+## Blessed Tetaxi, Prophet of Tepok
+
+**ポイント:** 220pt / **モデル数:** 1 / **ベースサイズ:** 90mm
+
+**増援不可**
+
+**ステータス:**
+
+| 移動力 | 体力 | 防御力 | 確保力 | 加護 |
+|---|---|---|---|---|
+| 14" | 10 | 5+ | 2 | 6+ |
+
+**近接武器:**
+
+| 武器 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
+|---|---|---|---|---|---|---|
+| Seerstave of Tepok | 3 | 4+ | 4+ | 1 | D3 | - |
+| Ma'toq's Beak and Claws | 5 | 4+ | 3+ | 1 | 2 | Companion |
+
+**アビリティ:**
+
+- **Guardian of the Skies**（Passive）
+  - 効果: Subtract 1 from hit rolls for shooting attacks that target friendly **SERAPHON** units while they are wholly within 12" of this unit.
+- **Dark Omens**（Your Hero Phase）
+  - 宣言: Pick a visible enemy unit within 12" of this unit to be the target.
+  - 効果: The target is a **dark omen** for the rest of the turn.
+- **The Stone of Tehemundi**（Your Hero Phase / 詠唱/詠誦値 4） ［Prayer］
+  - 宣言: Pick a visible enemy unit within 18" of this unit to be the target, then make a chanting roll of D6.
+  - 効果: Roll a dice. If the target is a **dark omen** or the chanting roll was 8+, roll 2D6 instead. If the roll exceeds the target’s Health characteristic, 1 model in the target unit is slain.
+- **Tepok's Will**（Once Per Battle, End of Your Turn）
+  - 効果: If an enemy **dark omen** was destroyed this turn, pick 1 of the following **asterisms** to witness: ‘Coils of Sotek’, ‘Rays of Chotec’, ‘Jaws of Itzl’ or ‘Eye of Tepok’.
+
+**連隊オプション:**
+
+- 0-1 *Favoured Spawning*
+- Any **SERAPHON**
+
+**キーワード:** Unique, Hero, Priest (2), Cavalry, Fly, Ward (6+), Order, Seraphon, Skink
+
+---
+
 ## Engine of the Gods
 
-**ポイント:** 150pt / **モデル数:** 1 / **ベースサイズ:** 120 x 92mm
+**ポイント:** 200pt / **モデル数:** 1 / **ベースサイズ:** 120 x 92mm
 
 **増援不可**
 
@@ -119,70 +161,31 @@
 
 | 武器 | 射程 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
 |---|---|---|---|---|---|---|---|
-| Handlers’ Meteoric Javelins | 12" | 6 | 4+ | 4+ | - | 1 | Shoot in Combat |
+| Skink Handlers' Javelins | 12" | 6 | 4+ | 4+ | - | 1 | Shoot in Combat |
 
 **近接武器:**
 
 | 武器 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
 |---|---|---|---|---|---|---|
-| Stegadon’s Horns and Jaws（戦傷時） | 6 | 4+ | 2+ | 1 | 2 | Charge (+1 Damage), Companion |
+| Stegadon’s Horns and Feet（戦傷時） | 6 | 4+ | 2+ | 1 | 2 | Charge (+1 Damage), Companion |
 
 **アビリティ:**
 
 - **Battle Damaged**（Passive）
-  - 効果: While this unit has 10 or more damage points, the Attacks characteristic of its **Stegadon's Horns and Jaws** is 4.
-- **Crest of Horns**（Once Per Turn (Army), Any Combat Phase） ［Rampage］
-  - 宣言: Pick an enemy unit that charged this turn and is in combat with this unit to be the target.
-  - 効果: Roll a D3. On a 2+: • Inflict an amount of mortal damage on the target equal to the roll. • Add 1 to save rolls for attacks made by that enemy unit that target this unit for the rest of the turn.
-- **Cosmic Engine**（Your Hero Phase）
-  - 宣言: Pick if this unit will harness or reserve the power of its cosmic engine.
-  - 効果: If it will reserve the power, place a **cosmic power token** next to this unit. If it will harness the power, roll a dice and add the number of **cosmic power tokens** this unit has to the roll. Then, remove all **cosmic power tokens** this unit has and pick 1 of the following effects (if possible). ***Healing Light:*** On a 3+, you can **Heal (D3)** all friendly **SERAPHON** units wholly within 12" of this unit. ***Starlight Summons:*** On a 5+, you can pick up to 3 friendly **SERAPHON** units wholly within 12" of this unit. Return 1 slain model to each unit. ***Time Slows:*** On a 6+, you can pick up to 3 friendly **SERAPHON** units wholly within 12" of this unit. Those units have **STRIKE-FIRST** for the rest of the turn.
+  - 効果: While this unit has 10 or more damage points, the Attacks characteristic of its **Stegadon's Horns and Feet** is 4.
+- **Cosmic Engine**（Passive）
+  - 効果: For each of the following **asterisms** you have witnessed, apply the corresponding effect to friendly **SERAPHON** units while they are wholly within 12" of this unit: ***Coils of Sotek***: Add 3 to the control scores of those units. ***Rays of Chotec***: Add 1 to run rolls for those units. ***Jaws of Itzl***: Add 1 to wound rolls for combat attacks made by those units while they have not charged in the same turn. ***Eye of Tepok***: Add 1 to unbinding rolls for those units.
+- **Starlight Summons**（Once Per Turn (Army), End of Any Turn） ［Rampage］
+  - 宣言: Pick up to 3 visible friendly **SERAPHON PRIESTS** wholly within 12" of this unit to be the targets.
+  - 効果: Remove any number of ritual points from the targets and give them to this unit. This unit can have a maximum of 6 ritual points. Then, pick a friendly **SERAPHON** unit wholly within 12" of this unit and return a number of slain models to it with a combined Health characteristic of up to the number of ritual points this unit has. Then, remove a number of ritual points from this unit equal to the combined Health characteristic of the models returned by this ability.
 
 **キーワード:** Monster, Order, Seraphon, Skink
 
 ---
 
-## Hunters of Huanchi with Dartpipes
+## Hunters of Huanchi
 
-**ポイント:** 80pt / **モデル数:** 5 / **ベースサイズ:** 28.5mm [1], 25mm [4]
-
-**ステータス:**
-
-| 移動力 | 体力 | 防御力 | 確保力 | 加護 |
-|---|---|---|---|---|
-| 8" | 1 | 6+ | 1 | 5+ |
-
-**遠隔武器:**
-
-| 武器 | 射程 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
-|---|---|---|---|---|---|---|---|
-| Dartpipe | 10" | 2 | 3+ | 3+ | - | 1 | Crit (Auto-wound) |
-
-**近接武器:**
-
-| 武器 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
-|---|---|---|---|---|---|---|
-| Feeble Claws | 1 | 4+ | 5+ | - | 1 | - |
-
-**アビリティ:**
-
-- **Hidden Hunters**（Deployment Phase） ［Deploy］
-  - 宣言: Pick this unit if it has not been deployed.
-  - 効果: Set up this unit in reserve **in ambush**. It has now been deployed.
-- **Star-venom**（Any Shooting Phase）
-  - 宣言: Pick an enemy unit that had any damage points allocated to it this turn by attacks made with this unit’s **Dartpipe** to be the target.
-  - 効果: Roll a dice. On a 2+, subtract 1 from wound rolls for the target’s combat attacks for the rest of the turn.
-- **Chameleon Ambush**（Your Movement Phase）
-  - 宣言: Pick this unit if it is **in ambush**.
-  - 効果: Set up this unit anywhere on the battlefield more than 9" from all enemy units.
-
-**キーワード:** Infantry, Champion (1/5), Musician (1/5), Ward (5+), Order, Seraphon, Skink
-
----
-
-## Hunters of Huanchi with Starstone Bolas
-
-**ポイント:** 90pt / **モデル数:** 5 / **ベースサイズ:** 28.5mm [2], 25mm [3]
+**ポイント:** 90pt / **モデル数:** 5 / **ベースサイズ:** 28.5mm [1], 25mm [4] or 28.5mm [2], 25mm [3]
 
 **ステータス:**
 
@@ -194,29 +197,25 @@
 
 | 武器 | 射程 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
 |---|---|---|---|---|---|---|---|
-| Hunter Javelin | 10" | 1 | 3+ | 3+ | 1 | 2 | - |
-| Starstone Bolas | 10" | 1 | 3+ | 4+ | - | 1 | - |
+| Bolas or Dartpipe | 12" | 1 | 3+ | 4+ | - | 1 | Crit (Auto-wound) |
 
 **近接武器:**
 
 | 武器 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
 |---|---|---|---|---|---|---|
-| Hunter Javelin | 3 | 3+ | 4+ | 1 | 2 | - |
 | Moonstone Club | 2 | 4+ | 5+ | - | 1 | - |
 
 **アビリティ:**
 
-- **Starstone Bolas**（Any Shooting Phase）
-  - 宣言: Pick an enemy unit that was targeted by this unit’s **Starstone Bolas** this turn to be the target.
-  - 効果: Roll a dice. On a 3+, until the start of your next turn, subtract 1 from the number of dice rolled when making charge rolls for the target, to a minimum of 1.
 - **Chameleon Ambush**（Your Movement Phase）
   - 宣言: Pick this unit if it is **in ambush**.
   - 効果: Set up this unit anywhere on the battlefield more than 9" from all enemy units.
 - **Hidden Hunters**（Deployment Phase） ［Deploy］
   - 宣言: Pick this unit if it has not been deployed.
   - 効果: Set up this unit in reserve **in ambush**. It has now been deployed.
-
-**装備オプション:** ***Each model in this unit is armed with Starstone Bolas and a Moonstone Club.*** • ***1/5 models can replace their weapons with a Hunter Javelin.*** • ***The champion cannot replace their weapons.***
+- **Envenomed and Entangled**（Once Per Turn (Army), Any Shooting Phase）
+  - 宣言: Pick an enemy unit that was targeted by this unit’s **Bolas or Dartpipes** this turn to be the target.
+  - 効果: Roll a dice. On a 3+, until the start of your next turn, subtract from the number of dice rolled when making charge rolls for the target, to a minimum of 1.
 
 **キーワード:** Infantry, Champion (1/5), Musician (1/5), Ward (5+), Order, Seraphon, Skink
 
@@ -230,21 +229,23 @@
 
 | 移動力 | 体力 | 防御力 | 確保力 |
 |---|---|---|---|
-| 5" | 6 | 4+ | 2 |
+| 6" | 6 | 4+ | 2 |
 
 **近接武器:**
 
 | 武器 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
 |---|---|---|---|---|---|---|
-| Drakebite Maul | 4 | 4+ | 2+ | 1 | 2 | Anti-INFANTRY (+1 Rend) |
-| Moonstone Hammer | 4 | 3+ | 2+ | 1 | 3 | Anti-INFANTRY (+1 Rend) |
+| Drakebite Maul | 3 | 4+ | 2+ | 1 | 2 | Anti-charge (+1 Rend) |
+| Moonstone Hammer | 3 | 4+ | 2+ | 1 | 3 | Anti-charge (+1 Rend) |
 
 **アビリティ:**
 
-- **Brutal Blows**（Passive）
-  - 効果: Add 1 to the Damage characteristic of this unit’s melee weapons for attacks that target an enemy unit that has 10 or more models.
+- **Thick Scales**（Passive）
+  - 効果: Subtract 1 from the Rend characteristic of ranged weapons used for shooting attacks that target this unit.
+- **Charge Breakers**（Once Per Turn (Army), Any Charge Phase）
+  - 効果: If this unit has not charged this turn and is in combat with an enemy unit that charged this turn, this unit can move up to 3" but must end that move in combat with an enemy unit that charged this turn. If it does so, add 1 to the Damage characteristic of this unit’s melee weapons for the rest of the turn.
 
-**装備オプション:** ***Each model in this unit is armed with a Drakebite Maul.*** ***• 1/3 models can replace their Drakebite Maul with a Moonstone Hammer.***
+**装備オプション:** ***Each model in this unit is armed with a Drakebite Maul. 1/3 models can replace their Drakebite Maul with a Moonstone Hammer.***
 
 **キーワード:** Infantry, Order, Seraphon, Kroxigor
 
@@ -252,29 +253,29 @@
 
 ## Kroxigor Warspawned
 
-**ポイント:** 200pt / **モデル数:** 3 / **ベースサイズ:** 50mm
+**ポイント:** 220pt / **モデル数:** 3 / **ベースサイズ:** 50mm
 
 **ステータス:**
 
 | 移動力 | 体力 | 防御力 | 確保力 |
 |---|---|---|---|
-| 5" | 6 | 4+ | 2 |
+| 6" | 6 | 4+ | 2 |
 
 **近接武器:**
 
 | 武器 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
 |---|---|---|---|---|---|---|
-| Starfang Warpick | 4 | 3+ | 2+ | 1 | 3 | Anti-MONSTER (+1 Rend) |
-| Drakefang Warpick | 4 | 4+ | 2+ | 1 | 2 | Anti-MONSTER (+1 Rend) |
+| Starfang War-pick | 3 | 4+ | 2+ | 1 | 4 | Anti-MONSTER (+1 Rend) |
+| Drakefang War-pick | 3 | 4+ | 2+ | 1 | 3 | Anti-MONSTER (+1 Rend) |
 
 **アビリティ:**
 
-- **Heavy-scaled Skin**（Passive）
+- **Thick Scales**（Passive）
   - 効果: Subtract 1 from the Rend characteristic of ranged weapons used for shooting attacks that target this unit.
-- **Spawn of Sotek**（Passive）
-  - 効果: Add 1 to the Damage characteristic of this unit’s melee weapons while this unit is wholly within 12" of any friendly **SKINK INFANTRY** or **SKINK CAVALRY** units in combat.
+- **Warspawned**（Once Per Turn (Army), Any Combat Phase）
+  - 効果: If this unit charged this turn or this unit is contesting an objective you control, add 1 to the Attacks characteristic of this unit’s melee weapons for the rest of the turn.
 
-**装備オプション:** ***Each model in this unit is armed with a Drakefang Warpick.*** ***• 1/3 models can replace their Drakefang Warpick with a Starfang Warpick.***
+**装備オプション:** ***Each model in this unit is armed with a Drakefang War-pick. 1/3 models can replace their Drakefang War-pick with a Starfang War-pick.***
 
 **キーワード:** Infantry, Order, Seraphon, Kroxigor
 
@@ -282,7 +283,7 @@
 
 ## Lord Kroak
 
-**ポイント:** 410pt / **モデル数:** 1 / **ベースサイズ:** 80mm
+**ポイント:** 330pt / **モデル数:** 1 / **ベースサイズ:** 80mm
 
 **増援不可**
 
@@ -290,7 +291,7 @@
 
 | 移動力 | 体力 | 防御力 | 確保力 | 加護 |
 |---|---|---|---|---|
-| 5" | 18 | 4+ | 5 | 4+ |
+| 6" | 12 | 4+ | 5 | 5+ |
 
 **遠隔武器:**
 
@@ -306,53 +307,26 @@
 
 **アビリティ:**
 
-- **Arcane Vassal**（Once Per Turn, Any Hero Phase）
-  - 宣言: Pick a friendly **SKINK WIZARD** wholly within 18" of this unit to be the target.
-  - 効果: Measure the range and visibility of the next **SPELL** ability used by this unit this phase from the target instead of from this unit. The target is treated as the caster for the purpose of other abilities or spell effects, such as ‘Unbind’ or ‘The Earth Trembles’.
-- **Dead for Innumerable Ages**（End of Any Turn）
-  - 効果: This unit must use this ability each turn while it is damaged. Roll 3D6 and add the number of damage points this unit has to the roll. On a 20+, this unit is destroyed. Otherwise, **Heal (18)** this unit.
-- **Celestial Deliverance**（Your Hero Phase / 詠唱/詠誦値 7） ［Spell］
-  - 宣言: This unit can cast this spell more than once per phase. Pick up to 3 different visible enemy units within 18" of this unit to be the targets, then make a casting roll of 2D6.
-  - 効果: Inflict D3 mortal damage on each target.
+- **Astral Meditations**（Passive）
+  - 効果: While this unit is on the battlefield, you count as having witnessed 1 additional **asterism** for the purposes of friendly abilities.
+- **Dead for Innumerable Ages**（Passive）
+  - 効果: The first time this unit would be destroyed, it is not destroyed and any remaining damage points inflicted on it have no effect. Then, **Heal (12)** this unit. For the rest of the battle: • This unit cannot use abilities other than **SPELL**, **UNBIND** and **BANISH** abilities. • Enemy units can ignore this unit’s combat range for the purposes of movement and charging. • Enemy units can ignore this unit for the purposes of setting up on the battlefield but cannot be set up on this unit. **Designer’s Note**: *The effects of this unit’s passive abilities would still apply. If this unit cannot be healed, this unit is destroyed instead.*
 - **Supreme Master of Order**（Passive）
-  - 効果: Add 2 to casting rolls, and add 1 to unbinding rolls and banishment rolls for this unit. In addition, this unit can use an **UNBIND** ability if an enemy **WIZARD** anywhere on the battlefield uses a **SPELL** ability instead of an enemy **WIZARD** within 30" of this unit, and when using the ‘Banish Manifestation’ ability, this unit can pick a manifestation anywhere on the battlefield instead of within 30" of it.
+  - 効果: Add 2 to casting rolls for this unit. In addition, add 1 to casting rolls for other visible friendly **SERAPHON WIZARDS** while they are wholly within 12" of this unit.
+- **Might of The Old Ones**（Your Hero Phase / 詠唱/詠誦値 7） ［Spell］
+  - 宣言: Pick a visible friendly **SERAPHON** unit wholly within 12" of this unit to be the target, then make a casting roll of 2D6.
+  - 効果: For each **asterism** you have witnessed, pick 1 of the following effects to apply until the start of your next turn. ***Terrifying Presence***: Your opponent must spend an additional command point for enemy units to use a command while they are in combat with the target. ***Supreme Fortitude***: The target has **WARD (5+)**. ***Relentless Pursuit***: Add 1 to charge rolls for the target. ***Unwavering Vigilance***: While the target is wholly within 6" of a visible friendly **SLANN**, add 3" to the distance the target can move when making pile-in moves.
 
 **連隊オプション:**
 
-- 0-1 **Skink Starpriest, Skink Starseer** or *Favoured Spawning*
+- 0-1 *Favoured Spawning*
 - Any **SERAPHON**
 
-**キーワード:** Warmaster, Unique, Hero, Wizard (3), Fly, Ward (4+), Order, Seraphon, Slann
+**キーワード:** Warmaster, Unique, Hero, Wizard (3), Infantry, Fly, Ward (5+), Order, Seraphon, Slann
 
 ---
 
 ## Raptadon Chargers
-
-**ポイント:** 140pt / **モデル数:** 5 / **ベースサイズ:** 60 x 35mm
-
-**ステータス:**
-
-| 移動力 | 体力 | 防御力 | 確保力 |
-|---|---|---|---|
-| 12" | 3 | 5+ | 1 |
-
-**近接武器:**
-
-| 武器 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
-|---|---|---|---|---|---|---|
-| Tepok Lance | 3 | 4+ | 4+ | 1 | 1 | Charge (+1 Damage) |
-| Raptadon’s Serrated Fangs | 3 | 4+ | 3+ | 1 | 1 | Companion |
-
-**アビリティ:**
-
-- **Cold-blooded Unity**（Passive）
-  - 効果: Add 1 to hit rolls for this unit’s combat attacks if they target an enemy unit that was targeted by shooting attacks made by a friendly **Raptadon** **Hunters** unit in the same turn.
-
-**キーワード:** Cavalry, Champion, Musician (1/5), Standard Bearer (1/5), Order, Seraphon, Skink
-
----
-
-## Raptadon Hunters
 
 **ポイント:** 120pt / **モデル数:** 5 / **ベースサイズ:** 60 x 35mm
 
@@ -360,26 +334,52 @@
 
 | 移動力 | 体力 | 防御力 | 確保力 |
 |---|---|---|---|
-| 12" | 3 | 5+ | 1 |
+| 12" | 2 | 5+ | 1 |
+
+**近接武器:**
+
+| 武器 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
+|---|---|---|---|---|---|---|
+| Tepok Lance | 3 | 4+ | 5+ | 1 | 1 | Charge (+1 Damage) |
+| Raptadon’s Serrated Fangs | 2 | 4+ | 3+ | 1 | 1 | Companion |
+
+**アビリティ:**
+
+- **Residual Shocks**（Once Per Turn (Army), Reaction: You declared a FIGHT ability for this unit）
+  - 効果: After that **FIGHT** ability has been resolved, pick an enemy unit that had any damage inflicted on it by that ability to be the target. Subtract 1 from hit rolls for the target’s combat attacks for the rest of the turn.
+
+**キーワード:** Cavalry, Champion, Musician (1/5), Standard Bearer (1/5), Order, Seraphon, Skink
+
+---
+
+## Raptadon Hunters
+
+**ポイント:** 130pt / **モデル数:** 5 / **ベースサイズ:** 60 x 35mm
+
+**ステータス:**
+
+| 移動力 | 体力 | 防御力 | 確保力 |
+|---|---|---|---|
+| 12" | 2 | 5+ | 1 |
 
 **遠隔武器:**
 
 | 武器 | 射程 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
 |---|---|---|---|---|---|---|---|
-| Starstone Atlatl | 12" | 2 | 4+ | 4+ | 2 | 1 | - |
+| Starstone Atlatl | 12" | 3 | 3+ | 4+ | 1 | 1 | Crit (2 Hits) |
 
 **近接武器:**
 
 | 武器 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
 |---|---|---|---|---|---|---|
 | Weighted Moonstone Club | 3 | 4+ | 5+ | - | 1 | - |
-| Raptadon’s Serrated Fangs | 3 | 4+ | 3+ | 1 | 1 | Companion |
+| Raptadon’s Serrated Fangs | 2 | 4+ | 3+ | 1 | 1 | Companion |
 
 **アビリティ:**
 
-- **Deadly Cohesion**（Any Charge Phase）
-  - 宣言: If this unit is not in combat, pick a friendly **Raptadon Chargers** unit that charged this turn and is within 12" of this unit to be the target.
-  - 効果: This unit can use a **SHOOT** ability as if it were your shooting phase. It must target a visible enemy unit in combat with the target.
+- **Deadly Cohesion**（Once Per Turn (Army), Any Shooting Phase）
+  - 宣言: Pick an enemy unit that was targeted by all of this unit’s shooting attacks this phase. Then, pick a friendly **Raptadon Chargers** unit in combat with that enemy unit to be the target of this ability.
+  - 効果: The target can immediately use the ‘Retreat’ ability as if it were your movement phase and no mortal damage is inflicted on it when it does so. In addition, the target can still use **CHARGE** abilities this turn even though it used a **RETREAT** ability.
 
 **キーワード:** Cavalry, Champion, Musician (1/5), Standard Bearer (1/5), Order, Seraphon, Skink
 
@@ -387,7 +387,7 @@
 
 ## Realmshaper Engine
 
-**モデル数:** 1 / **ベースサイズ:** Use model
+**ポイント:** 20pt / **モデル数:** 1 / **ベースサイズ:** Use model
 
 **増援不可**
 
@@ -399,18 +399,19 @@
 
 **アビリティ:**
 
-- **Fierce Guardians**（Passive）
-  - 効果: Add 1 to hit rolls for combat attacks made by friendly **SAURUS** or **KROXIGOR** units that target an enemy unit while that enemy unit is within 9" of this terrain feature.
-- **Power Unleashed**（Your Hero Phase）
-  - 宣言: If there are any friendly **SERAPHON WIZARDS** within 3" of this terrain feature, pick another terrain feature within 24" of this terrain feature, then pick up to 3 enemy units within 3" of that terrain feature to be the targets.
-  - 効果: Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on the target equal to the roll. If that terrain feature has a Health characteristic, inflict D3 mortal damage on it.
+- **Sacred Edifice**（Any Combat Phase）
+  - 宣言: Pick each enemy unit within 9" of this terrain feature to be the targets.
+  - 効果: For the rest of the turn, add 1 to hit rolls for combat attacks made by friendly **SERAPHON** units that target those enemy units.
+- **Focused Realmshaping**（Your Hero Phase）
+  - 宣言: If there are any friendly **SERAPHON WIZARDS** within 3" of this terrain feature, pick another terrain feature within 24" of this terrain feature to be the target.
+  - 効果: Roll a dice. On a 3+, the target has the ‘Obscuring’ universal terrain ability for the rest of the battle.
 
 **地形ルール:**
 
 - **Unstable:** This rule varies depending on the battlepack selected for your army: **General's Handbook 2024-25** Models **can** move across but **cannot** be set up on or end any type of move on any part of this terrain feature that is more than 1" tall. **General's Handbook 2025-26** Models **can** move across but **cannot** be set up on or end any type of move on any part of this terrain feature that is more than 1" tall. **General's Handbook 2026-27** Models can move across but cannot be set up on or end any type of move on any part of this terrain feature that is more than 1" tall.
 - **Cover:** This rule varies depending on the battlepack selected for your army: **General's Handbook 2024-25** Subtract 1 from **hit rolls** for attacks that target a unit that is behind or wholly on this terrain feature, unless that unit **charged** this turn or has the **FLY** keyword. **General's Handbook 2025-26** Subtract 1 from **hit rolls** for attacks that target a unit that is behind or wholly on this terrain feature, unless that unit **charged** this turn or has the **FLY** keyword. **General's Handbook 2026-27** Subtract 1 from hit rolls for attacks that target a unit that is behind or wholly on this terrain feature, unless that unit charged this turn or has the **FLY** keyword.
 
-**装備オプション:** **The following universal terrain abilities apply to this terrain feature (Terrain, 1.2):** **Cover, Unstable**
+**装備オプション:** **The following universal terrain abilities apply to this terrain feature (Terrain, 1.2):** **Cover, Impassable**
 
 **キーワード:** Faction Terrain, Order, Seraphon
 
@@ -418,7 +419,7 @@
 
 ## Ripperdactyl Chief
 
-**ポイント:** 110pt / **モデル数:** 1 / **ベースサイズ:** 50mm
+**ポイント:** 120pt / **モデル数:** 1 / **ベースサイズ:** 50mm
 
 **増援不可**
 
@@ -432,32 +433,31 @@
 
 | 武器 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
 |---|---|---|---|---|---|---|
-| Ripperdactyl’s Tearing Jaws | 3 | 4+ | 3+ | 1 | 1 | Charge (+1 Damage), Companion |
 | Skyblade | 5 | 4+ | 4+ | 1 | 2 | Crit (Auto-wound) |
+| Ripperdactyl’s Jaws and Talons | 3 | 4+ | 3+ | 1 | 1 | Companion, Anti-CAVALRY (+1 Rend) |
 
 **アビリティ:**
 
+- **Scent of Blot Toad**（Once Per Battle (Army), Your Shooting Phase）
+  - 宣言: Pick a visible enemy unit within 12" of this unit to be the target.
+  - 効果: Give the target a **Blot Toad** token
 - **Toad Rage**（Passive）
-  - 効果: Add 1 to the Attacks characteristic of this unit’s **Ripperdactyl’s Tearing Jaws** while it is in combat with any units that have a **Blot Toad**.
-- **Blot Toad**（Once Per Battle (Army), Deployment Phase）
-  - 宣言: You receive 1 **Blot Toad** token for each **Ripperdactyl Chief** or **Ripperdactyl Riders** unit in your army, to a maximum of 3 tokens. Pick a number of enemy units equal to the number of **Blot Toads** you have to be the targets.
-  - 効果: Place a **Blot Toad** next to each target.
-- **Ripperdactyl Assault**（Once Per Battle, Any Combat Phase）
-  - 効果: Add 1 to the Attacks characteristic of **Moonstone Warspears** used by friendly **Ripperdactyl Riders** units wholly within 12" of this unit for the rest of the turn.
+  - 効果: Add 1 to the Rend and Attacks characteristics of this unit’s **Ripperdactyl’s Jaws and Talons** that target enemy units that have a **Blot Toad**.
 
 **連隊オプション:**
 
-- 0-1 **MONSTER**
-- 0-1 **BEAST**
-- Any **SKINK** **CAVALRY**
+- Any **SKINK**
+- 0-1 **Terrawings**
 
 **キーワード:** Hero, Cavalry, Fly, Order, Seraphon, Skink
+
+**ノート:** This **HERO** can join an eligible regiment as a *Favoured Spawning*.
 
 ---
 
 ## Ripperdactyl Riders
 
-**ポイント:** 100pt / **モデル数:** 3 / **ベースサイズ:** 50mm
+**ポイント:** 110pt / **モデル数:** 3 / **ベースサイズ:** 50mm
 
 **ステータス:**
 
@@ -469,16 +469,16 @@
 
 | 武器 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
 |---|---|---|---|---|---|---|
-| Ripperdactyl's Tearing Jaws | 3 | 4+ | 3+ | 1 | 1 | Charge (+1 Damage), Companion |
-| Moonstone Warspear | 2 | 4+ | 4+ | - | 1 | Anti-CAVALRY (+1 Rend) |
+| Moonstone Warspear | 2 | 4+ | 4+ | - | 1 | Charge (+1 Damage) |
+| Ripperdactyl's Jaws and Talons | 3 | 4+ | 3+ | 1 | 1 | Companion, Anti-CAVALRY (+1 Rend) |
 
 **アビリティ:**
 
 - **Blot Toad**（Once Per Battle (Army), Deployment Phase）
-  - 宣言: You receive 1 **Blot Toad** token for each **Ripperdactyl Chief** or **Ripperdactyl Riders** unit in your army, to a maximum of 3 tokens. Pick a number of enemy units equal to the number of **Blot Toads** you have to be the targets.
-  - 効果: Place a **Blot Toad** next to each target.
+  - 宣言: Pick an enemy unit to be the target.
+  - 効果: Give the target a **Blot Toad** token.
 - **Toad Rage**（Passive）
-  - 効果: Add 1 to the Attacks characteristic of this unit’s **Ripperdactyl’s Tearing Jaws** while it is in combat with any units that have a **Blot Toad**.
+  - 効果: Add 1 to the Rend and Attacks characteristics of this unit’s **Ripperdactyl’s Jaws and Talons** that target enemy units that have a **Blot Toad**.
 - **Dispersed Formation**（Passive）
   - 効果: This unit has a coherency range of 2".
 
@@ -502,16 +502,16 @@
 
 | 武器 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
 |---|---|---|---|---|---|---|
-| Moonstone Warspear | 2 | 4+ | 4+ | - | 1 | Anti-CAVALRY (+1 Rend) |
-| Ripperdactyl's Tearing Jaws | 3 | 4+ | 3+ | 1 | 1 | Charge (+1 Damage), Companion |
+| Moonstone Warspear | 2 | 4+ | 4+ | - | 1 | Charge (+1 Damage) |
+| Ripperdactyl's Jaws and Talons | 3 | 4+ | 3+ | 1 | 1 | Anti-CAVALRY (+1 Rend), Companion |
 
 **アビリティ:**
 
 - **Blot Toad**（Once Per Battle (Army), Deployment Phase）
-  - 宣言: You receive 1 **Blot Toad** token for each **Ripperdactyl Chief** or **Ripperdactyl Riders** unit in your army, to a maximum of 3 tokens. Pick a number of enemy units equal to the number of **Blot Toads** you have to be the targets.
-  - 効果: Place a **Blot Toad** next to each target.
+  - 宣言: Pick an enemy unit to be the target.
+  - 効果: Give the target a **Blot Toad** token.
 - **Toad Rage**（Passive）
-  - 効果: Add 1 to the Attacks characteristic of this unit’s **Ripperdactyl’s Tearing Jaws** while it is in combat with any units that have a **Blot Toad**.
+  - 効果: Add 1 to the Rend and Attacks characteristics of this unit’s **Ripperdactyl’s Jaws and Talons** that target enemy units that have a **Blot Toad**.
 - **Dispersed Formation**（Passive）
   - 効果: This unit has a coherency range of 2".
 
@@ -523,7 +523,7 @@
 
 ## Saurus Astrolith Bearer
 
-**ポイント:** 100pt / **モデル数:** 1 / **ベースサイズ:** 40mm
+**ポイント:** 120pt / **モデル数:** 1 / **ベースサイズ:** 40mm
 
 **増援不可**
 
@@ -537,14 +537,14 @@
 
 | 武器 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
 |---|---|---|---|---|---|---|
-| Celestite Warclub | 4 | 3+ | 3+ | 1 | 2 | - |
+| Celestite Warclub | 5 | 3+ | 3+ | 1 | 2 | - |
 
 **アビリティ:**
 
 - **Revivifying Energies**（Passive）
-  - 効果: Friendly **SERAPHON INFANTRY** units have **WARD (6+)** while they are wholly within 12" of this unit. If a unit already has **WARD (6+)**, it has **WARD (5+)** instead.
-- **Celestial Conduit**（Reaction: You declared a SPELL ability for a friendly SERAPHON WIZARD wholly within 12" of this unit）
-  - 効果: If that spell is successfully cast, for the rest of the turn, add 3 to the control scores of friendly **SERAPHON** units while they are wholly within 12" of this unit.
+  - 効果: Each time a friendly **SERAPHON** unit wholly within 12" of this unit uses the ‘Rally’ command, you can make 3 additional rally rolls of D6.
+- **Cupped Hands of The Old Ones**（Once Per Turn (Army), Reaction: A visible friendly **SERAPHON** unit wholly within 12" of this unit was picked as the target of a non-**CORE** ability）
+  - 効果: Roll a dice. Add 1 to the roll for each **asterism** you have witnessed. On a 6+, that ability has no effect on that friendly unit.
 
 **連隊オプション:**
 
@@ -558,7 +558,7 @@
 
 ## Saurus Guard
 
-**ポイント:** 110pt / **モデル数:** 5 / **ベースサイズ:** 32mm
+**ポイント:** 120pt / **モデル数:** 5 / **ベースサイズ:** 32mm
 
 **ステータス:**
 
@@ -575,49 +575,15 @@
 **アビリティ:**
 
 - **Selfless Protectors**（Passive）
-  - 効果: While any friendly **SLANN** units are within this unit’s combat range, both this unit and those **SLANN** units have **WARD (5+)**.
+  - 効果: While any friendly **SERAPHON INFANTRY HEROES** are within this unit’s combat range, both this unit and those **SERAPHON INFANTRY HEROES** have **WARD (5+)**.
 
 **キーワード:** Infantry, Champion, Musician (1/5), Standard Bearer (1/5), Order, Seraphon, Saurus
 
 ---
 
-## Saurus Oldblood
-
-**ポイント:** 80pt / **モデル数:** 1 / **ベースサイズ:** 32mm
-
-**増援不可**
-
-**ステータス:**
-
-| 移動力 | 体力 | 防御力 | 確保力 |
-|---|---|---|---|
-| 5" | 7 | 4+ | 2 |
-
-**近接武器:**
-
-| 武器 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
-|---|---|---|---|---|---|---|
-| Relic Celestite Weapon | 5 | 3+ | 3+ | 1 | 2 | - |
-
-**アビリティ:**
-
-- **Predatory Exemplar**（Reaction: You declared a FIGHT ability for this unit）
-  - 効果: Pick a friendly non-**HERO SAURUS INFANTRY** unit that has not used a **FIGHT** ability this turn and is within this unit’s combat range to be the target. The target can be picked to use a **FIGHT** ability immediately after the **FIGHT** ability used by this unit has been resolved.
-- **Wrath of the Seraphon**（Once Per Battle, Any Combat Phase）
-  - 効果: For the rest of the turn, add 1 to wound rolls for combat attacks made by friendly **SAURUS INFANTRY** units while they are wholly within 12" of this unit.
-
-**連隊オプション:**
-
-- 0-1 *Favoured Spawning*
-- Any **SERAPHON**
-
-**キーワード:** Hero, Infantry, Order, Seraphon, Saurus
-
----
-
 ## Saurus Oldblood on Carnosaur
 
-**ポイント:** 210pt / **モデル数:** 1 / **ベースサイズ:** 120 x 92mm
+**ポイント:** 300pt / **モデル数:** 1 / **ベースサイズ:** 120 x 92mm
 
 **増援不可**
 
@@ -625,32 +591,25 @@
 
 | 移動力 | 体力 | 防御力 | 確保力 |
 |---|---|---|---|
-| 10" | 14 | 4+ | 5 |
-
-**遠隔武器:**
-
-| 武器 | 射程 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
-|---|---|---|---|---|---|---|---|
-| Sunbolt Gauntlet | 12" | D6 | 3+ | 3+ | 1 | 1 | Shoot in Combat |
+| 10" | 15 | 4+ | 5 |
 
 **近接武器:**
 
 | 武器 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
 |---|---|---|---|---|---|---|
-| Carnosaur’s Massive Jaws（戦傷時） | 3 | 4+ | 2+ | 2 | 3 | Companion |
-| Sunstone Spear | 5 | 3+ | 3+ | 1 | 2 | Charge (+1 Damage) |
-| Carnosaur’s Clawed Forelimbs | 4 | 4+ | 2+ | 1 | 3 | Companion |
+| Carnosaur’s Jaws and Claws（戦傷時） | 6 | 4+ | 2+ | 2 | 3 | Companion |
+| Sunstone Spear | 5 | 3+ | 3+ | 2 | 2 | Charge (+1 Damage) |
 
 **アビリティ:**
 
 - **Battle Damaged**（Passive）
-  - 効果: While this unit has 10 or more damage points, the Attacks characteristic of its **Carnosaur’s Massive Jaws** is 2.
-- **Spearhead of the Charge**（Passive）
-  - 効果: If this unit charged this turn, add 1 to charge rolls for friendly **SAURUS** units while they are wholly within 18" of this unit for the rest of the turn.
-- **Terror**（Passive）
-  - 効果: Subtract 2 from the control scores of enemy units while they are in combat with this unit.
-- **Blood Frenzy**（Once Per Turn (Army), Any Combat Phase） ［Rampage］
-  - 効果: If this unit is in combat with any damaged enemy **MONSTERS**, roll a dice. On a 3+, this unit has **STRIKE-FIRST** for the rest of the turn.
+  - 効果: While this unit has 10 or more damage points, the Attacks characteristic of its **Carnosaur’s Jaws** **and Claws** is 4.
+- **Bloodroar**（Passive）
+  - 効果: If this unit charged this turn, subtract 5 from the control scores of enemy non-**MONSTER** units while they are in combat with this unit.
+- **Inspire Carnage**（Once Per Turn (Army), Reaction: You delcared the 'Fight' ability for this unit） ［Rampage］
+  - 効果: After that ability has been resolved, pick up to 3 other visible friendly **SERAPHON** units that are in combat and wholly within 12" of this unit to be the targets. For each target: • You can make a pile-in move. • Then, pick an enemy unit in combat with that target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll.
+- **Crimson Frenzy**（Once Per Turn (Army), Any Combat Phase）
+  - 効果: For the rest of the turn, add 1 to hit rolls for attacks made with this unit’s **Companion** weapons while any enemy units have been destroyed this turn.
 
 **連隊オプション:**
 
@@ -661,9 +620,45 @@
 
 ---
 
+## Saurus Scar-Veteran
+
+**ポイント:** 110pt / **モデル数:** 1 / **ベースサイズ:** 32mm
+
+**増援不可**
+
+**ステータス:**
+
+| 移動力 | 体力 | 防御力 | 確保力 |
+|---|---|---|---|
+| 5" | 6 | 4+ | 2 |
+
+**近接武器:**
+
+| 武器 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
+|---|---|---|---|---|---|---|
+| Relic Celestite Weapon | 5 | 3+ | 3+ | 1 | 2 | Anti-MONSTER (+1 Rend) |
+
+**アビリティ:**
+
+- **Wrath of the Seraphon**（Passive）
+  - 効果: Each time you make an unmodified save roll of 6 for a combat attack that targets a friendly **KROXIGOR** or non-**HERO SAURUS INFANTRY** unit that is wholly within 12" of and visible to this unit, inflict 1 mortal damage on the attacking unit after the **FIGHT** ability has been resolved.
+- **Enforcer of The Great Plan**（Once Per Turn (Army), Any Combat Phase）
+  - 効果: For the rest of the turn: • This unit’s **Relic Celestite Weapon** has **Crit (2 Hits)**. • Add **X** to the Attacks characteristic of this unit’s **Relic Celestite Weapon**, where **X** is equal to the number of **asterisms** you have witnessed.
+
+**連隊オプション:**
+
+- 0-1 *Favoured Spawning*
+- Any **SERAPHON**
+
+**キーワード:** Hero, Infantry, Order, Seraphon, Saurus
+
+**ノート:** This **HERO** can join an eligible regiment as a *Favoured Spawning*.
+
+---
+
 ## Saurus Scar-Veteran on Aggradon
 
-**ポイント:** 140pt / **モデル数:** 1 / **ベースサイズ:** 90 x 52mm
+**ポイント:** 130pt / **モデル数:** 1 / **ベースサイズ:** 90 x 52mm
 
 **増援不可**
 
@@ -677,16 +672,17 @@
 
 | 武器 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
 |---|---|---|---|---|---|---|
-| Celestite Spear or Club | 4 | 3+ | 3+ | 2 | 2 | Charge (+1 Damage) |
-| Aggradon’s Rending Bites and Striking Talons | 3 | 4+ | 3+ | 2 | 2 | Companion |
+| Relic Celestite Weapon | 5 | 3+ | 3+ | 1 | 2 | Anti-MONSTER (+1 Rend) |
+| Aggradon’s Jaws and Talons | 2 | 4+ | 3+ | 2 | 2 | Companion |
 
 **アビリティ:**
 
-- **Primal Rage**（End of Any Turn）
-  - 効果: This unit must use this ability each turn. If this unit used any **FIGHT** abilities this turn, place a **rage token** next to it, to a maximum of 3. If this unit did not use any **FIGHT** abilities this turn, remove all **rage tokens** it has. Add 1 to the Attacks characteristic of this unit’s **Companion** weapons for each **rage token** it has until the end of the next turn.
-- **Alpha Roar**（Once Per Battle (Army), Any Combat Phase）
-  - 宣言: Pick this unit and each friendly **Aggradon Lancers** unit wholly within 12" of it to be the targets.
-  - 効果: Add 1 to the Attacks characteristic of the targets’ **Companion** weapons for the rest of the turn. In addition, place a **rage token** next to each target, to a maximum of 3 per unit.
+- **Leaping Horror**（Once Per Turn (Army), Any Combat Phase）
+  - 宣言: If this unit charged this turn, pick a visible enemy **HERO** within 12" of it to be the target.
+  - 効果: Roll 2D6. This unit can move a distance up to the value of the roll. During that move, it can pass through models in enemy **INFANTRY** units but must end that move in combat with the target.
+- **Fury of the Pack**（Once Per Turn (Army), Any Combat Phase / CP 1）
+  - 宣言: Pick a visible friendly **Aggradon Lancers** unit wholly within 12" of this unit to be the target.
+  - 効果: For the rest of the turn, add 1 to the Attacks characteristic of the target’s **Companion** weapons for each model in the target unit that is slain. In addition, the target cannot use commands for the rest of the phase. **Designer’s Note**: *Models that have been slain and returned to the target unit do not count as being slain for the purposes of this ability.*
 
 **連隊オプション:**
 
@@ -695,11 +691,13 @@
 
 **キーワード:** Hero, Cavalry, Order, Seraphon, Saurus
 
+**ノート:** This **HERO** can join an eligible regiment as a *Favoured Spawning*.
+
 ---
 
 ## Saurus Scar-Veteran on Carnosaur
 
-**ポイント:** 190pt / **モデル数:** 1 / **ベースサイズ:** 120 x 92mm
+**ポイント:** 260pt / **モデル数:** 1 / **ベースサイズ:** 120 x 92mm
 
 **増援不可**
 
@@ -707,30 +705,28 @@
 
 | 移動力 | 体力 | 防御力 | 確保力 |
 |---|---|---|---|
-| 10" | 14 | 4+ | 5 |
+| 10" | 15 | 4+ | 5 |
 
 **近接武器:**
 
 | 武器 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
 |---|---|---|---|---|---|---|
-| Carnosaur’s Massive Jaws（戦傷時） | 3 | 4+ | 2+ | 2 | 3 | Companion |
-| Relic Celestite Weapon | 5 | 3+ | 3+ | 1 | 2 | - |
-| Carnosaur’s Clawed Forelimbs | 4 | 4+ | 2+ | 1 | 3 | Companion |
+| Carnosaur’s Jaws and Claws（戦傷時） | 6 | 4+ | 2+ | 2 | 3 | Companion |
+| Relic Celestite Weapon | 5 | 3+ | 3+ | 1 | 2 | Anti-MONSTER (+1 Rend) |
 
 **アビリティ:**
 
-- **Maim and Tear**（Once Per Turn (Army), End of Any Turn） ［Rampage］
-  - 宣言: Pick an enemy **HERO** in combat with this unit to be the target.
-  - 効果: Roll a number of dice equal to the number of damage points the target has. For each 5+, inflict 1 mortal damage on the target.
-- **Terror**（Passive）
-  - 効果: Subtract 2 from the control scores of enemy units while they are in combat with this unit.
 - **Battle Damaged**（Passive）
-  - 効果: While this unit has 10 or more damage points, the Attacks characteristic of its **Carnosaur’s Massive Jaws** is 2.
+  - 効果: While this unit has 10 or more damage points, the Attacks characteristic of its **Carnosaur’s Jaws** **and Claws** is 4.
+- **Devour**（Once Per Turn (Army), Any Combat Phase） ［Rampage］
+  - 宣言: Pick an enemy unit in combat with this unit to be the target.
+  - 効果: Roll a dice. If the target has 10 or more models, roll 3 dice instead. For each roll that exceeds the target’s Health characteristic, 1 model in the target unit is slain. Then, **Heal (X)** this unit, where **X** is the number of models in the target unit that were slain.
+- **Enforcer of The Great Plan**（Once Per Turn (Army), Any Combat Phase）
+  - 効果: For the rest of the turn: • This unit’s **Relic Celestite Weapon** has **Crit (2 Hits)**. • Add **X** to the Attacks characteristic of this unit’s **Relic Celestite Weapon**, where **X** is equal to the number of **asterisms** you have witnessed.
 
 **連隊オプション:**
 
 - 0-1 *Favoured Spawning*
-- 0-1 **MONSTER**
 - Any **SAURUS**
 
 **キーワード:** Hero, Monster, Order, Seraphon, Saurus
@@ -756,7 +752,7 @@
 **アビリティ:**
 
 - **Ordered Cohorts**（Passive）
-  - 効果: Add 1 to save rolls for this unit while each model in this unit is contesting an objective you control.
+  - 効果: Add 1 to save rolls for this unit while it has not charged in the same turn.
 
 **キーワード:** Infantry, Champion, Musician (1/10), Standard Bearer (1/10), Order, Seraphon, Saurus
 
@@ -805,7 +801,7 @@
 
 ## Scourge of Aqshy: Slann Starmaster
 
-**ポイント:** 230pt / **モデル数:** 1 / **ベースサイズ:** 80mm
+**ポイント:** 210pt / **モデル数:** 1 / **ベースサイズ:** 80mm
 
 **増援不可**
 
@@ -834,7 +830,7 @@
 
 **連隊オプション:**
 
-- 0-1 **Skink Starpriest, Skink Starseer** or *Favoured Spawning*
+- 0-1 *Favoured Spawning*
 - Any **SERAPHON**
 
 **キーワード:** Warmaster, Hero, Wizard (3), Infantry, Fly, Ward (6+), Order, Seraphon, Slann
@@ -902,42 +898,40 @@
 
 | 武器 | 射程 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
 |---|---|---|---|---|---|---|---|
-| Troglodon’s Noxious Spittle | 15" | D6 | 3+ | 3+ | 1 | 2 | Shoot in Combat, Companion |
+| Troglodon’s Noxious Spittle | 15" | D6 | 4+ | 3+ | 1 | 2 | Shoot in Combat, Companion |
 
 **近接武器:**
 
 | 武器 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
 |---|---|---|---|---|---|---|
 | Divining Rod | 2 | 4+ | 4+ | 1 | D3 | - |
-| Troglodon’s Talons | 2 | 4+ | 3+ | 1 | 2 | Companion |
-| Troglodon’s Jaws（戦傷時） | 3 | 4+ | 3+ | 1 | 3 | Crit (Mortal), Companion |
+| Troglodon’s Jaws and Claws（戦傷時） | 4 | 4+ | 2+ | 1 | 3 | Crit (Mortal), Companion |
 
 **アビリティ:**
 
 - **Battle Damaged**（Passive）
-  - 効果: While this unit has 10 or more damage points, the Attacks characteristic of its **Troglodon’s Jaws** is 2.
-- **Terror**（Passive）
-  - 効果: Subtract 2 from the control scores of enemy units while they are in combat with this unit.
+  - 効果: While this unit has 10 or more damage points, the Attacks characteristic of its **Troglodon’s Jaws** **and Claws** is 3.
 - **Troglodon Regeneration**（End of Any Turn）
   - 効果: **Heal (D3)** this unit.
 - **Noxious Roar**（Once Per Turn (Army), Any Combat Phase） ［Rampage］
-  - 宣言: Pick up to 3 enemy units in combat with this unit to be the targets.
-  - 効果: Roll a dice for each target. On a 3+, subtract 1 from hit rolls for the target’s attacks for the rest of the turn.
+  - 宣言: Pick an enemy unit in combat with this unit to be the target.
+  - 効果: Roll a dice. Add 1 to the roll if that enemy unit has 10 or more models. On a 3+, for the rest of the turn, attacks made by this unit that target that enemy unit score critical hits on unmodified hit rolls of 5+.
+- **Geomantic Divination**（Once Per Turn (Army), End of Any Turn）
+  - 効果: Give this unit 1 ritual point if it is within 6" of the centre of the battlefield.
 
 **連隊オプション:**
 
-- 0-1 **MONSTER**
-- Any **BEAST**
-- Any **KROXIGOR**
-- Any **SKINK** non-**MONSTER**
+- Any **SERAPHON**
 
-**キーワード:** Hero, Monster, Wizard(1), Order, Seraphon, Skink
+**キーワード:** Hero, Monster, Priest (1), Order, Seraphon, Skink
+
+**ノート:** This **HERO** can join an eligible regiment as a *Favoured Spawning*.
 
 ---
 
 ## Skink Starpriest
 
-**ポイント:** 90pt / **モデル数:** 1 / **ベースサイズ:** 25mm
+**ポイント:** 100pt / **モデル数:** 1 / **ベースサイズ:** 25mm
 
 **増援不可**
 
@@ -955,26 +949,23 @@
 
 **アビリティ:**
 
-- **Serpent Staff**（Your Hero Phase）
-  - 宣言: Pick a visible friendly **SERAPHON** unit wholly within 18" of this unit to be the target.
-  - 効果: Roll a dice. On a 2+, the target’s melee weapons have **Crit (Auto-wound)** until the start of your next turn.
+- **Wings of Tepok**（Once Per Turn (Army), Your Hero Phase）
+  - 宣言: Pick a visible friendly **SERAPHON** unit wholly within 12" of this unit to be the target.
+  - 効果: Roll a dice. On a 2+, until the start of your next turn, the target has **FLY**.
 
 **連隊オプション:**
 
-- 0-1 **MONSTER**
-- Any **BEAST**
-- Any **KROXIGOR**
-- Any **SKINK** non-**MONSTER**
+- Any **SERAPHON**
 
-**キーワード:** Hero, Wizard (1), Infantry, Order, Seraphon, Skink
+**キーワード:** Hero, Priest (1), Infantry, Order, Seraphon, Skink
 
-**ノート:** This **HERO** can join **Lord Kroak**’s or a **Slann Starmaster**’s regiment.
+**ノート:** This **HERO** can join an eligible regiment as a *Favoured Spawning*.
 
 ---
 
 ## Skink Starseer
 
-**ポイント:** 140pt / **モデル数:** 1 / **ベースサイズ:** 50mm
+**ポイント:** 120pt / **モデル数:** 1 / **ベースサイズ:** 50mm
 
 **増援不可**
 
@@ -988,32 +979,29 @@
 
 | 武器 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
 |---|---|---|---|---|---|---|
-| Astromancer’s Staff | 2 | 4+ | 3+ | 1 | D3 | - |
+| Astromancer’s Staff | 3 | 4+ | 4+ | 1 | D3 | - |
 
 **アビリティ:**
 
-- **Scry the Stars**（Once Per Battle (Army), Your Hero Phase）
-  - 効果: Roll a number of dice equal to the current battle round number. For each 3+, pick a friendly **SERAPHON** unit wholly within 18" of this unit. That unit has **WARD (5+)** until the start of your next turn.
-- **Celestial Doom**（Your Hero Phase / 詠唱/詠誦値 7） ［Spell］
-  - 宣言: Pick a visible enemy unit within 18" to be the target, then make a casting roll of 2D6.
-  - 効果: Ward rolls cannot be made for the target for the rest of the turn.
+- **Scry the Stars**（Once Per Battle (Army), Any Hero Phase）
+  - 宣言: Pick up to **X** visible friendly **SERAPHON** units wholly within 12" of this unit to be the targets, where **X** is equal to the number of **asterisms** you have witnessed.
+  - 効果: The targets have **WARD (5+)** until the start of your next turn.
+- **Astral Revelation**（Your Hero Phase / 詠唱/詠誦値 3） ［Prayer］
+  - 宣言: Pick a visible enemy unit within 12" of this unit to be the target, then make a chanting roll of D6.
+  - 効果: If the chanting roll was 6+, you can pick another eligible unit to be a second target. Add 1 to wound rolls for combat attacks that target those enemy units until the start of your next turn.
 
 **連隊オプション:**
 
-- 0-1 **MONSTER**
-- Any **BEAST**
-- Any **KROXIGOR**
-- Any **SKINK** non-**MONSTER**
+- 0-1 *Favoured Spawning*
+- Any **SERAPHON**
 
-**キーワード:** Hero, Wizard (2), Infantry, Fly, Order, Seraphon, Skink
-
-**ノート:** This **HERO** can join **Lord Kroak**'s or **Slann Starmaster**'s regiment.
+**キーワード:** Hero, Priest (1), Infantry, Fly, Order, Seraphon, Skink
 
 ---
 
 ## Skinks
 
-**ポイント:** 70pt / **モデル数:** 10 / **ベースサイズ:** 25mm
+**ポイント:** 80pt / **モデル数:** 10 / **ベースサイズ:** 25mm
 
 **ステータス:**
 
@@ -1025,18 +1013,19 @@
 
 | 武器 | 射程 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
 |---|---|---|---|---|---|---|---|
-| Javelins and Boltspitters | 12" | 2 | 4+ | 4+ | - | 1 | Shoot in Combat |
+| Javelin or Boltspitter | 12" | 2 | 4+ | 4+ | - | 1 | Shoot in Combat |
 
 **近接武器:**
 
 | 武器 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
 |---|---|---|---|---|---|---|
-| Celestite Daggers and Moonstone Clubs | 1 | 4+ | 5+ | - | 1 | - |
+| Moonstone Dagger or Club | 2 | 4+ | 5+ | - | 1 | - |
 
 **アビリティ:**
 
-- **Swift and Nimble**（Passive）
-  - 効果: When this unit uses the ‘Redeploy’ command, when determining the distance this unit can move, you can roll 2 dice instead of 1 and pick either result.
+- **Cunning Skirmishers**（Once Per Turn (Army), Any Combat Phase）
+  - 宣言: Pick an enemy non-**MONSTER** non-**WAR MACHINE** unit in combat with this unit to be the target.
+  - 効果: For the rest of the turn, while that enemy unit is in combat with this unit, that enemy unit must pick this unit as the target of pile-in moves.
 
 **キーワード:** Infantry, Champion, Order, Seraphon, Skink
 
@@ -1044,7 +1033,7 @@
 
 ## Slann Starmaster
 
-**ポイント:** 260pt / **モデル数:** 1 / **ベースサイズ:** 80mm
+**ポイント:** 230pt / **モデル数:** 1 / **ベースサイズ:** 80mm
 
 **増援不可**
 
@@ -1052,7 +1041,7 @@
 
 | 移動力 | 体力 | 防御力 | 確保力 | 加護 |
 |---|---|---|---|---|
-| 5" | 9 | 5+ | 2 | 6+ |
+| 6" | 9 | 5+ | 2 | 5+ |
 
 **近接武器:**
 
@@ -1062,30 +1051,27 @@
 
 **アビリティ:**
 
-- **Celestial Reinforcements**（Once Per Turn (Army), Your Hero Phase / CP 1）
-  - 宣言: Pick a friendly **SERAPHON** unit that started the battle with 3 or more models and that has been destroyed to be the target.
-  - 効果: Set up a replacement unit with half the number of models from the target unit (rounding up) wholly within 12" of this unit and more than 9" from all enemy units.
-- **Celestial Equilibrium**（Your Hero Phase / 詠唱/詠誦値 6） ［Spell］
+- **Priestly Attendants**（Reaction: You declared a SPELL ability for this unit in your turn）
+  - 効果: Pick a visible friendly **SERAPHON PRIEST** within 12" of this unit to be the target and remove any number of ritual points from it. For each ritual point you remove, add 1 to the casting roll for that **SPELL** ability. This reaction can be used multiple times in the same phase but cannot be used more than once per **SPELL** ability.
+- **Guided by the Stars**（Once Per Battle (Army), Start of Battle Round）
+  - 宣言: You can only use this ability if you have witnessed 4 or more **asterisms**. Pick up to 3 friendly **SERAPHON** units that are not in combat to be the targets.
+  - 効果: Each target can use the ‘Normal Move’ ability as if it were your movement phase.
+- **Will of the Slann**（Your Hero Phase / 詠唱/詠誦値 6） ［Spell］
   - 宣言: Make a casting roll of 2D6.
-  - 効果: For the rest of the turn, add 1 to casting rolls made for other friendly **SERAPHON WIZARDS** while they are wholly within 12" of this unit.
-- **Masters of Order**（Passive）
-  - 効果: Add 1 to casting rolls for this unit. In addition, this unit can use an **UNBIND** ability if an enemy **WIZARD** anywhere on the battlefield uses a **SPELL** ability instead of an enemy **WIZARD** within 30" of this unit, and when using the ‘Banish Manifestation’ ability, this unit can pick a manifestation anywhere on the battlefield instead of within 30" of it.
-- **Arcane Vassal**（Once Per Turn, Any Hero Phase）
-  - 宣言: Pick a friendly **SKINK WIZARD** wholly within 18" of this unit to be the target.
-  - 効果: Measure the range and visibility of the next **SPELL** ability used by this unit this phase from the target instead of from this unit. The target is treated as the caster for the purpose of other abilities or spell effects, such as ‘Unbind’ or ‘The Earth Trembles’.
+  - 効果: Until the start of your next turn, while this unit is contesting an objective, other visible friendly **SERAPHON** units wholly within 9" of this unit also count as contesting that objective.
 
 **連隊オプション:**
 
-- 0-1 **Skink Starpriest, Skink Starseer** or *Favoured Spawning*
+- 0-1 *Favoured Spawning*
 - Any **SERAPHON**
 
-**キーワード:** Warmaster, Hero, Wizard (3), Infantry, Fly, Ward (6+), Order, Seraphon, Slann
+**キーワード:** Warmaster, Hero, Wizard (3), Infantry, Fly, Ward (5+), Order, Seraphon, Slann
 
 ---
 
 ## Spawn of Chotec
 
-**ポイント:** 100pt / **モデル数:** 1 / **ベースサイズ:** 90 × 52mm [1], 25mm [3]
+**ポイント:** 130pt / **モデル数:** 1 / **ベースサイズ:** 90 × 52mm [1], 25mm [3]
 
 **増援不可**
 
@@ -1099,21 +1085,21 @@
 
 | 武器 | 射程 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
 |---|---|---|---|---|---|---|---|
-| Glob of Flame Acid | 16" | 1 | 4+ | 2+ | 2 | D3+3 | Companion |
-| Stream of Fire | 10" | 5 | 2+ | 3+ | 1 | 1 | Anti-INFANTRY (+1 Rend), Companion |
+| Glob of Flaming Acid | 18" | 3 | 4+ | 2+ | 2 | D3+2 | Companion |
 
 **近接武器:**
 
 | 武器 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
 |---|---|---|---|---|---|---|
-| Fiery Maw | 3 | 3+ | 3+ | 2 | 3 | Companion |
+| Fiery Maw | 4 | 4+ | 3+ | 2 | D3 | Companion |
 
 **アビリティ:**
 
-- **Acid-fuelled Flame**（Passive）
-  - 効果: Each time this unit uses a **SHOOT** ability, you must pick either its **Glob of Flame Acid** or its **Stream of Fire** ranged weapon. In addition, after resolving shooting attacks made with this unit’s **Glob of Flame Acid**, if any damage points were allocated to an enemy unit by those attacks, subtract 1 from save rolls for that enemy unit for the rest of the turn.
 - **Sun Acolytes**（Passive）
-  - 効果: This unit has a crew of 3 **Sun Acolytes** that are tokens. Add 1 to this unit’s control score for each **Sun Acolyte** it has. If this unit has no **Sun Acolytes**, it has a maximum control score of 1 for the rest of the battle. Each time you make an unmodified save roll of 1 for this unit, remove 1 of its **Sun Acolytes** from the battlefield after the **ATTACK** ability has been resolved (the damage point is still inflicted).
+  - 効果: This unit has a crew of 3 **Sun Acolytes** that are tokens. Add 1 to this unit’s control score for each **Sun Acolyte** it has. If this unit has no **Sun Acolytes**, it has a maximum control score of 1. Each time you make an unmodified save roll of 1 for this unit, remove 1 of its **Sun Acolytes** from the battlefield after the **ATTACK** ability has been resolved (the damage point is still inflicted).
+- **Scorching Splash**（Once Per Turn (Army), Any Shooting Phase）
+  - 宣言: Pick an enemy unit that was targeted by all of this unit’s shooting attacks this phase to be the target.
+  - 効果: Roll a dice. Add 1 to the roll if the target has 5 or more models. On a 4+, the target has the **SCORCHED** keyword for the rest of the battle. Ignore positive modifiers to hit rolls and wound rolls for attacks made by **SCORCHED** enemy units, even if this unit has been destroyed.
 
 **キーワード:** Beast, Order, Seraphon, Skink
 
@@ -1135,25 +1121,24 @@
 
 | 武器 | 射程 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
 |---|---|---|---|---|---|---|---|
-| Skystreak Bow | 18" | 3 | 3+ | 3+ | 1 | 2 | Anti-MONSTER (+1 Rend) |
-| Sunfire Throwers | 10" | 2D6 | 3+ | 3+ | - | 1 | Anti-INFANTRY (+1 Rend), Crit (2 Hits) |
-| Handlers’ Meteoric Javelins | 12" | 6 | 4+ | 4+ | - | 1 | Shoot in Combat |
+| Howdah Heavy Weaponry | 18" | 3 | 3+ | 3+ | 2 | 3 | - |
+| Skink Handlers' Javelins | 12" | 6 | 4+ | 4+ | - | 1 | Shoot in Combat |
 
 **近接武器:**
 
 | 武器 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
 |---|---|---|---|---|---|---|
-| Stegadon’s Horns and Jaws（戦傷時） | 6 | 4+ | 2+ | 1 | 2 | Charge (+1 Damage), Companion |
+| Stegadon’s Horns and Feet（戦傷時） | 6 | 4+ | 2+ | 1 | 2 | Charge (+1 Damage), Companion |
 
 **アビリティ:**
 
-- **Unstoppable Stampede**（Once Per Turn (Army), Any Charge Phase） ［Rampage］
-  - 宣言: If this unit charged this phase, pick an enemy **INFANTRY** unit in combat with it to be the target.
-  - 効果: Inflict D3 mortal damage on the target. Then, this unit can move 2D6". This unit can pass through models in the target unit but must end that move in combat.
+- **Stegadon Charge**（Once Per Turn (Army), Your Charge Phase）
+  - 効果: For the rest of the turn, add 1 to the number of dice rolled when making charge rolls for this unit, to a maximum of 3.
+- **Lead the Stampede**（Once Per Turn (Army), Any Charge Phase） ［Rampage］
+  - 宣言: If this unit charged this turn, pick a visible enemy unit within 1" of it to be the target.
+  - 効果: Roll a D3 for each friendly unit within 1" of the target that charged this turn. On a 2+, inflict an amount of mortal damage on the target equal to the roll.
 - **Battle Damaged**（Passive）
-  - 効果: While this unit has 10 or more damage points, the Attacks characteristic of its **Stegadon’s Horns and Jaws** is 4.
-
-**装備オプション:** ***This unit is armed with Handlers’ Meteoric Javelins and Stegadon’s Horns and Jaws, and 1 of the following options:*** • ***Skystreak Bow*** • ***Sunfire Throwers***
+  - 効果: While this unit has 10 or more damage points, the Attacks characteristic of its **Stegadon’s Horns and Feet** is 4.
 
 **キーワード:** Monster, Order, Seraphon, Skink
 
@@ -1161,7 +1146,7 @@
 
 ## Stegadon Chief
 
-**ポイント:** 160pt / **モデル数:** 1 / **ベースサイズ:** 120 x 92mm
+**ポイント:** 230pt / **モデル数:** 1 / **ベースサイズ:** 120 x 92mm
 
 **増援不可**
 
@@ -1175,35 +1160,30 @@
 
 | 武器 | 射程 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
 |---|---|---|---|---|---|---|---|
-| Skystreak Bow | 18" | 3 | 3+ | 3+ | 1 | 2 | Anti-MONSTER (+1 Rend) |
-| Sunfire Throwers | 10" | 2D6 | 3+ | 3+ | - | 1 | Anti-INFANTRY (+1 Rend), Crit (2 Hits) |
-| Handlers’ Meteoric Javelins | 12" | 6 | 4+ | 4+ | - | 1 | Shoot in Combat |
+| Howdah Heavy Weaponry | 18" | 3 | 3+ | 3+ | 2 | 3 | - |
+| Skink Handlers' Javelins | 12" | 6 | 4+ | 4+ | - | 1 | Shoot in Combat |
 
 **近接武器:**
 
 | 武器 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
 |---|---|---|---|---|---|---|
-| Stegadon’s Horns and Jaws（戦傷時） | 6 | 4+ | 2+ | 1 | 2 | Charge (+1 Damage), Companion |
-| Meteoric Warspear | 3 | 3+ | 3+ | 1 | 1 | - |
+| Chief's Warspear | 5 | 4+ | 4+ | 1 | 2 | Crit (Auto-wound) |
+| Stegadon's Horns and Feet（戦傷時） | 6 | 4+ | 2+ | 1 | 2 | Charge (+1 Damage), Companion |
 
 **アビリティ:**
 
-- **Crushing Stomps**（Once Per Turn (Army), Any Combat Phase） ［Rampage］
-  - 宣言: Pick an enemy unit in combat with this unit to be the target.
-  - 効果: Roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll. Add 2 to the amount of mortal damage inflicted, if any, if this unit charged this turn.
-- **Skink Coordination**（Passive）
-  - 効果: If a friendly non-**MONSTER SKINK** unit uses the ‘Redeploy’ command while it is wholly within 18" of this unit, no command points are spent.
 - **Battle Damaged**（Passive）
-  - 効果: While this unit has 10 or more damage points, the Attacks characteristic of its **Stegadon’s Horns and Jaws** is 4.
+  - 効果: While this unit has 10 or more damage points, the Attacks characteristic of its **Stegadon’s Horns and Feet** is 4.
+- **Call of Itzl**（Once Per Battle (Army), Any Combat Phase）
+  - 宣言: Pick an enemy unit in combat with this unit to be the target.
+  - 効果: For the rest of the phase, add 1 to hit rolls for attacks made with **Companion** weapons by friendly **SKINK MONSTERS** that target that enemy unit.
+- **Thunderous Charge**（Once Per Turn (Army), Any Combat Phase） ［Rampage］
+  - 宣言: If this unit charged this turn, pick a visible enemy unit within 1" of it to be the target.
+  - 効果: Roll a D3. On a 2+: • Inflict an amount of mortal damage on the target equal to the roll. • If the target is a **MONSTER**, the target has **STRIKE-LAST** for the rest of the turn.
 
 **連隊オプション:**
 
-- 0-1 **MONSTER**
-- Any **BEAST**
-- Any **KROXIGOR**
-- Any **SKINK** non-**MONSTER**
-
-**装備オプション:** ***This unit is armed with a Meteoric Warspear, Handlers’ Meteoric Javelins, Stegadon’s Horns and Jaws, and 1 of the following options:*** • ***Skystreak Bow*** • ***Sunfire Throwers***
+- Any **SERAPHON**
 
 **キーワード:** Hero, Monster, Order, Seraphon, Skink
 
@@ -1225,23 +1205,20 @@
 
 | 武器 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
 |---|---|---|---|---|---|---|
-| Celestite Weapons | 3 | 3+ | 3+ | 1 | 2 | - |
+| Celestite Weapons | 3 | 3+ | 3+ | 1 | 2 | Anti-MONSTER (+1 Rend) |
 
 **アビリティ:**
 
 - **Starspawned**（Passive）
   - 効果: Ignore the first damage point that would be allocated to friendly **SAURUS** and **KROXIGOR** units each phase while they are wholly within 12" of this unit.
-- **Scaled Protectors**（Passive）
-  - 効果: Ignore negative and positive modifiers to save rolls for this unit.
-- **Venomite Swarm**（Once Per Turn (Army), Any Combat Phase）
-  - 宣言: Pick an enemy unit in combat with this unit to be the target.
-  - 効果: If this unit’s **Venomites** token is on the battlefield, roll a D3. On a 1, remove this unit’s **Venomites** token from the battlefield. On a 2+, inflict an amount of mortal damage on the target equal to the roll.
+- **Venomites**（Passive）
+  - 効果: This unit’s **Venomites** are a token.&#x20; Subtract 1 from hit rolls for combat attacks that target this unit while it has a **Venomites** token. If you make an unmodified save roll of 1 for this unit, remove this unit’s **Venomites** from the battlefield after the **ATTACK** ability has been resolved (the damage point is still inflicted).
+- **Scaled Protectors**（Once Per Turn (Army), Your Hero Phase）
+  - 効果: Ignore modifiers to save rolls (positive and negative) for this unit until the start of your next turn.
 
 **連隊オプション:**
 
 - Any **SERAPHON**
-
-**装備オプション:** *The models in this unit are 1 Sunblood and 2 Saurus Bodyguard. Each model is armed with Celestite Weapons. This unit’s Venomites are a token.*
 
 **キーワード:** Hero, Infantry, Order, Seraphon, Saurus
 
@@ -1251,7 +1228,7 @@
 
 ## Terradon Chief
 
-**ポイント:** 100pt / **モデル数:** 1 / **ベースサイズ:** 50mm
+**ポイント:** 110pt / **モデル数:** 1 / **ベースサイズ:** 50mm
 
 **増援不可**
 
@@ -1265,30 +1242,31 @@
 
 | 武器 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
 |---|---|---|---|---|---|---|
-| Terradon’s Razor-sharp Jaws | 3 | 4+ | 3+ | 1 | 1 | Companion |
+| Terradon’s Beak | 3 | 4+ | 3+ | 1 | 1 | Companion |
 | Skyblade | 5 | 4+ | 4+ | 1 | 2 | Crit (Auto-wound) |
 
 **アビリティ:**
 
-- **Attack from on High**（Passive）
-  - 効果: Subtract 1 from hit rolls for shooting attacks that target this unit.
-- **Chief's Deadly Cargo**（Your Movement Phase）
-  - 宣言: Pick an enemy unit that this unit passed across this phase to be the target.
-  - 効果: Roll a dice and add 2 to the roll if this unit is within the combat ranges of any friendly **Terradon Riders** units. On a 5+: • Inflict D3 mortal damage on the target. • If any damage points are allocated by this ability and the target does not have **FLY**, the target cannot use **RUN** abilities until the start of your next turn.
+- **Commander of the Skies**（Once Per Battle (Army), Your Movement Phase）
+  - 宣言: Pick a friendly **Terradon Riders** or **Ripperdactyl Riders** unit on the battlefield to be the target.
+  - 効果: Remove the target from the battlefield and set it up wholly within 6" of this unit and more than 9" from all enemy units.
+- **Chief's Deadly Cargo**（Once Per Phase (Army), Reaction: You declared a **MOVE** ability for this unit）
+  - 効果: After that ability has been resolved, pick an enemy unit this unit passed across as part of that ability to be the target. Roll a dice. Add 2 to the roll if this unit is within the combat range of any friendly **Terradon Riders** units. On a 5+: • Inflict D3 mortal damage on the target. •  If any damage points are allocated by this ability this turn and the target does not have **FLY**, the target cannot use **RUN** abilities until the start of your next turn.
 
 **連隊オプション:**
 
-- 0-1 **MONSTER**
-- 0-1 **BEAST**
-- Any **SKINK** **CAVALRY**
+- Any **SKINK**
+- 0-1 **Terrawings**
 
 **キーワード:** Hero, Cavalry, Fly, Order, Seraphon, Skink
+
+**ノート:** This **HERO** can join an eligible regiment as a *Favoured Spawning*.
 
 ---
 
 ## Terradon Riders
 
-**ポイント:** 90pt / **モデル数:** 3 / **ベースサイズ:** 50mm
+**ポイント:** 110pt / **モデル数:** 3 / **ベースサイズ:** 50mm
 
 **ステータス:**
 
@@ -1300,21 +1278,21 @@
 
 | 武器 | 射程 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
 |---|---|---|---|---|---|---|---|
-| Javelins and Bolas | 10" | 3 | 4+ | 5+ | - | 1 | Crit (Auto-wound) |
+| Javelins and Sunleech Bolas | 10" | 3 | 4+ | 5+ | - | 1 | Crit (Auto-wound) |
 
 **近接武器:**
 
 | 武器 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
 |---|---|---|---|---|---|---|
-| Terradon’s Razor-sharp Jaws | 3 | 4+ | 3+ | 1 | 1 | Companion |
+| Terradon's Beak | 3 | 4+ | 3+ | 1 | 1 | Companion |
 
 **アビリティ:**
 
-- **Attack From on High**（Passive）
-  - 効果: Subtract 1 from hit rolls for shooting attacks that target this unit.
-- **Deadly Cargo**（Your Movement Phase）
-  - 宣言: Pick an enemy unit that this unit passed across this phase to be the target.
-  - 効果: Roll a dice for each model in this unit, and add 2 to each roll if this unit is within the combat ranges of any friendly **Terradon Chief** units. For each 5+: • Inflict 1 mortal damage on the target. • If any damage points are allocated by this ability and the target does not have **FLY**, the target cannot use **RUN** abilities until the start of your next turn.
+- **Swooping Assault**（Once Per Turn (Army), End of Any Turn）
+  - 宣言: Pick this unit and up to 1 friendly **Terradon Chief** to be the targets.
+  - 効果: Each target can use the ‘Retreat’ ability as if it were your movement phase without any mortal damage being inflicted on it. After the targets have moved, they must be within 3" of each other.
+- **Deadly Cargo**（Once Per Phase (Army), Reaction: You declared a **MOVE** ability for this unit）
+  - 効果: After that ability has been resolved, pick an enemy unit this unit passed across as part of that ability to be the target.&#x20; Roll 2 dice for each model in this unit. For each 5+, inflict 1 mortal damage on the target.
 - **Dispersed Formation**（Passive）
   - 効果: This unit has a coherency range of 2".
 
@@ -1338,23 +1316,23 @@
 
 | 武器 | 射程 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
 |---|---|---|---|---|---|---|---|
-| Javelins and Bolas | 10" | 3 | 4+ | 5+ | - | 1 | Crit (Auto-wound) |
+| Javelins or Sunleech Bolas | 10" | 3 | 4+ | 5+ | - | 1 | Crit (Auto-wound) |
 
 **近接武器:**
 
 | 武器 | 回数 | ヒット | ウーンズ | 貫通 | ダメージ | アビリティ |
 |---|---|---|---|---|---|---|
-| Terradon’s Razor-sharp Jaws | 3 | 4+ | 3+ | 1 | 1 | Companion |
+| Terradon’s Beak | 3 | 4+ | 3+ | 1 | 1 | Companion |
 
 **アビリティ:**
 
-- **Attack From on High**（Passive）
-  - 効果: Subtract 1 from hit rolls for shooting attacks that target this unit.
+- **Deadly Cargo**（Once Per Phase (Army), Reaction: You declared a Move ability for this unit）
+  - 効果: After that ability has been resolved, pick an enemy unit this unit passed across as part of that ability to be the target. Roll 2 dice for each model in this unit. For each 5+, inflict 1 mortal damage on the target.
+- **Swooping Assault**（Once Per Turn (Army), End of Any Turn）
+  - 宣言: Pick this unit and up to 1 friendly **Terradon Chief** to be the targets.
+  - 効果: Each target can use the ‘Retreat’ ability as if it were your movement phase without any mortal damage being inflicted on it. After the targets have moved, they must be within 3" of each other.
 - **Dispersed Formation**（Passive）
   - 効果: This unit has a coherency range of 2".
-- **Deadly Cargo**（Your Movement Phase）
-  - 宣言: Pick an enemy unit that this unit passed across this phase to be the target.
-  - 効果: Roll a dice for each model in this unit, and add 2 to each roll if this unit is within the combat ranges of any friendly **Terradon Chief** units. For each 5+: • Inflict 1 mortal damage on the target. • If any damage points are allocated by this ability and the target does not have **FLY**, the target cannot use **RUN** abilities until the start of your next turn.
 
 **キーワード:** Cavalry, Champion, Fly, Order, Seraphon, Skink
 
@@ -1364,13 +1342,13 @@
 
 ## Terrawings
 
-**ポイント:** 70pt / **モデル数:** 3 / **ベースサイズ:** 32mm
+**ポイント:** 80pt / **モデル数:** 3 / **ベースサイズ:** 32mm
 
 **ステータス:**
 
 | 移動力 | 体力 | 防御力 | 確保力 |
 |---|---|---|---|
-| 12" | 2 | 5+ | 1 |
+| 12" | 2 | 6+ | 1 |
 
 **近接武器:**
 
@@ -1380,11 +1358,10 @@
 
 **アビリティ:**
 
-- **Nerve-shredding Screeches**（Your Shooting Phase）
-  - 宣言: Pick an enemy unit within 10" of this unit to be the target.
-  - 効果: Roll a D3. If the roll exceeds the target’s Control characteristic, the target cannot use commands for the rest of the turn.
 - **Beast**（Passive）
   - 効果: This unit has a maximum control score of 1.
+- **Circling Terrawings**（Passive）
+  - 効果: While this unit is wholly within the combat range of a friendly **SERAPHON MONSTER**, that **MONSTER** has **WARD (5+)**. However, each time you make a successful ward roll for that **MONSTER** while any friendly **Terrawing** units are wholly within its combat range, allocate 1 damage point to 1 of those **Terrawing** units after the damage sequence for the **MONSTER** has been resolved (ward rolls cannot be made for those damage points).
 
 **キーワード:** Beast, Fly, Order, Seraphon
 

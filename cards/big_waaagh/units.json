@@ -8,7 +8,7 @@
   "alliance": "Destruction",
   "title_en": "Big Waaagh!",
   "title_ja": null,
-  "data_version": 499
+  "data_version": 514
  },
  "units": [
   {
@@ -321,7 +321,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 130,
+   "points": 120,
    "models": 1,
    "base": "90 x 52mm",
    "reinforce": false,
@@ -3798,7 +3798,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 250,
+   "points": 230,
    "models": 1,
    "base": "120 x 92mm",
    "reinforce": false,
@@ -5816,7 +5816,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 180,
+   "points": 170,
    "models": 1,
    "base": "120 x 92mm",
    "reinforce": false,
@@ -6460,7 +6460,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 270,
+   "points": 250,
    "models": 1,
    "base": "120 x 92mm",
    "reinforce": false,

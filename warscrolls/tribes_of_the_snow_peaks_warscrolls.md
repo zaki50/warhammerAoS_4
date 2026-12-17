@@ -1,6 +1,6 @@
 # Tribes of the Snow Peaks ウォースクロール一覧
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 全13 ウォースクロール（Spearhead 版 0 件は除外。--include-spearhead で含められる）
 
@@ -148,7 +148,7 @@
 
 ## Darkoath Savagers
 
-**ポイント:** 90pt / **モデル数:** 10 / **ベースサイズ:** 32mm [3], 28.5mm [7]
+**ポイント:** 110pt / **モデル数:** 10 / **ベースサイズ:** 32mm [3], 28.5mm [7]
 
 **ステータス:**
 
@@ -211,7 +211,7 @@
 
 ## Darkoath Wilderfiend
 
-**ポイント:** 120pt / **モデル数:** 1 / **ベースサイズ:** 60mm
+**ポイント:** 130pt / **モデル数:** 1 / **ベースサイズ:** 60mm
 
 **増援不可**
 
@@ -282,7 +282,7 @@
 
 ## Gunnar Brand
 
-**ポイント:** 180pt / **モデル数:** 1 / **ベースサイズ:** 32mm
+**ポイント:** 190pt / **モデル数:** 1 / **ベースサイズ:** 32mm
 
 **増援不可**
 

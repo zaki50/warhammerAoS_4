@@ -1,6 +1,6 @@
 # ファイアピークの召集軍(Fyrd of Fyrepeak) ウォースクロール一覧
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 全21 ウォースクロール（Spearhead 版 0 件は除外。--include-spearhead で含められる）
 
@@ -580,7 +580,7 @@
 
 ## アキュシーの禍事 オーリック・ルーンサン（マグマドロス騎乗）(Scourge of Aqshy: Auric Runeson on Magmadroth)
 
-**ポイント:** 330pt / **モデル数:** 1 / **ベースサイズ:** 120 x 92mm
+**ポイント:** 300pt / **モデル数:** 1 / **ベースサイズ:** 120 x 92mm
 
 **増援不可**
 

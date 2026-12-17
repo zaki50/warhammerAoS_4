@@ -1,6 +1,6 @@
 # The Gardeners of Nurgle ウォースクロール一覧
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 全17 ウォースクロール（Spearhead 版 0 件は除外。--include-spearhead で含められる）
 
@@ -148,7 +148,7 @@
 
 ## Festus the Leechlord
 
-**ポイント:** 290pt / **モデル数:** 1 / **ベースサイズ:** 150 × 95mm
+**ポイント:** 270pt / **モデル数:** 1 / **ベースサイズ:** 150 × 95mm
 
 **増援不可**
 
@@ -264,7 +264,7 @@
 
 ## Great Unclean One
 
-**ポイント:** 380pt / **モデル数:** 1 / **ベースサイズ:** 130mm
+**ポイント:** 360pt / **モデル数:** 1 / **ベースサイズ:** 130mm
 
 **増援不可**
 
@@ -377,7 +377,7 @@
 
 ## Plague Drones
 
-**ポイント:** 150pt / **モデル数:** 3 / **ベースサイズ:** 60mm
+**ポイント:** 140pt / **モデル数:** 3 / **ベースサイズ:** 60mm
 
 **ステータス:**
 

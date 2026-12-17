@@ -1,6 +1,6 @@
 # The Evergreen Hunt ウォースクロール一覧
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 全10 ウォースクロール（Spearhead 版 0 件は除外。--include-spearhead で含められる）
 
@@ -80,7 +80,7 @@
 
 ## Belthanos, First Thorn of Kurnoth
 
-**ポイント:** 290pt / **モデル数:** 1 / **ベースサイズ:** 150 × 95mm
+**ポイント:** 300pt / **モデル数:** 1 / **ベースサイズ:** 150 × 95mm
 
 **増援不可**
 
@@ -119,7 +119,7 @@
 
 ## Kurnoth Hunters with Greatbows
 
-**ポイント:** 190pt / **モデル数:** 3 / **ベースサイズ:** 50mm
+**ポイント:** 170pt / **モデル数:** 3 / **ベースサイズ:** 50mm
 
 **ステータス:**
 
@@ -208,7 +208,7 @@
 
 ## Revenant Seekers
 
-**ポイント:** 180pt / **モデル数:** 3 / **ベースサイズ:** 60mm
+**ポイント:** 170pt / **モデル数:** 3 / **ベースサイズ:** 60mm
 
 **ステータス:**
 
@@ -237,7 +237,7 @@
 
 ## Scourge of Aqshy: Kurnoth Hunters with Greatswords
 
-**ポイント:** 220pt / **モデル数:** 3 / **ベースサイズ:** 50mm
+**ポイント:** 210pt / **モデル数:** 3 / **ベースサイズ:** 50mm
 
 **ステータス:**
 
@@ -297,7 +297,7 @@
 
 ## Spiterider Lancers
 
-**ポイント:** 230pt / **モデル数:** 3 / **ベースサイズ:** 60mm
+**ポイント:** 220pt / **モデル数:** 3 / **ベースサイズ:** 60mm
 
 **ステータス:**
 

@@ -8,7 +8,7 @@
   "alliance": "Chaos",
   "title_en": "Decadent Host",
   "title_ja": null,
-  "data_version": 499
+  "data_version": 514
  },
  "units": [
   {
@@ -540,7 +540,7 @@
    ],
    "ward": "6+",
    "additional": [],
-   "points": 100,
+   "points": 90,
    "models": 10,
    "base": "25mm",
    "reinforce": true,
@@ -2347,7 +2347,7 @@
    ],
    "ward": "4+",
    "additional": [],
-   "points": 240,
+   "points": 230,
    "models": 1,
    "base": "60mm",
    "reinforce": false,
@@ -2555,7 +2555,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 140,
+   "points": 130,
    "models": 3,
    "base": "40mm",
    "reinforce": true,
@@ -2744,7 +2744,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 170,
+   "points": 160,
    "models": 5,
    "base": "75 x 42mm",
    "reinforce": true,
@@ -2885,7 +2885,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 120,
+   "points": 110,
    "models": 5,
    "base": "32mm",
    "reinforce": true,

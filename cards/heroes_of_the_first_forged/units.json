@@ -8,7 +8,7 @@
   "alliance": "Order",
   "title_en": "Heroes of the First-Forged",
   "title_ja": null,
-  "data_version": 499
+  "data_version": 514
  },
  "units": [
   {
@@ -1766,7 +1766,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 120,
+   "points": 110,
    "models": 1,
    "base": "40mm",
    "reinforce": false,
@@ -2794,7 +2794,7 @@
    ],
    "ward": "5+",
    "additional": [],
-   "points": 190,
+   "points": 180,
    "models": 1,
    "base": "50mm",
    "reinforce": false,
@@ -3454,7 +3454,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 20,
+   "points": null,
    "models": 1,
    "base": "Use model",
    "reinforce": false,
@@ -3824,7 +3824,7 @@
    ],
    "ward": "5+",
    "additional": [],
-   "points": 270,
+   "points": 260,
    "models": 1,
    "base": "60mm",
    "reinforce": false,

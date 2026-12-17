@@ -1,6 +1,6 @@
 # オシアーク・ボーンリーパー(Ossiarch Bonereapers) ウォースクロール一覧
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 全34 ウォースクロール（Spearhead 版 8 件は除外。--include-spearhead で含められる）
 
@@ -259,7 +259,7 @@
 
 ## 死都の御使カタクロス(Katakros, Mortarch of the Necropolis)
 
-**ポイント:** 450pt / **モデル数:** 1 / **ベースサイズ:** 120 x 92mm
+**ポイント:** 420pt / **モデル数:** 1 / **ベースサイズ:** 120 x 92mm
 
 **増援不可**
 
@@ -334,7 +334,7 @@
 
 ## カヴァロス・ウォーチャリオット(Kavalos War Chariot)
 
-**ポイント:** 140pt / **モデル数:** 1 / **ベースサイズ:** 120 × 92mm
+**ポイント:** 120pt / **モデル数:** 1 / **ベースサイズ:** 120 × 92mm
 
 **増援不可**
 
@@ -405,7 +405,7 @@
 
 ## リージュ＝カヴァロス（ウォーチャリオット搭乗）(Liege-Kavalos on War Chariot)
 
-**ポイント:** 180pt / **モデル数:** 1 / **ベースサイズ:** 120 x 92mm
+**ポイント:** 150pt / **モデル数:** 1 / **ベースサイズ:** 120 x 92mm
 
 **増援不可**
 
@@ -913,7 +913,7 @@
 
 ## アキュシーの禍事 モーティス・リーパー(Scourge of Aqshy: Mortis Reapers)
 
-**ポイント:** 90pt / **モデル数:** 5 / **ベースサイズ:** 32mm
+**ポイント:** 80pt / **モデル数:** 5 / **ベースサイズ:** 32mm
 
 **ステータス:**
 

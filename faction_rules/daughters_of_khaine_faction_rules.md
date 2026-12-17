@@ -1,6 +1,6 @@
 # ドーター・オヴ・カイン(Daughters of Khaine) ファクションルール
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 
 ## 戦闘特性
@@ -43,12 +43,12 @@
 - **より高い望みへ(Higher Purpose)**（Once Per Turn (Army), End of Any Turn）
   - 効果: Return D3 slain models to each friendly **DAUGHTERS OF KHAINE AELF INFANTRY** unit.
 
-### 流血の魔女団(Coven of Blood)（20pt）
+### 流血の魔女団(Coven of Blood)（30pt）
 
 - **カインの血霧(The Breath of Khaine)**（パッシブ）
   - 効果: 自軍側が確保している作戦目標を味方**ドーター・オヴ・カイン**・ユニットの各兵が争奪中である場合、その味方ユニットは自身から9mvより遠く離れた敵兵から視認状態ではない。
 
-### 熱烈な崇拝者(Fervent Ritualists)（10pt）
+### 熱烈な崇拝者(Fervent Ritualists)
 
 - **今際の狂気(Final Frenzy)**（各ターンにつき1回（アーミー）、任意のターン終了時）
   - 宣言: 作戦目標を争奪中である各味方**ドーター・オヴ・カイン**・ユニットを選択する。
@@ -82,10 +82,10 @@
 
 - **殺戮の顕現(Murder Manifested)**（Reaction: This unit used the 'Activate Place of Power' ability）
   - 効果: Apply the effect below instead of the effect of that ‘Activate Place of Power’ ability. Roll a dice. On a 1, inflict D3 mortal damage on this unit. On a 2+, if there are no friendly **Avatars of Khaine** on the battlefield, set up an **Avatar of Khaine** wholly within 12" of this unit, visible to it and more than 9" from all enemy units. This unit has summoned that **MANIFESTATION**.
-- **死を以て忠となす(Loyal Unto Death)**（Deployment Phase）
+- **死を以て忠となす(Loyal Unto Death)**（Deployment Phase / 10pt）
   - 宣言: Pick another friendly **DAUGHTERS OF KHAINE HERO** that has a Health characteristic that equals or exceeds this unit’s Health characteristic to be the target.
   - 効果: For the rest of the battle, if this unit is within the target’s combat range when the target would be destroyed, the target is not destroyed and any remaining damage points inflicted on it have no effect. Then, **Heal (D3)** the target. Then, this unit is destroyed.
-- **衆目の敬意(Honoured Among Sects)**（Passive）
+- **衆目の敬意(Honoured Among Sects)**（Passive / 10pt）
   - 効果: If this unit is **anointed**, the effect of all blessings from the ‘Blessings of Khaine’ ability apply to this unit as if they were **active**.
 
 ## 神器
@@ -100,7 +100,7 @@
 - **悪鬼の霊薬(Darkling Elixir)**（自軍側ターン終了時）
   - 宣言: このユニットの12mv以内に全体が入っており、かつこのユニットから視認状態である味方**ドーター・オヴ・カイン**・ユニットを1個選択する。
   - 効果: ダイスを1個ロールする。ロール結果が3+であれば、選択された味方ユニットはあたかも自軍側移動フェイズ中かのように、ただちに『退却』アビリティを使用できる。
-- **魔女の薬液(Witchbrew)**（自軍側ヒーローフェイズ）
+- **魔女の薬液(Witchbrew)**（自軍側ヒーローフェイズ / 20pt）
   - 宣言: このユニットの12mv以内に全体が入っており、かつこのユニットから視認状態である**固有**でない味方**ドーター・オヴ・カイン**・ユニットを1個選択する。
   - 効果: ダイスを1個ロールする。ロール結果が3+であれば、次の自軍側ターン開始時まで、選択された味方ユニットのセーブロールはマイナス修正を無視する。
 

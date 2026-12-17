@@ -1,6 +1,6 @@
 # Skaven ファクションルール
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 
 ## 戦闘特性
@@ -86,11 +86,11 @@ Skaven armies can use the following abilities:
 
 **HERO** only
 
-- **Masterclan Connections**（Reaction: You declared a **SPELL** or **UNBIND** ability for a visible **SKAVEN** unit wholly within 13" of this unit）
+- **Masterclan Connections**（Reaction: You declared a **SPELL** or **UNBIND** ability for a visible **SKAVEN** unit wholly within 13" of this unit / 10pt）
   - 効果: Add D3 to that casting roll or unbinding roll.
-- **Master of the Swarm**（Passive / 20pt）
+- **Master of the Swarm**（Passive / 10pt）
   - 効果: Each time an ability returns 1 or more slain models to a friendly **SKAVEN** unit wholly within 13" of this unit, after that ability has been resolved, you can return 1 additional slain model to it.
-- **Essence of the Gnaw**（Any Combat Phase / 20pt）
+- **Essence of the Gnaw**（Any Combat Phase / 10pt）
   - 宣言: Pick another visible friendly **SKAVEN** unit wholly within 13" of this unit and in combat to be the target.
   - 効果: For the rest of the turn, this unit has **STRIKE-FIRST** and the target has **STRIKE-LAST**.
 
@@ -130,7 +130,7 @@ Skaven armies can use the following abilities:
 
 Moulder Mutations are unique enhancements that can be given to non-**HERO** non-**WAR MACHINE** **SKAVEN** units. A unit can only have 1 Moulder Mutation.
 
-- **Transplanted Brains**（Any Hero Phase / 10pt）
+- **Transplanted Brains**（Any Hero Phase / 20pt）
   - 効果: Pick 1 of the following brains. Its effects apply for the rest of the turn: ***Warpstone Addict’s Brain***: • Add 1 to hit rolls for this unit’s combat attacks. • This unit has a maximum control score of 1. ***Warlock Whelp’s Brain***: Add 10 to this unit’s control score.
 - **Anabolic Accelerators**（Your Charge Phase / 10pt）
   - 効果: If this unit was set up this turn, when making charge rolls for this unit, add 1 to the number of dice rolled, to a maximum of 3, then remove 1 dice of your choice and use the remaining dice as the charge roll.

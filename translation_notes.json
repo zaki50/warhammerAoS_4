@@ -2,7 +2,7 @@
  "_doc": "official_translations/*.json（書籍などから書き写した公式訳）の既知の誤訳・誤植。md 生成時に status=open のものを該当箇所の直後に「訳注」として差し込む（日本語の本文は書籍どおりのまま）。照合・更新は .claude/skills/translation-notes/scripts/translation_notes.py check --update。",
  "_location": "tr_section / tr_key / tr_field は日本語の場所（official_translations/<faction>.json のセクション・キー・フィールド。フィールドの無い名前のセクションは tr_field=null）。table / id / en_field は対応する英語の dump.json レコード。",
  "_fix_ja": "fix_ja: 誤訳を何に直すか。文字列なら ja をそれに置き換える。複数箇所・別範囲を直すときは {誤訳箇所: 修正後}。md の訳注に「訂正: 「誤」→「正」」として出る。",
- "checked_data_version": 499,
+ "checked_data_version": 514,
  "notes": [
   {
    "faction": "daughters_of_khaine",
@@ -3193,63 +3193,6 @@
    "since": 499,
    "fix_ja": {
     "**怒り心頭**": "**怒り心頭：**"
-   }
-  },
-  {
-   "faction": "throngankor_alliance",
-   "tr_section": "ability_texts",
-   "tr_key": "Zontari Endrin Dock|Endrinworks Outpost",
-   "tr_field": "declare",
-   "table": "warscroll_ability",
-   "id": "1eb0460c-38a2-46a2-9fdb-8e483baaa166",
-   "en_field": "declare",
-   "name": "Endrinworks Outpost",
-   "ja": "味方オートエンドリンを1個または戦場から取り除かれた代替のオートエンドリンを1個選択する。",
-   "en": "Pick a friendly **AUTO-ENDRIN** or replacement **AUTO‑ENDRIN** that has been removed from the battlefield",
-   "note": "英語版は「戦場から取り除かれた（味方オートエンドリンまたは代替のオートエンドリン）」を選ぶ。改訂前の書籍 p.66 も「戦場から取り除かれた味方オートエンドリンを1個選択する」で、エラッタは代替のオートエンドリンも対象に加えただけ。日本語版（ルール・アップデート 2026年9月）の「味方オートエンドリンを1個または戦場から取り除かれた代替のオートエンドリン」は「戦場から取り除かれた」が代替のほうにしか掛からず、戦場にいるオートエンドリンも選べるように読める。選べるのは戦場から取り除かれたもの（元のオートエンドリンでも代替でも）だけ。",
-   "issue": "K. 条件の掛かり方の違い",
-   "status": "open",
-   "since": 499,
-   "fix_ja": {
-    "味方オートエンドリンを1個または戦場から取り除かれた代替のオートエンドリンを1個選択する。": "戦場から取り除かれた味方オートエンドリンまたは代替のオートエンドリンを1個選択する。"
-   }
-  },
-  {
-   "faction": "throngankor_alliance",
-   "tr_section": "ability_texts",
-   "tr_key": "Zontari Endrin Dock|Endrinworks Outpost",
-   "tr_field": "effect",
-   "table": "warscroll_ability",
-   "id": "1eb0460c-38a2-46a2-9fdb-8e483baaa166",
-   "en_field": "effect",
-   "name": "Endrinworks Outpost",
-   "ja": "エンドリン・マスター（エンドリンハーネス装備）",
-   "en": "**Endrinmaster with Endrinharness**",
-   "note": "英語版は Endrinmaster with Endrinharness。日本語版（ルール・アップデート 2026年9月）の「エンドリン・マスター（エンドリンハーネス装備）」は、ユニット名「エンドリンマスター（エンドリンハーネス装備）」（書籍・バトルプロフィール）と表記が違い、同じ文の「エンドリンマスター（可導気球スーツ装備）」とも揃っていない。同じユニットを指す。",
-   "issue": "M. 同一物の名称不統一",
-   "status": "open",
-   "since": 499,
-   "fix_ja": {
-    "エンドリン・マスター（エンドリンハーネス装備）": "エンドリンマスター（エンドリンハーネス装備）"
-   }
-  },
-  {
-   "faction": "throngankor_alliance",
-   "tr_section": "ability_texts",
-   "tr_key": "Zontari Endrin Dock|Repair Routines",
-   "tr_field": "effect",
-   "table": "warscroll_ability",
-   "id": "53f75dec-851c-4dbb-931a-18e1f0ad0d66",
-   "en_field": "effect",
-   "name": "Repair Routines",
-   "ja": "**エンドリン・マスター（エンドリンハーネス装備）**",
-   "en": "**Endrinmaster with Endrinharness**",
-   "note": "英語版は Endrinmaster with Endrinharness。日本語版（書籍 p.66）の「エンドリン・マスター（エンドリンハーネス装備）」は、ユニット名「エンドリンマスター（エンドリンハーネス装備）」と表記が違い、同じ文の「エンドリンマスター（可導気球スーツ装備）」とも揃っていない。同じユニットを指す。",
-   "issue": "M. 同一物の名称不統一",
-   "status": "open",
-   "since": 499,
-   "fix_ja": {
-    "**エンドリン・マスター（エンドリンハーネス装備）**": "**エンドリンマスター（エンドリンハーネス装備）**"
    }
   },
   {

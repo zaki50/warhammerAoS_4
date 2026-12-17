@@ -1,6 +1,6 @@
 # The Equinox Feast ウォースクロール一覧
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 全15 ウォースクロール（Spearhead 版 0 件は除外。--include-spearhead で含められる）
 
@@ -31,7 +31,7 @@
   - 効果: While you believe this **DELUSION**, subtract 1 from hit rolls for shooting attacks that target friendly **FLESH‑EATER COURTS** units while they are wholly within 12" of a friendly **FLESH‑EATER COURTS HERO**.
 - **Countless Servants**（Once Per Turn (Army), Your Hero Phase）
   - 宣言: Pick a friendly **SERFS** or **KNIGHTS** unit wholly within 12" of this unit to be the target.
-  - 効果: Roll a dice. On a 3+: • If the target is a **SERFS** unit, you can return up to 3 slain models to that unit. • If the target is a **KNIGHTS** unit, you can return 1 slain model to that unit.
+  - 効果: • If the target is a **SERFS** unit, you can return up to 3 slain models to that unit. • If the target is a **KNIGHTS** unit, you can return 1 slain model to that unit.
 
 **連隊オプション:**
 
@@ -46,7 +46,7 @@
 
 ## Abhorrant Cardinal
 
-**ポイント:** 130pt / **モデル数:** 1 / **ベースサイズ:** 32mm
+**ポイント:** 120pt / **モデル数:** 1 / **ベースサイズ:** 32mm
 
 **増援不可**
 
@@ -84,7 +84,7 @@
 
 ## Abhorrant Ghoul King
 
-**ポイント:** 100pt / **モデル数:** 1 / **ベースサイズ:** 32mm
+**ポイント:** 90pt / **モデル数:** 1 / **ベースサイズ:** 32mm
 
 **増援不可**
 
@@ -120,7 +120,7 @@
 
 ## Abhorrant Gorewarden
 
-**ポイント:** 140pt / **モデル数:** 1 / **ベースサイズ:** 40mm
+**ポイント:** 120pt / **モデル数:** 1 / **ベースサイズ:** 40mm
 
 **増援不可**
 
@@ -162,7 +162,7 @@
 
 ## Charnel Throne
 
-**ポイント:** 10pt / **モデル数:** 1 / **ベースサイズ:** Use model
+**モデル数:** 1 / **ベースサイズ:** Use model
 
 **増援不可**
 
@@ -250,7 +250,7 @@
 
 ## High Falconer Felgryn
 
-**ポイント:** 120pt / **モデル数:** 1 / **ベースサイズ:** 32mm [1], 28.5mm [1]
+**ポイント:** 110pt / **モデル数:** 1 / **ベースサイズ:** 32mm [1], 28.5mm [1]
 
 **増援不可**
 
@@ -318,7 +318,7 @@
   - 宣言: Pick a visible enemy unit within 6" of this unit to be the target.
   - 効果: Roll a dice. On a 3+, your opponent must decide whether the target will accept or reject the entreaty offered by this unit. ***Accept:*** The target has the **INFECTED** keyword for the rest of the battle. ***Reject:*** The target has **STRIKE-LAST** for the rest of the turn.
 - **Infected**（Reaction: Opponent declared a command, SPELL ability or PRAYER ability for an INFECTED unit）
-  - 効果: Roll a dice. On a 5+: •  If they declared a command, that command has no effect, it still counts as having been used and the command points spent to use the command are still lost. •  If they declared a **SPELL** or **PRAYER** ability, that spell or prayer fails. This reaction can be used more than once per phase but only once per command, **SPELL** ability or **PRAYER** ability.
+  - 効果: Roll a dice. On a 5+: •  If they declared a command, that command has no effect, it still counts as having been used and the command points spent to use the command are still lost. •  If they declared a **SPELL** or **PRAYER** ability, that spell or prayer fails. This reaction can be used more than once per phase but only once per command, **SPELL** ability or **PRAYER** ability. This unit can use this ability even if it has been destroyed.
 
 **連隊オプション:**
 
@@ -333,7 +333,7 @@
 
 ## Royal Beastflayers
 
-**ポイント:** 120pt / **モデル数:** 10 / **ベースサイズ:** 40mm [2], 32mm [2], 28.5mm [3], 25mm [3]
+**ポイント:** 110pt / **モデル数:** 10 / **ベースサイズ:** 40mm [2], 32mm [2], 28.5mm [3], 25mm [3]
 
 **ステータス:**
 
@@ -358,7 +358,7 @@
 
 ## Royal Decapitator
 
-**ポイント:** 100pt / **モデル数:** 1 / **ベースサイズ:** 32mm
+**ポイント:** 80pt / **モデル数:** 1 / **ベースサイズ:** 32mm
 
 **増援不可**
 
@@ -394,7 +394,7 @@
 
 ## Scourge of Aqshy: Royal Decapitator
 
-**ポイント:** 100pt / **モデル数:** 1 / **ベースサイズ:** 32mm
+**ポイント:** 90pt / **モデル数:** 1 / **ベースサイズ:** 32mm
 
 **増援不可**
 

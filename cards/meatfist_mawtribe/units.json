@@ -8,7 +8,7 @@
   "alliance": "Destruction",
   "title_en": "Meatfist Mawtribe",
   "title_ja": null,
-  "data_version": 499
+  "data_version": 514
  },
  "units": [
   {
@@ -199,7 +199,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 210,
+   "points": 220,
    "models": 5,
    "base": "40mm",
    "reinforce": true,
@@ -935,7 +935,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 200,
+   "points": 190,
    "models": 3,
    "base": "40mm",
    "reinforce": true,
@@ -1410,7 +1410,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 280,
+   "points": 270,
    "models": 2,
    "base": "90 x 52mm",
    "reinforce": true,
@@ -1843,7 +1843,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 420,
+   "points": 400,
    "models": 1,
    "base": "120 x 92mm",
    "reinforce": false,

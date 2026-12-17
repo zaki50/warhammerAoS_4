@@ -8,7 +8,7 @@
   "alliance": "Order",
   "title_en": "The First Phalanx of Ionrach",
   "title_ja": null,
-  "data_version": 499
+  "data_version": 514
  },
  "units": [
   {
@@ -46,7 +46,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 160,
+   "points": 150,
    "models": 1,
    "base": "90 x 52mm",
    "reinforce": false,
@@ -266,7 +266,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 170,
+   "points": 160,
    "models": 3,
    "base": "60 x 35mm",
    "reinforce": true,
@@ -873,7 +873,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 160,
+   "points": 150,
    "models": 3,
    "base": "60 x 35mm",
    "reinforce": true,
@@ -1960,7 +1960,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 130,
+   "points": 140,
    "models": 1,
    "base": "40mm",
    "reinforce": false,
@@ -2280,7 +2280,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 190,
+   "points": 170,
    "models": 1,
    "base": "60mm",
    "reinforce": false,

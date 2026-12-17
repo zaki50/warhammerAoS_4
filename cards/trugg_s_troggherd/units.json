@@ -8,7 +8,7 @@
   "alliance": "Destruction",
   "title_en": "Trugg's Troggherd",
   "title_ja": null,
-  "data_version": 499
+  "data_version": 514
  },
  "units": [
   {
@@ -418,7 +418,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 160,
+   "points": 150,
    "models": 3,
    "base": "50mm",
    "reinforce": true,
@@ -897,7 +897,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 340,
+   "points": 320,
    "models": 1,
    "base": "100mm",
    "reinforce": false,

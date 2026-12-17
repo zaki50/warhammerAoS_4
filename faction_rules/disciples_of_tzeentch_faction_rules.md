@@ -1,6 +1,6 @@
 # Disciples of Tzeentch ファクションルール
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 
 ## 戦闘特性
@@ -72,7 +72,7 @@ Disciples of Tzeentch armies can use the following abilities:
 
 **HERO** only
 
-- **Silver Summoner**（Your Movement Phase / CP 1 / 10pt）
+- **Silver Summoner**（Your Movement Phase / CP 1 / 20pt）
   - 宣言: Pick a friendly non-**WARFLOCK ARCANITE** unit that has been destroyed to be the target.
   - 効果: Set up a replacement unit with half the number of models from the target unit (rounding up) more than 9" from all enemy units and wholly within 12" of a friendly **ARGENT SHARD** that is visible to this unit.
 - **Grand Illusionist**（Any Hero Phase）
@@ -112,7 +112,7 @@ Disciples of Tzeentch armies can use the following abilities:
 
 **HERO** only
 
-- **Tome of Scorched Insight**（Reaction: You declared a non-SUMMON SPELL ability for this unit / 20pt）
+- **Tome of Scorched Insight**（Reaction: You declared a non-SUMMON SPELL ability for this unit）
   - 効果: Change the casting roll for that spell to a value of 12 that cannot be modified. That spell cannot be unbound and this unit cannot use that **SPELL** ability again for the rest of the battle.
 - **The Five Verses of Volarian**（Passive）
   - 効果: This unit has a Move characteristic of 14" and has **FLY**.
@@ -128,7 +128,7 @@ Visions of Fate are unique enhancements that can be given to non-**HERO** non-**
 
 - **Vision of Defiant Supremacy**（Once Per Battle, Any Hero Phase / 10pt）
   - 効果: If you won the priority roll this battle round and chose for your opponent to take the first turn or if your opponent seized the initiative this battle round, this unit has **STRIKE-FIRST** for the rest of the turn.
-- **Vision of Destined Conquest**（Once Per Battle, Start of Your Turn / 30pt）
+- **Vision of Destined Conquest**（Once Per Battle, Start of Your Turn / 10pt）
   - 効果: If this unit is contesting an objective that you control that is wholly outside friendly territory: • If you are the **underdog**, gain 1 **fate point** for each command point you have. • If you are not the **underdog**, roll a dice for each command point you have. For each 3+, gain 1 **fate point**.
 - **Vision of Arcane Sacrifice**（Passive / 20pt）
   - 効果: While units (friendly or enemy) are within 6" of this unit: • Add 1 to unbinding rolls for those units. • Spells cast by those units are miscast on an unmodified casting roll of 4 or less. The first time this unit is destroyed, gain D6 **fate points**.

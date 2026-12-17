@@ -1,6 +1,6 @@
 # The First Phalanx of Ionrach ウォースクロール一覧
 
-出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.40.0 build 91 / dump.json data_version 499 / 抽出 2026-11-19
+出典: Warhammer Age of Sigmar 公式アプリ (com.gamesworkshop.aos4) / アプリ版 1.42.0 build 94 / dump.json data_version 514 / 抽出 2026-12-17
 
 全13 ウォースクロール（Spearhead 版 0 件は除外。--include-spearhead で含められる）
 
@@ -9,7 +9,7 @@
 
 ## Akhelian Allopex
 
-**ポイント:** 160pt / **モデル数:** 1 / **ベースサイズ:** 90 x 52mm
+**ポイント:** 150pt / **モデル数:** 1 / **ベースサイズ:** 90 x 52mm
 
 **増援不可**
 
@@ -49,7 +49,7 @@
 
 ## Akhelian Ishlaen Guard
 
-**ポイント:** 170pt / **モデル数:** 3 / **ベースサイズ:** 60 x 35mm
+**ポイント:** 160pt / **モデル数:** 3 / **ベースサイズ:** 60 x 35mm
 
 **ステータス:**
 
@@ -153,7 +153,7 @@
 
 ## Akhelian Morrsarr Guard
 
-**ポイント:** 160pt / **モデル数:** 3 / **ベースサイズ:** 60 x 35mm
+**ポイント:** 150pt / **モデル数:** 3 / **ベースサイズ:** 60 x 35mm
 
 **ステータス:**
 
@@ -359,7 +359,7 @@
 
 ## Ikon of the Storm
 
-**ポイント:** 130pt / **モデル数:** 1 / **ベースサイズ:** 40mm
+**ポイント:** 140pt / **モデル数:** 1 / **ベースサイズ:** 40mm
 
 **増援不可**
 
@@ -430,7 +430,7 @@
 
 ## Volturnos, High King of the Deep
 
-**ポイント:** 190pt / **モデル数:** 1 / **ベースサイズ:** 60mm
+**ポイント:** 170pt / **モデル数:** 1 / **ベースサイズ:** 60mm
 
 **増援不可**
 

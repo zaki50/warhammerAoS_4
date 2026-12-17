@@ -8,7 +8,7 @@
   "alliance": "Order",
   "title_en": "Draconith Skywing",
   "title_ja": null,
-  "data_version": 499
+  "data_version": 514
  },
  "units": [
   {
@@ -593,7 +593,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 200,
+   "points": 180,
    "models": 1,
    "base": "105 x 70mm",
    "reinforce": false,
@@ -1098,7 +1098,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 290,
+   "points": 280,
    "models": 2,
    "base": "105 x 70mm",
    "reinforce": true,
@@ -1351,7 +1351,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 150,
+   "points": 140,
    "models": 1,
    "base": "105 x 70mm",
    "reinforce": false,
@@ -1604,7 +1604,7 @@
    ],
    "ward": null,
    "additional": [],
-   "points": 20,
+   "points": null,
    "models": 1,
    "base": "Use model",
    "reinforce": false,
